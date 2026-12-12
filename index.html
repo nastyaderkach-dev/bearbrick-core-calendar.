@@ -93,6 +93,8 @@ button,select,input{font:inherit;color:inherit}
     <input id="fq" type="search" placeholder="Пошук задачі" aria-label="Пошук">
     <label><input type="checkbox" id="fw"> без щотижневих</label>
     <button class="btn" id="fr" hidden>Скинути фільтри</button>
+    <button class="btn" id="fx" title="Завантажити в Excel задачі, які відповідають фільтрам, за весь рік">Завантажити в Excel</button>
+    <span class="note" id="fxs" role="status" style="margin:0"></span>
   </div>
 </nav>
 
@@ -625,7 +627,7 @@ function vMe(){
   const mx=Math.max(30,...L);const next4=L.slice(w0,w0+4).reduce((a,b)=>a+b,0);
   const bk=BOOK.filter(r=>r[0].split(', ').includes(me));
   const mtMine=mine.filter(t=>t.f.includes('mt')&&P(t.d)>=today).slice(0,1)[0];
-  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Посилання саме для вас: додайте #me-${SLUG[me]} до адреси сторінки або натисніть кнопку.</p></div><div class="btns"><button class="btn k" id="mel">Копіювати моє посилання</button></div></div>${pick}
+  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Посилання саме для вас: додайте #me-${SLUG[me]} до адреси сторінки або натисніть кнопку.</p></div><div class="btns"><button class="btn k" id="mex">Завантажити мої задачі в Excel</button><button class="btn" id="mel">Копіювати моє посилання</button></div></div><p class="note" id="mexs" role="status" style="margin:-6px 0 10px"></p>${pick}
   <div class="lgrid" style="margin-bottom:18px"><div class="lc"><b>${Math.round(L[w0]||0)} год</b><span>цей тиждень</span></div><div class="lc"><b>${Math.round(next4)} год</b><span>наступні 4 тижні</span></div><div class="lc"><b>${wk(w0).length}</b><span>задач цього тижня</span></div><div class="lc"><b>${mtMine?fmt(P(mtMine.d)):'—'}</b><span>${mtMine?'наступна відправка в Medicom':'Medicom — не ваша задача'}</span></div></div>
   <h3 style="font-size:16px;margin:0 0 6px">Навантаження по тижнях</h3><div class="rs" style="margin-bottom:20px"><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(22px,1fr);align-items:end;height:90px;gap:2px;min-width:max-content">${L.map((v,i)=>`<button data-w="${i}" title="${fmt(S0+i*7*DAY)}: ${Math.round(v)} год" style="border:0;padding:0;cursor:pointer;height:${Math.max(2,v/mx*86)}px;background:${v>30?'var(--red)':i===w0?'var(--ink)':'color-mix(in srgb,var(--ink) 45%,var(--bg))'}"></button>`).join('')}</div></div>`;
   if(bk.length)h+=`<h3 style="font-size:16px;margin:0 0 6px">Мої фіксовані дні</h3><div class="tbl" style="margin-bottom:20px"><table><tbody>${bk.map(r=>`<tr><td><b>${r[1]}</b></td><td>${r[2]}</td><td class="d">${nextOf(r[3]).slice(0,4).map(t=>fmt(P(t.d))).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;
@@ -634,8 +636,51 @@ function vMe(){
   const rest={};for(let w=w0+4;w<NW;w++){const a=S0+w*7*DAY;const k=new Date(a).toISOString().slice(0,7);(rest[k]=rest[k]||[]).push(w)}
   if(Object.keys(rest).length)h+=`<h3 style="font-size:20px;margin:26px 0 8px">Далі — весь рік по місяцях</h3><p class="note" style="margin:0 0 10px">Натисніть на місяць, щоб розгорнути тижні.</p>`+Object.entries(rest).map(([k,ws])=>{const hrs=ws.reduce((x,w)=>x+(L[w]||0),0);const n=ws.reduce((x,w)=>x+wk(w).filter(t=>{const a=S0+w*7*DAY;return P(t.d)>=a}).length,0);return `<details class="mo2"><summary>${MNOM[+k.slice(5)-1]} ${k.slice(0,4)} <span class="sm">${n} задач · ≈${Math.round(hrs)} год</span></summary>${ws.map(w=>wkHtml(w,'Тиждень')).join('')}</details>`}).join('');
   $('#main').innerHTML=h;
+  $('#mex').onclick=()=>exportXlsx(me,false,$('#mexs'));
   $('#mel').onclick=e=>{const u=location.href.split('#')[0]+'#me-'+SLUG[me];navigator.clipboard.writeText(u).then(()=>e.target.textContent='Скопійовано',()=>e.target.textContent=u)};
   $('#main').querySelector('.rs').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;state.w=+b.dataset.w;state.p=me;$('#fp').value=me;save();location.hash='week'};
+}
+
+// ---------- Excel export ----------
+let XL=null;
+const loadXL=()=>XL||(XL=new Promise((ok,no)=>{if(window.XLSX)return ok(window.XLSX);const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';sc.onload=()=>ok(window.XLSX);sc.onerror=()=>{XL=null;no(new Error('lib'))};document.head.appendChild(sc)}));
+const ldate=ms=>{const d=new Date(ms);return new Date(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())};
+async function saveFile(name,blob){
+  if(window.claude&&typeof window.claude.use==='function'){
+    const dl=await Promise.race([window.claude.use('downloads'),new Promise(r=>setTimeout(()=>r('t'),8000))]).catch(()=>null);
+    if(dl&&dl!=='t'){try{await dl.save({filename:name,data:blob});return 'saved'}catch(e){if(e&&e.code==='declined')return 'declined';if(e&&e.code==='rate_limited')return 'busy';return 'fail'}}
+  }
+  try{const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return 'saved'}catch(e){return 'fail'}
+}
+async function exportXlsx(person,useFilters,statusEl){
+  const say=t=>{if(statusEl)statusEl.textContent=t};
+  say('Готуємо файл…');
+  let X;try{X=await loadXL()}catch(e){say('Не вдалося завантажити модуль Excel. Перевірте інтернет і спробуйте ще раз.');return}
+  const L0=load();const today=P(D.today);
+  let T=D.tasks.filter(t=>t.k!=='hol');
+  if(person)T=T.filter(t=>t.o.includes(person));
+  if(useFilters)T=T.filter(visible);
+  T.sort((a,b)=>P(a.d)-P(b.d)||a.t.localeCompare(b.t));
+  const SN=k=>(D.streams.find(x=>x[0]===k)||[])[1]||k;
+  const head=['Початок','Кінець','День','Тиждень з','Задача','Напрям','Запуск / дроп','Хто'].concat(person?['Мої год']:[]).concat(['Год усього','Позначки','Примітка','Щотижнева','Виконано']);
+  const rows=T.map(t=>{const a=P(t.d),b=P(t.e),wk=S0+wi(a)*7*DAY;const tot=Object.values(t.h||{}).reduce((x,y)=>x+y,0);
+    return [ldate(a),ldate(b),DN[(new Date(a).getUTCDay()+6)%7],ldate(wk),t.t,SN(t.s),LN(t.L)+(GR(t.L)?' (не підтверджено)':''),t.o.join(', ')].concat(person?[+(t.h[person]||0)]:[]).concat([+tot.toFixed(1),t.f.filter(f=>FL[f]).map(f=>FL[f][0]).join(', '),t.n||'',t.f.includes('weekly')?'так':'',done[t.id]?'так':''])});
+  const ws=X.utils.aoa_to_sheet([head].concat(rows),{cellDates:true,dateNF:'dd\\.mm\\.yyyy'});
+  ws['!cols']=[11,11,5,11,60,18,16,26].concat(person?[8]:[]).concat([9,22,60,10,9]).map(w=>({wch:w}));
+  ws['!autofilter']={ref:X.utils.encode_range({s:{r:0,c:0},e:{r:Math.max(1,rows.length),c:head.length-1}})};
+  const ppl=person?[person]:D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak');
+  const lrows=[];for(let w=0;w<NW;w++){const a=S0+w*7*DAY;lrows.push([ldate(a),ldate(a+6*DAY)].concat(ppl.map(p=>Math.round(((L0[p]||[])[w]||0)*10)/10)))}
+  const ws2=X.utils.aoa_to_sheet([['Тиждень з','по'].concat(ppl.map(p=>p+', год'))].concat(lrows),{cellDates:true,dateNF:'dd\\.mm\\.yyyy'});
+  ws2['!cols']=[11,11].concat(ppl.map(()=>({wch:12}))).map(w=>typeof w==='number'?{wch:w}:w);
+  const flt=[person?'Людина: '+person:(state.p?'Людина: '+state.p:'Усі люди'),useFilters&&state.s?'Напрям: '+SN(state.s):'',useFilters&&state.q?'Пошук: '+state.q:'',useFilters&&state.nw?'Без щотижневих':''].filter(Boolean).join(' · ');
+  const ws3=X.utils.aoa_to_sheet([['Календар маркетингу CORE — експорт'],['Вивантажено',new Date().toLocaleString('uk-UA')],['Що всередині',flt],['Задач',rows.length],[''],['Календар оновлюється. Щоб мати актуальні дати, завантажте файл знову.'],['«Виконано» — позначки, які ви ставили в цьому браузері.'],['Сторінка',location.href.split('#')[0]]]);
+  ws3['!cols']=[{wch:22},{wch:70}];
+  const wb=X.utils.book_new();X.utils.book_append_sheet(wb,ws,'Задачі');X.utils.book_append_sheet(wb,ws2,'Навантаження');X.utils.book_append_sheet(wb,ws3,'Про файл');
+  const buf=X.write(wb,{bookType:'xlsx',type:'array',cellDates:true});
+  const nm='CORE_календар_'+(person||state.p||'усі')+'_'+new Date().toISOString().slice(0,10)+'.xlsx';
+  const r=await saveFile(nm,new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));
+  say(r==='saved'?`Готово: ${rows.length} задач у файлі «${nm}».`:r==='declined'?'Збереження скасовано.':r==='busy'?'Зачекайте кілька секунд і спробуйте ще раз.':'Не вдалося зберегти файл тут. Відкрийте календар у браузері на комп’ютері.');
+  setTimeout(()=>say(''),8000);
 }
 
 function vSearch(){
@@ -649,7 +694,7 @@ function vSearch(){
   document.querySelectorAll('.sq-w').forEach(a=>a.onclick=e=>{e.preventDefault();state.w=Math.min(NW-1,Math.max(0,+a.dataset.w));state.q='';$('#fq').value='';if(location.hash==='#week')render();else location.hash='#week'});
 }
 const VIEWS={me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules};
-function syncReset(){const on=!!(state.p||state.s||state.q||state.nw);const b=$('#fr');if(b)b.hidden=!on}
+function syncReset(){const on=!!(state.p||state.s||state.q||state.nw);const b=$('#fr');if(b)b.hidden=!on;const x=$('#fx');if(x)x.textContent=on?'Завантажити в Excel (за фільтрами)':'Завантажити в Excel'}
 function render(){
   const hs=location.hash.slice(1);let me0='';try{me0=localStorage.getItem('corecal-me')||''}catch(e){}
   state.view=hs.startsWith('me')?'me':VIEWS[hs]?hs:(me0?'me':'week');
@@ -669,6 +714,7 @@ fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   $('#fw').onchange=e=>{state.nw=e.target.checked;render()};
   let qt;$('#fq').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value;render()},200)};
   $('#main').addEventListener('change',e=>{const c=e.target.closest('input[data-id]');if(!c)return;if(c.checked)done[c.dataset.id]=1;else delete done[c.dataset.id];c.closest('.t').classList.toggle('done',c.checked);save()});
+  $('#fx').onclick=()=>exportXlsx('',true,$('#fxs'));
   $('#fr').onclick=()=>{state.p='';state.s='';state.q='';state.nw=false;$('#fp').value='';$('#fs').value='';$('#fq').value='';$('#fw').checked=false;render()};
   window.addEventListener('hashchange',()=>{render();const m=$('#main');const top=m.getBoundingClientRect().top;if(top>window.innerHeight*0.6||top<0){const bar=document.querySelector('.bar');const off=(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+8;window.scrollTo({top:window.scrollY+top-off,behavior:'instant'})}});
   render();
