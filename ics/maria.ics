@@ -1,0 +1,5467 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Марія
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d5a411f5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:CRO етап 2: погодити договір на місяці 2
+ –4 ($1\,600/міс.)
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2824aba@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Бриф Валентина: пара Black + White\, ринки\, 
+ KPI
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:919b80bb@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261218
+SUMMARY:Project Brief «Літній колір» для Medicom — під
+ готувати і надіслати
+DESCRIPTION:Хто: Міна\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9ae36f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Сайт: оновити гарантію на 3 роки — ст
+ орінка гарантії\, FAQ\, PDP\, політики
+DESCRIPTION:Хто: Марія\, Розробник\nГодини: 1\nТо
+ ді реклама з «3-year warranty» відповідатиме са
+ йту. Сказати Netpeak оновити гарантію в trust ba
+ r листів.\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc56be7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Netpeak email: доступ Google Postmaster для bearbrick.audi
+ o
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4cd30900@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:620937ae@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a379ede@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Пост: день народження бренду (з уже п
+ огоджених фото)
+DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1\nНові з
+ ображення не встигнуть пройти Medicom (2 тиж
+ ні). Перший дроп — грудень 2023. Без знижок.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b32bcd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
+ ідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
+ дини: 1\nОдразу після зустрічі Джеймс роб
+ ить апрув — так Олег і Джеймс працюють в 
+ одному ритмі: Олег здає до четверга\, апр
+ ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:302d6c41@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Внутрішнє погодження пакета Валенти
+ н
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:388b275c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Згода на підписку при оформленні зам
+ овлення: формулювання по ринках\, термін 
+ повернення
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:642feb88@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c1218ce@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:672c6c4e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4abd463d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a000b02c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
+ ідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
+ дини: 1\nОдразу після зустрічі Джеймс роб
+ ить апрув — так Олег і Джеймс працюють в 
+ одному ритмі: Олег здає до четверга\, апр
+ ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88b8685b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88b8685b1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\n25.12 — Різдво\,
+  пост заздалегідь.\nКалендар: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95504c7c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07666915@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Відібрати пости на січень з уже пого
+ джених матеріалів (≈13) і передати SMM
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 2\nДжейм
+ с — у щотижневому апруві (2 год) або в арт-
+ дирекшн місячного брифу\, окремо не раху
+ ємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d197c28@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67f1e70f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
+ ідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
+ дини: 1\nОдразу після зустрічі Джеймс роб
+ ить апрув — так Олег і Джеймс працюють в 
+ одному ритмі: Олег здає до четверга\, апр
+ ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0026bdf9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3891f6b8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59a648ef@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ланцюжки: кошик\, checkout — без знижки
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nП
+ означки: орієнтовно\nНаша участь: Настя і
+  Марія — погодження\, правки\, рішення.\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e982e9b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:SEO M1: вступна зустріч\, KPI\, ринки\, типи
+  сторінок
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nС
+ тарт пілоту — січень 2027 (припущення\, уто
+ чнити з Netpeak). Комісія Netpeak: $2\,200 / $1\,600 / $1\,60
+ 0. Наша участь: Настя і Марія — погодженн
+ я\, правки\, рішення.\nКалендар: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ee2281@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270106
+SUMMARY:Доступи для Netpeak SEO: GA4\, Search Console\, GTM\, Bin
+ g
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1700e859@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Механіка пари: бандл чи сторінка з дв
+ ома товарами — вирішити · Валентин
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8659b554@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Онбординг SMM: зустріч\, бриф\, доступи 
+ (Instagram\, Meta Business Suite\, Drive)\, бренд-бук\, табли
+ ця Саймона
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 1\nПог
+ одити KPI: охоплення\, ER\, приріст підписни
+ ків\, переходи на сайт\, частка контенту д
+ ля реклами.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ced9c90a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Пост SMM (з уже погоджених матеріалів)
+DESCRIPTION:Хто: Марія\nГодини: 0.5\nПеренесено з 
+ 01.01.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-co
+ re-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e7d1b59@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc402065@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270107
+SUMMARY:Шоуріл Core: бриф — ідеї\, референси\, с
+ ценарій\, хронометраж\, формати 16:9 / 9:16 / 4:5
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 2\nМет
+ а — теплі аудиторії до весни і дропу 1 че
+ рвня: перегляди 50/75% → ретаргет Core і waitlist.
+  Арт-дирекшн Джеймса — у брифі.\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d692cae0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c8e0e01@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Погодити контент-план SMM на лютий
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nДалі SMM 
+ виробляє пости на лютий з 08.01\, щоб встигн
+ ути в Medicom до 18.01.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac138af2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Вітальна серія з раннім доступом (бе
+ з коду)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nП
+ означки: орієнтовно\nНаша участь: Настя і
+  Марія — погодження\, правки\, рішення.\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d03be584@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:Попап і футер-форма: «ранній доступ д
+ о кожного дропу»
+DESCRIPTION:Хто: Netpeak\, Розробник\, Настя\, Марія\
+ nГодини: 1\nПозначки: орієнтовно\nНаша уча
+ сть: Настя і Марія — погодження\, правки\,
+  рішення.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de76f3ec@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: структура (конкуренти\, асортиме
+ нт)\, URL у межах Shopify + план 301
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd1a9ac@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: техзавдання — пагінація\, карта 
+ сайту (перевірка)\, мета-теги\, H1\, hreflang
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed85e836@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee338691@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:PDP live + реклама + пост — Валентин
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2af0b1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32f9d92f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: ТЗ на аналітику — узгодити з ком
+ андою CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89bbab12@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67b36c23@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60b91c1a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Рішення: закрити Mailchimp до продовженн
+ я 27.01
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 0.5\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1291168@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe576052@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Шоуріл: апрув на креативній зустрічі
+  + правки
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві. Джеймс 
+ — у щотижневому апруві (2 год) або в арт-д
+ ирекшн місячного брифу\, окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:933bb6d9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:SEO M1: стратегія на 3 місяці — погодити
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12508f95@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5f8ceb@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01835f20@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3578fa1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Email: Валентин (US)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73176e4d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e189dbd6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a43d7bb1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ланцюжок після покупки + NPS + запит ві
+ дгуку
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nП
+ означки: орієнтовно\nНаша участь: Настя і
+  Марія — погодження\, правки\, рішення.\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:225d8207@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Старт локалізації: мова фази 1 — 繁體
+ 中文 для HK\, TW\, Macau\; обсяг сторінок\, бюджет
+ \, підрядник
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: рішення\nДані Shopify\, червень–грудень 2
+ 026: HK $41\,9k + TW $18\,7k (≈17% продажів)\, HK — ринок
+  №2 після US. Англійська лишається для US\, C
+ A\, SG\, UK\, AU\, MY. Translate & Adapt уже встановлено\, 
+ мова поки лише англійська.\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92645824@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Levanta: старт — договір і тариф\, цілі (п
+ родажі через креаторів\, частка в оборот
+ і)\, ринки US/HK/SG
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: рішення\nLevanta — платформа афіліатів і
+  креаторів (є застосунок для Shopify): маркет
+ плейс креаторів\, семплінг\, трекінг прод
+ ажів\, виплати. Модель на їхньому лендінг
+ у для Shopify: платформа + 4% від продажів\, як
+ і привели їхні афіліати — уточнити умов
+ и.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2888b9b0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: ТЗ на перелінковку + ТЗ для копір
+ айтера (від 10)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a371942@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:473b89e9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:681786a9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Правові сторінки (умови\, конфіденці
+ йність): перекладати чи лишити EN з приміт
+ кою — рішення
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 0.5\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1fbe9e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Levanta: гайдлайн для креаторів (що можн
+ а і не можна\, фото\, меседжі) + бриф
+DESCRIPTION:Хто: Саймон\, Марія\nГодини: 2\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-m
+ aria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51d52222@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2139576@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783fc70f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Огляд зразка: go / no-go · Літній колір
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f76e71bd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2641badb@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:Levanta: перші 20–30 креаторів US/HK/SG — мар
+ кетплейс Levanta + ті\, хто вже згадує бренд
+DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3498b7b4@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEO M2: аудит E-E-A-T\, рекомендації (команд
+ а\, Rinaro\, кейси)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00ebcb1d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Звіт по Валентину
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e09c9928@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb00e10@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270222
+SUMMARY:Ідеї і референси кампанії дропу → у 
+ місячний бриф (арт-дирекшн Джеймса) · Літ
+ ній колір
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 3\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0cca09@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Лі
+ тній колір
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 4\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62d287d7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448b52ad@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c885d8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8724a9ac@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98dae333@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c4a6f8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d152b20@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5e36ac@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Levanta: запуск програми\, відправка пер
+ ших зразків
+DESCRIPTION:Хто: Марія\, Юля\nГодини: 2\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb1dae8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: пілот посилань до $500 (3–5 погодже
+ них розміщень)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71e46cf2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86422150@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a16c300b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3bfab36@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb3c0654@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:809ff088@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: річна SEO + GEO стратегія з бюджетом
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e366b97@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
+ ючові меседжі\, фото і відео\, тексти\, рин
+ ки — Літній колір
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:032a6338@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a905b46@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:142b0a07@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87089f3f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cca4159@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Літній колір
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88ef71fa@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baa4f41e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:138cc1e4@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Go / no-go: публікація 繁中 29.03
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 0.5\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08f8faaf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b520c0bf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Бриф на рекламні креативи дропу: waitlis
+ t\, тизер\, запуск\, ретаргет\; 4:5\, 9:16\, 1:1\, ві
+ део · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8380610@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Квартальний перегляд: стратегія\, бю
+ джет\, календар дропів
+DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32916e33@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Рішення: продовжувати SEO після пілот
+ у? KPI vs baseline
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e18ddea1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8afbf153@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d14a2a8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811a32a9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · Л
+ ітній колір
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3688aac@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d02b7e35@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b4a4fc2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47377a31@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ec4e66@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3f0c7e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:119e5c2b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:83b0af35@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Медіа-лист і BuzzStream · Літній колір
+DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825f0689@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff99927c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d891cbc@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:388c306f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · BB1
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd1d347@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270427
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Літній колір
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9eee4ac5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Бриф на рекламні креативи дропу: waitlis
+ t\, тизер\, запуск\, ретаргет\; 4:5\, 9:16\, 1:1\, ві
+ део · BB1
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06ed28bf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a94379bd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e496113a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e9aeca@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0772f5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270504
+SUMMARY:Project Brief «Halloween» для Medicom — підготуват
+ и і надіслати
+DESCRIPTION:Хто: Міна\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de5ab8c1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1b42934@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:600cd5e4@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25c0259b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ec84ed8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+SUMMARY:Levanta: креатори під дроп — бриф\, посил
+ ання\, зразки (з ранніх) · Літній колір
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae20e74f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f72a61da@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Прес-кіт · Літній колір
+DESCRIPTION:Хто: Марія\nГодини: 4\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5941c05c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270525
+SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
+  Літній колір
+DESCRIPTION:Хто: Марія\nГодини: 3\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e380143@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0213b5ca@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:QA 2 сайту\, тест оформлення замовленн
+ я · Літній колір
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce80c15@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · BB1
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddbff8f2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fae1e4c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Літній колір
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:294bca53@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cce89425@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c14a88f3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3f7dd3b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Бриф PDP-сторінки події: структура\, ме
+ седжі\, фото\, тексти\, ринки — Qixi
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a0cf955@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Бриф: ринки\, меседж\, KPI · Qixi
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beb2cf21@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9f3e53@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Літній колір
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nГодини: 2\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-m
+ aria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202116b8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Медіаплан події: бюджет\, ринки\, ауди
+ торії · Qixi
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96b1ee26@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1aadd5fc@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87270ac3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:883fb7b3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Levanta: рішення після 3 місяців — масшт
+ абувати чи ні (продажі\, ціна продажу чер
+ ез креатора vs Meta)
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f628a06@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Внутрішній апрув креативів події · Qi
+ xi
+DESCRIPTION:Хто: Джеймс\, Настя\, Марія\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
+ ітній колір
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c7153c6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:Концепт онлайн-адвента: 24 вікна\, мех
+ аніка без знижок · Адвент
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 6\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0de66440@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ca466f9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17c3c329@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76655cdd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Follow-up медіа · Літній колір
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a420869@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08b88ba8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0085d6b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c13cf47@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Рішення по фазі 2: результати 繁中 і на
+ ступна мова — 简体中文 (MY\, SG\, CN)\, 한국어\, ไท
+ ย чи Español (MX)
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: рішення\nКритерії: конверсія HK/TW на 繁
+ 中 вища\, ніж на EN\; частка сесій 繁中 ≥30% у H
+ K/TW. Фаза 2 ≈ 8 тижнів\, go-live не в код-фриз 1 ч
+ ервня (25.05–08.06) — реалістично серпень. Та
+ м же — чи робимо листи Yespo на 繁中.\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3410c8e6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:Технічне рішення: сторінка-календар 
+ на сайті · Адвент
+DESCRIPTION:Хто: Розробник\, Настя\, Марія\nГоди
+ ни: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4051806@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52e2904e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · BB1
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d974070a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · 
+ Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b784a43@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b9f0873@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8e41b1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270622
+SUMMARY:Project Brief «Перевипуск» для Medicom — підг
+ отувати і надіслати
+DESCRIPTION:Хто: Міна\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30be7ba5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14ac5b1f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1174a7e8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:505c25da@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61482bea@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Квартальний перегляд: стратегія\, бю
+ джет\, календар дропів
+DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:584e1830@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf1dada@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Огляд зразка: go / no-go · Halloween
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1215a758@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Висновки для наступного дропу · Літн
+ ій колір
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a80a467@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4cc3cc04@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7caf9e41@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ЗАПУСК BB1 (продукт — окремий план)
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nП
+ означки: уточнити\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fba5788@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d19c4f36@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270709
+SUMMARY:План контенту 24 вікон · Адвент
+DESCRIPTION:Хто: Саймон\, Настя\, Марія\nГодини: 2
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:946ceb3a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:794e9c07@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dc4258c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab888920@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Лист під подію · Qixi
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97d04b0d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:271a9372@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26ecf88f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db2cc74c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270721
+SUMMARY:Ідеї і референси кампанії дропу → у 
+ місячний бриф (арт-дирекшн Джеймса) · Hallow
+ een
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 3\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:719c3acf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Hall
+ oween
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 4\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + реклама + пост · Qixi
+DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
+ -maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05c380b6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2ced1f0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19166691@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d1594c0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270817
+SUMMARY:Виробництво контенту 24 вікон: ідеї і 
+ референси — Настя\, Марія\; реалізує SMM · 
+ Адвент
+DESCRIPTION:Хто: SMM\, Олег\, Настя\, Марія\nГодини:
+  2\nЗакінчуємо до тижня зйомки Halloween (−73).\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1fe05@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b565c734@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:742bd53a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57716b18@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fce3789a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270803
+SUMMARY:Project Brief «CNY 2028» для Medicom — підготуват
+ и і надіслати
+DESCRIPTION:Хто: Міна\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:974c8174@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19ff267e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5201a088@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab091cca@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72e04864@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ddec459@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ecf699@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12810270@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270814
+SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
+ ючові меседжі\, фото і відео\, тексти\, рин
+ ки — Halloween
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16c0a8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Огляд зразка: go / no-go · Перевипуск
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f31cbe02@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85373cd9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8dc085b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c335c22@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Halloween
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dca20aad@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0206c902@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Бриф на рекламні креативи дропу: waitlis
+ t\, тизер\, запуск\, ретаргет\; 4:5\, 9:16\, 1:1\, ві
+ део · Halloween
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:669e65b0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b595978@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d34b97c3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc01661@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270902
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · Hal
+ loween
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3d4749@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6476be@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53703bb6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270907
+SUMMARY:Ідеї і референси кампанії дропу → у 
+ місячний бриф (арт-дирекшн Джеймса) · Пер
+ евипуск
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 3\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4066f9f7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270905
+SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Пе
+ ревипуск
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 4\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc54f34f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8777862@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adc4648a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c499f53@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0eebf7e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba75295@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a6949bb@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Медіа-лист і BuzzStream · Halloween
+DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b3368f7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f970ee@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7851768c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4376fb8c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Halloween
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:005c0fce@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d428b5c9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed07a282@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Огляд зразка: go / no-go · CNY 2028
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5a824a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Квартальний перегляд: стратегія\, бю
+ джет\, календар дропів
+DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46de8e2a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13c8dcd8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3fffbc@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270930
+SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
+ ючові меседжі\, фото і відео\, тексти\, рин
+ ки — Перевипуск
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25ada152@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26366a30@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed3e7b6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9969706a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Levanta: креатори під дроп — бриф\, посил
+ ання\, зразки (з ранніх) · Halloween
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6abb1abe@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb6bdb68@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Перевипуск
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0bafa9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:676a7db5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d57f4c59@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Бриф на рекламні креативи дропу: waitlis
+ t\, тизер\, запуск\, ретаргет\; 4:5\, 9:16\, 1:1\, ві
+ део · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32c9ebc3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Прес-кіт · Halloween
+DESCRIPTION:Хто: Марія\nГодини: 4\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9369c371@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271022
+SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
+  Halloween
+DESCRIPTION:Хто: Марія\nГодини: 3\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71854052@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:QA 2 сайту\, тест оформлення замовленн
+ я · Halloween
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce19ab81@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d1df99@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:460c00a5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Halloween
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1689dd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23735479@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271019
+SUMMARY:Ідеї і референси кампанії дропу → у 
+ місячний бриф (арт-дирекшн Джеймса) · CNY 20
+ 28
+DESCRIPTION:Хто: Настя\, Марія\, SMM\nГодини: 3\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed0ba4e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · CNY 
+ 2028
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 4\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bdce999@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · П
+ еревипуск
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:27a21356@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc49eef3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdb7abc@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a9d1b2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Halloween
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nГодини: 2\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-m
+ aria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:013f5591@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Медіаплан адвента: кампанія на трафі
+ к на сторінку адвента — бюджет\, ринки\, а
+ удиторії · Адвент
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc832a7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faacb378@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:169be08c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d444d34a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62baef06@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
+ lloween
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b937ba29@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271101
+SUMMARY:Медіа-лист і BuzzStream · Перевипуск
+DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2692b55e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b93d6b7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Follow-up медіа · Halloween
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc1f272@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:QA адвента\, тест на телефоні · Адвент
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fb6e06a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a12a59d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23137bd7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad08f0d0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271109
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Перевипуск
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:719f3a0d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e36b7903@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e438e850@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
+ ючові меседжі\, фото і відео\, тексти\, рин
+ ки — CNY 2028
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:49616cd5@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d10b632@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · H
+ alloween
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:QA реклами адвента + апрув старту · Ад
+ вент
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a573b40@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f833f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Тизер адвента: пост + лист · Адвент
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 1\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7baa77@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · CNY 2028
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cfaf882@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16d8ad16@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Бриф на рекламні креативи дропу: waitlis
+ t\, тизер\, запуск\, ретаргет\; 4:5\, 9:16\, 1:1\, ві
+ део · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bc71a6c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+SUMMARY:Levanta: креатори під дроп — бриф\, посил
+ ання\, зразки (з ранніх) · Перевипуск
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e55594c1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa426b76@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6a51c22c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18d8af89@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Прес-кіт · Перевипуск
+DESCRIPTION:Хто: Марія\nГодини: 4\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32dede5f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271208
+SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
+  Перевипуск
+DESCRIPTION:Хто: Марія\nГодини: 3\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:842e1985@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271126
+SUMMARY:QA 2 сайту\, тест оформлення замовленн
+ я · Перевипуск
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c8f520@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8ff4cf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf754f92@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Висновки для наступного дропу · Hallowee
+ n
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee3f52e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · CNY
+  2028
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6b8690b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Перевипуск
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:603628a9@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Старт адвента: вікно 1 · Адвент
+DESCRIPTION:Хто: Марія\, Влад\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81fd36b1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da6f0762@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfcb16ad@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271211
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf3ed46@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nДжеймс — у щотижневому апруві (2 год) аб
+ о в арт-дирекшн місячного брифу\, окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa425b30@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7580a88@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Перевипуск
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nГодини: 2\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-m
+ aria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7f2a991@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72946841@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:Медіа-лист і BuzzStream · CNY 2028
+DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e7b5bf@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Квартальний перегляд: стратегія\, бю
+ джет\, календар дропів
+DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b09273bc@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Погодити гіпотези CRO місяця
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b720c5dd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
+ еревипуск
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb93cb29@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Пост: день народження бренду
+DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1\nПакет 
+ у Medicom — до 1.12.\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c21899f7@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55de2562@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · CNY 2028
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c11110b3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Follow-up медіа · Перевипуск
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6cdeb6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8305d476@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2f702f3@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803e8a95@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
+ Наша участь: Настя і Марія — погодження\,
+  правки\, рішення.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a3f38bb@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e950ace8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · 
+ Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9bbbf493@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202b3a8a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32f55fad@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+SUMMARY:Levanta: креатори під дроп — бриф\, посил
+ ання\, зразки (з ранніх) · CNY 2028
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c8265fd@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Звіт по адвенту · Адвент
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c857a3e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38dbff5d@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280108
+SUMMARY:Прес-кіт · CNY 2028
+DESCRIPTION:Хто: Марія\nГодини: 4\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67878667@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280119
+SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
+  CNY 2028
+DESCRIPTION:Хто: Марія\nГодини: 3\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adbf7591@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280107
+SUMMARY:QA 2 сайту\, тест оформлення замовленн
+ я · CNY 2028
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32043f82@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9462b21a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Levanta: звіт місяця — продажі через кре
+ аторів\, комісії\, топ-креатори\; добір но
+ вих
+DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c08174@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · CNY 2028
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a2f311b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8119533b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Висновки для наступного дропу · Пере
+ випуск
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b55db59e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d661027@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f52d71@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · CNY 2028
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nГодини: 2\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-m
+ aria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ec4f8af@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a47888@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d904418@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Зустріч Влад × Настя × Марія: реклама
+  і звіт тижня — результати\, бюджети\, кре
+ ативи\, рішення
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
+ Y 2028
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e324f89@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Креативна зустріч 1 год: Настя\, Марія
+ \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
+ З\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
+ \nГодини: 1\nОдразу після зустрічі Джеймс 
+ робить апрув — так Олег і Джеймс працюют
+ ь в одному ритмі: Олег здає до четверга\, 
+ апрув того ж дня.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:998b33c6@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
+ аша участь: Настя і Марія — погодження\, 
+ правки\, рішення.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb60989c@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:Follow-up медіа · CNY 2028
+DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c64ba80@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · C
+ NY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed0bf4e@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Висновки для наступного дропу · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-mar
+ ia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Бриф на лютий: Core\, дропи\, SMM\, розсилк
+ и\, реклама — ідеї і референси + арт-дирек
+ шн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Інтер’єр і лайфстайл. В
+ алентин 14.02\, LNY 6.02.\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Апрув дизайну розсилок на лютий і пр
+ авки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Email Core 1 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nПозначк
+ и: уточнити\nВихідний → понеділок. У вкла
+ дці Core (Critical Path) розсилки лютого — 6\, 11\, 16.
+ 02. Узгодити з Netpeak\, який план лишаємо.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Email Core 2 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nПозначк
+ и: уточнити\nУ вкладці Core (Critical Path) розсил
+ ки лютого — 6\, 11\, 16.02. Узгодити з Netpeak\, яки
+ й план лишаємо.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Email Core 3 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nПозначк
+ и: уточнити\nУ вкладці Core (Critical Path) розсил
+ ки лютого — 6\, 11\, 16.02. Узгодити з Netpeak\, яки
+ й план лишаємо.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Бриф на березень: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Звук і технологія + Інтер’єр і лайф
+ стайл. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Апрув дизайну розсилок на березень і
+  правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Email Core 1 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Email Core 2 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Email Core 3 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Бриф на квітень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Інтер’єр і лайфстайл + Подарунок. \n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Апрув дизайну розсилок на квітень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Email Core 1 (квітень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Email Core 2 (квітень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Email Core 3 (квітень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Бриф на травень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Ікона: диза
+ йн-статемент. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Апрув дизайну розсилок на травень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Email Core 1 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Email Core 2 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Email Core 3 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Бриф на червень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Подарунок. 
+ День батька — 20.06.\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Апрув дизайну розсилок на червень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Email Core 1 (червень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. Тиждень запуску «Літній к
+ олір» — перенесено з 07.06\, щоб не більше 3 
+ листів на тиждень. \nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Email Core 2 (червень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Email Core 3 (червень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Бриф на липень: Core\, дропи\, SMM\, розсил
+ ки\, реклама — ідеї і референси + арт-дире
+ кшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Соціальний доказ + Подарунок. \nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
+ -maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Апрув дизайну розсилок на липень і п
+ равки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Email Core 1 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Email Core 2 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. Тиждень запуску «Qixi» — пе
+ ренесено з 12.07\, щоб не більше 3 листів на 
+ тиждень. \nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Email Core 3 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nТиждень
+  запуску «Qixi» — перенесено з 16.07\, щоб не 
+ більше 3 листів на тиждень. \nКалендар: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Бриф на серпень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Інтер’єр і лайфстайл + Звук і техно
+ логія. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Апрув дизайну розсилок на серпень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Email Core 1 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Email Core 2 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Email Core 3 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Бриф на вересень: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Звук і технологія + Ікона: дизайн-ст
+ атемент. \nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Апрув дизайну розсилок на вересень і
+  правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Email Core 1 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Email Core 2 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Email Core 3 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Бриф на жовтень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Соціальний 
+ доказ. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Апрув дизайну розсилок на жовтень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Email Core 1 (жовтень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Email Core 2 (жовтень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Email Core 3 (жовтень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Бриф на листопад: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Ікона: дизайн-статемент + Подарунок
+ . \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Апрув дизайну розсилок на листопад і
+  правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Email Core 1 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Email Core 2 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Email Core 3 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Бриф на грудень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Колекція і очікування. 
+ Доставка до Різдва — дедлайн у рекламі 
+ ≈17.12 (уточнити з Юлею).\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Апрув дизайну розсилок на грудень і 
+ правки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Email Core 1 (грудень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nТиждень
+  запуску «Адвент» — перенесено з 06.12\, що
+ б не більше 3 листів на тиждень. \nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Email Core 2 (грудень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. Тиждень запуску «Перевип
+ уск» — перенесено з 13.12\, щоб не більше 3 л
+ истів на тиждень. \nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Email Core 3 (грудень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nТиждень
+  запуску «Перевипуск» — перенесено з 16.12
+ \, щоб не більше 3 листів на тиждень. \nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
+ -maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-b@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Бриф на січень: Core\, дропи\, SMM\, розсил
+ ки\, реклама — ідеї і референси + арт-дире
+ кшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Колекція і очікування. C
+ NY 2028 — 26.01 (APAC).\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-ga@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Апрув дизайну розсилок на січень і п
+ равки для Netpeak
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
+ ки: заброньований день\nМи апрувимо і дає
+ мо правки\; Netpeak вносить до відправки.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e0@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Email Core 1 (січень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e1@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Email Core 2 (січень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e2@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+SUMMARY:Email Core 3 (січень)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nВихідни
+ й → понеділок. \nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-02-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Погодити візуали 12 постів SMM на лютий
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-03-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Погодити візуали 12 постів SMM на берез
+ ень
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-04-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Погодити візуали 12 постів SMM на квіте
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-05-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Погодити візуали 12 постів SMM на траве
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-06-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Погодити візуали 12 постів SMM на черве
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-07-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Погодити візуали 12 постів SMM на липен
+ ь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-08-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Погодити візуали 12 постів SMM на серпе
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-09-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Погодити візуали 12 постів SMM на верес
+ ень
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-10-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Погодити візуали 12 постів SMM на жовте
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-11-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Погодити візуали 12 постів SMM на листо
+ пад
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-12-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Погодити візуали 12 постів SMM на груде
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2028-01-01a@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Погодити візуали 12 постів SMM на січен
+ ь
+DESCRIPTION:Хто: Марія\, Джеймс\nГодини: 3\nПозна
+ чки: заброньований день\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./#me-maria
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

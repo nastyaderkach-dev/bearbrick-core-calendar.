@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Юля (без щотижневих)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:13f1bfa4@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Levanta: бюджет і логістика зразків для 
+ креаторів (скільки\, кому\, звідки)
+DESCRIPTION:Хто: Настя\, Юля\nГодини: 1\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5e36ac@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Levanta: запуск програми\, відправка пер
+ ших зразків
+DESCRIPTION:Хто: Марія\, Юля\nГодини: 2\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfee315f@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270518
+SUMMARY:Відвантаження на склад HK · Літній ко
+ лір
+DESCRIPTION:Хто: Міна\, Юля\nГодини: 2\nПозначки: 
+ ризик\nПродуктовий ланцюжок зсунуто: ста
+ ртував пізно.\nКалендар: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72b80b13@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Відвантаження на склад HK · Halloween
+DESCRIPTION:Хто: Міна\, Юля\nГодини: 2\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74ffdf84@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Відвантаження на склад HK · Перевипус
+ к
+DESCRIPTION:Хто: Міна\, Юля\nГодини: 2\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9be70780@core-calendar
+DTSTAMP:20261212T190112Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20280101
+SUMMARY:Відвантаження на склад HK · CNY 2028
+DESCRIPTION:Хто: Міна\, Юля\nГодини: 2\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-yulia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

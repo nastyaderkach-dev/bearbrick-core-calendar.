@@ -425,11 +425,11 @@ function ribbon(){
   const sel=g.querySelector('.sel');if(sel){const rs=$('#rs');const x=sel.offsetLeft-rs.clientWidth/2;if(Math.abs(rs.scrollLeft-x)>rs.clientWidth/2)rs.scrollLeft=x}
 }
 
-function card(t){const k=t.id;const h=hrs(t);
-  return `<div class="t${done[k]?' done':''}${GR(t.L)?' gr':''}${t.k==='ms'?' ms':''}"><input type="checkbox" data-id="${k}" ${done[k]?'checked':''} aria-label="Виконано">
+function card(t){const k=t.id;const h=hrs(t);const dn=isDone(k);const st=syncOn?(SY.st[k]||{}).s:'';const nc=syncOn?(SY.cm[k]||[]).length:0;
+  return `<div class="t${dn?' done':''}${GR(t.L)?' gr':''}${t.k==='ms'?' ms':''}"><input type="checkbox" data-id="${k}" ${dn?'checked':''} aria-label="Виконано">
   <div class="tt"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</div>
   <div class="tm">${esc(own(t))}${h?' · '+(+h.toFixed(1))+' год':''}${t.L?' · '+esc(LN(t.L)):''}${t.e!==t.d?' · до '+fmt(P(t.e)):''}</div>
-  ${t.f.some(f=>FL[f])||t.n?`<div class="tn">${badges(t)}${t.n?'<span class="tm" style="display:inline">'+esc(t.n)+'</span>':''}</div>`:''}</div>`}
+  ${t.f.some(f=>FL[f])||t.n?`<div class="tn">${badges(t)}${t.n?'<span class="tm" style="display:inline">'+esc(t.n)+'</span>':''}</div>`:''}${syncOn&&t.k!=='hol'?`<button class="tl" data-tp="${k}" style="grid-column:2/-1;justify-self:start;margin-top:4px;border:0;background:none;padding:2px 0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px">${st&&st!=='todo'?STL[st]+' · ':''}${nc?'Коментарі ('+nc+')':'Статус і коментар'}</button>`:''}</div>`}
 
 function vWeek(){
   const w0=S0+state.w*7*DAY,w1=w0+6*DAY,today=P(D.today);
@@ -631,7 +631,7 @@ function vMe(){
   const mx=Math.max(30,...L);const next4=L.slice(w0,w0+4).reduce((a,b)=>a+b,0);
   const bk=BOOK.filter(r=>r[0].split(', ').includes(me));
   const mtMine=mine.filter(t=>t.f.includes('mt')&&P(t.d)>=today).slice(0,1)[0];
-  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Посилання саме для вас: додайте #me-${SLUG[me]} до адреси сторінки або натисніть кнопку.</p></div><div class="btns"><button class="btn k" id="mex">Завантажити мої задачі в Excel</button><button class="btn" id="mcw">Копіювати мій тиждень</button><button class="btn" id="mel">Копіювати моє посилання</button></div></div><p class="note" id="mexs" role="status" style="margin:-6px 0 10px"></p>${pick}
+  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Посилання саме для вас: додайте #me-${SLUG[me]} до адреси сторінки або натисніть кнопку.</p></div><div class="btns"><button class="btn k" id="mex">Завантажити мої задачі в Excel</button><button class="btn" id="mcw">Копіювати мій тиждень</button><button class="btn" id="mel">Копіювати моє посилання</button></div></div><p class="note" id="mexs" role="status" style="margin:-6px 0 10px"></p>${pick}${subBlock(me)}${SYNC_URL&&!syncOn?`<p class="note">Спільні статуси і коментарі працюють у версії на GitHub: <a href="https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-${SLUG[me]}">відкрити</a>.</p>`:''}
   <div class="lgrid" style="margin-bottom:18px"><div class="lc"><b>${Math.round(L[w0]||0)} год</b><span>цей тиждень</span></div><div class="lc"><b>${Math.round(next4)} год</b><span>наступні 4 тижні</span></div><div class="lc"><b>${wk(w0).length}</b><span>задач цього тижня</span></div><div class="lc"><b>${mtMine?fmt(P(mtMine.d)):'—'}</b><span>${mtMine?'наступна відправка в Medicom':'Medicom — не ваша задача'}</span></div></div>
   <h3 style="font-size:16px;margin:0 0 6px">Навантаження по тижнях</h3><div class="rs" style="margin-bottom:20px"><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(22px,1fr);align-items:end;height:90px;gap:2px;min-width:max-content">${L.map((v,i)=>`<button data-w="${i}" title="${fmt(S0+i*7*DAY)}: ${Math.round(v)} год" style="border:0;padding:0;cursor:pointer;height:${Math.max(2,v/mx*86)}px;background:${v>30?'var(--red)':i===w0?'var(--ink)':'color-mix(in srgb,var(--ink) 45%,var(--bg))'}"></button>`).join('')}</div></div>`;
   if(bk.length)h+=`<h3 style="font-size:16px;margin:0 0 6px">Мої фіксовані дні</h3><div class="tbl" style="margin-bottom:20px"><table><tbody>${bk.map(r=>`<tr><td><b>${r[1]}</b></td><td>${r[2]}</td><td class="d">${nextOf(r[3]).slice(0,4).map(t=>fmt(P(t.d))).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;
@@ -641,6 +641,7 @@ function vMe(){
   if(Object.keys(rest).length)h+=`<h3 style="font-size:20px;margin:26px 0 8px">Далі — весь рік по місяцях</h3><p class="note" style="margin:0 0 10px">Натисніть на місяць, щоб розгорнути тижні.</p>`+Object.entries(rest).map(([k,ws])=>{const hrs=ws.reduce((x,w)=>x+(L[w]||0),0);const n=ws.reduce((x,w)=>x+wk(w).filter(t=>{const a=S0+w*7*DAY;return P(t.d)>=a}).length,0);return `<details class="mo2"><summary>${MNOM[+k.slice(5)-1]} ${k.slice(0,4)} <span class="sm">${n} задач · ≈${Math.round(hrs)} год</span></summary>${ws.map(w=>wkHtml(w,'Тиждень')).join('')}</details>`}).join('');
   $('#main').innerHTML=h;
   $('#mex').onclick=()=>exportXlsx(me,false,$('#mexs'));
+  $('#main').querySelectorAll('[data-cp]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.cp).then(()=>{b.textContent='Скопійовано'},()=>{b.textContent=b.dataset.cp}));
   $('#mcw').onclick=e=>{const a=S0+w0*7*DAY;navigator.clipboard.writeText(digest(a,a+6*DAY,me)).then(()=>{e.target.textContent='Скопійовано'},()=>{e.target.textContent='Не вдалося'})};
   $('#mel').onclick=e=>{const u=location.href.split('#')[0]+'#me-'+SLUG[me];navigator.clipboard.writeText(u).then(()=>e.target.textContent='Скопійовано',()=>e.target.textContent=u)};
   $('#main').querySelector('.rs').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;state.w=+b.dataset.w;state.p=me;$('#fp').value=me;save();location.hash='week'};
@@ -688,9 +689,39 @@ async function exportXlsx(person,useFilters,statusEl){
   setTimeout(()=>say(''),8000);
 }
 
+// ---------- shared statuses & comments (GitHub version, Google Sheet backend) ----------
+const SYNC_URL='';
+const STL={todo:'Не почато',doing:'В роботі',done:'Готово',blocked:'Заблоковано'};
+let SY={st:{},cm:{}},syncOn=false;
+const isDone=k=>syncOn&&SY.st[k]?SY.st[k].s==='done':!!done[k];
+async function syncLoad(re){if(!SYNC_URL)return;try{const r=await fetch(SYNC_URL+'?t='+Date.now());const j=await r.json();SY={st:j.statuses||{},cm:j.comments||{}};const was=syncOn;syncOn=true;if(re||!was)render()}catch(e){syncOn=false}}
+function syncPost(o){if(!SYNC_URL)return Promise.resolve();return fetch(SYNC_URL,{method:'POST',mode:'no-cors',body:JSON.stringify(o)}).catch(()=>{})}
+const whoAmI=()=>{try{return localStorage.getItem('corecal-me')||''}catch(e){return ''}};
+function openTP(id){const t=D.tasks.find(x=>x.id===id);if(!t)return;let ov=$('#tp');if(!ov){ov=document.createElement('div');ov.id='tp';document.body.appendChild(ov)}
+  const cur=(SY.st[id]||{}).s||'todo';const me=whoAmI();const cms=(SY.cm[id]||[]);
+  ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-start;justify-content:center;z-index:50;padding:5vh 12px;overflow:auto';
+  ov.innerHTML=`<div role="dialog" aria-modal="true" aria-label="Задача" style="background:var(--bg,#fff);color:var(--ink,#111);max-width:640px;width:100%;padding:20px;border:2px solid currentColor">
+   <div style="display:flex;justify-content:space-between;gap:10px"><h3 style="margin:0;font-size:19px">${esc(t.t)}</h3><button class="btn" id="tpx" aria-label="Закрити">Закрити</button></div>
+   <p class="note" style="margin:6px 0 12px">${fmt(P(t.d),1)}${t.e!==t.d?' – '+fmt(P(t.e),1):''} · ${esc(t.o.join(', '))}${t.L?' · '+esc(LN(t.L)):''}</p>${t.n?`<p style="margin:0 0 12px">${esc(t.n)}</p>`:''}
+   <label style="display:flex;gap:8px;align-items:center;margin:0 0 14px"><b>Статус</b><select id="tps">${Object.entries(STL).map(([k,v])=>`<option value="${k}" ${k===cur?'selected':''}>${v}</option>`).join('')}</select>${SY.st[id]?`<span class="note">змінив(ла) ${esc(SY.st[id].by||'')}</span>`:''}</label>
+   <h4 style="margin:0 0 6px">Коментарі</h4><div id="tpc">${cms.length?cms.map(c=>`<p style="margin:0 0 8px"><b>${esc(c.by||'')}</b> <span class="note">${c.at?esc(String(c.at).slice(0,10)):''}</span><br>${esc(c.text)}</p>`).join(''):'<p class="note">Поки немає.</p>'}</div>
+   <label style="display:block;margin:10px 0 4px">Хто пише <select id="tpw">${D.people.filter(p=>p!=='Medicom').map(p=>`<option ${p===me?'selected':''}>${p}</option>`).join('')}</select></label>
+   <textarea id="tpt" rows="3" style="width:100%;font:inherit;font-size:16px" placeholder="Питання, блокер, посилання на файл…"></textarea>
+   <div style="display:flex;gap:8px;margin-top:8px"><button class="btn k" id="tpsend">Надіслати коментар</button><span class="note" id="tpm" role="status"></span></div></div>`;
+  const close=()=>{ov.remove()};$('#tpx').onclick=close;ov.onclick=e=>{if(e.target===ov)close()};
+  $('#tps').onchange=async e=>{const s=e.target.value;SY.st[id]={s,by:$('#tpw').value,at:new Date().toISOString()};await syncPost({a:'status',id,s,by:$('#tpw').value,title:t.t});$('#tpm').textContent='Статус збережено';render()};
+  $('#tpsend').onclick=async()=>{const tx=$('#tpt').value.trim();if(!tx)return;const by=$('#tpw').value;(SY.cm[id]=SY.cm[id]||[]).push({by,text:tx,at:new Date().toISOString()});await syncPost({a:'comment',id,by,text:tx,title:t.t});openTP(id);render()};
+}
+// ---------- calendar subscription ----------
+const ICS_BASE='https://nastyaderkach-dev.github.io/bearbrick-core-calendar./ics/';
+function subBlock(me){const sl=SLUG[me];if(!sl)return '';
+  const row=(file,label)=>{const u=ICS_BASE+file;const w=u.replace(/^https:/,'webcal:');
+    return `<tr><td data-l="Що"><b>${label}</b></td><td data-l="Посилання"><a href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(w)}">Google</a> · <a href="https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(u)}&name=${encodeURIComponent('CORE — '+me)}">Outlook</a> · <a href="${w}">Apple</a> · <button class="btn" data-cp="${u}" style="padding:2px 8px">Копіювати адресу</button></td></tr>`};
+  return `<details class="mo2" style="margin:0 0 16px"><summary>Мої задачі в Google / Outlook / Apple Calendar</summary><p class="note" style="margin:8px 0">Підписка оновлюється сама (календарі перечитують її раз на кілька годин). Задачі — події на весь день, з описом і посиланням сюди. Якщо кнопка не відкриває календар: скопіюйте адресу і додайте «Календар за URL».</p><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}</tbody></table></div></details>`}
+
 // ---------- team communication ----------
-const CHG_V='2026-12-12c';
-const CHANGES=[['12.12.2026',['Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
+const CHG_V='2026-12-12d';
+const CHANGES=[['12.12.2026',['У «Мій план» — підписка на свої задачі в Google, Outlook і Apple Calendar.','Статуси і коментарі до задач для всієї команди — у версії на GitHub, після підключення спільної таблиці.','Настя і Марія — у задачах Netpeak, де потрібні погодження і правки (CRO, SEO, email, щомісячна зустріч).','Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
 function renderChg(){const el=$('#chg');if(!el)return;let seen='';try{seen=localStorage.getItem('corecal-seen')||''}catch(e){}
   el.innerHTML=`<summary style="cursor:pointer;font-weight:600">Оновлено ${CHANGES[0][0]} — що змінилося${seen!==CHG_V?' <span class="bd r">нове</span>':''}</summary><div style="padding:6px 0 4px">${CHANGES.map(([d,xs])=>`<p class="note" style="margin:6px 0 2px"><b>${d}</b></p><ul style="margin:0 0 6px">${xs.map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}<p class="note" style="margin:4px 0 0">Питання і рішення, які чекають на відповідь, — у вкладці <a href="#open">«Потребує уточнення»</a>.</p></div>`;
   el.ontoggle=()=>{if(el.open){try{localStorage.setItem('corecal-seen',CHG_V)}catch(e){}const t=el.querySelector('.bd');if(t)t.remove()}}}
@@ -786,7 +817,11 @@ fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   $('#fs').onchange=e=>{state.s=e.target.value;render()};
   $('#fw').onchange=e=>{state.nw=e.target.checked;render()};
   let qt;$('#fq').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value;render()},200)};
-  $('#main').addEventListener('change',e=>{const c=e.target.closest('input[data-id]');if(!c)return;if(c.checked)done[c.dataset.id]=1;else delete done[c.dataset.id];c.closest('.t').classList.toggle('done',c.checked);save()});
+  $('#main').addEventListener('change',e=>{const c=e.target.closest('input[data-id]');if(!c)return;const id=c.dataset.id;if(c.checked)done[id]=1;else delete done[id];c.closest('.t').classList.toggle('done',c.checked);save();
+    if(syncOn){const s=c.checked?'done':'todo';SY.st[id]={s,by:whoAmI()||'—',at:new Date().toISOString()};const t=D.tasks.find(x=>x.id===id);syncPost({a:'status',id,s,by:whoAmI()||'—',title:t?t.t:''})}});
+  $('#main').addEventListener('click',e=>{const b=e.target.closest('[data-tp]');if(b){e.preventDefault();openTP(b.dataset.tp)}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=$('#tp');if(o)o.remove()}});
+  syncLoad();setInterval(()=>{if(document.visibilityState==='visible')syncLoad(true)},180000);
   $('#fx').onclick=()=>exportXlsx('',true,$('#fxs'));
   $('#fr').onclick=()=>{state.p='';state.s='';state.q='';state.nw=false;$('#fp').value='';$('#fs').value='';$('#fq').value='';$('#fw').checked=false;render()};
   window.addEventListener('hashchange',()=>{render();const m=$('#main');const top=m.getBoundingClientRect().top;if(top>window.innerHeight*0.6||top<0){const bar=document.querySelector('.bar');const off=(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+8;window.scrollTo({top:window.scrollY+top-off,behavior:'instant'})}});
