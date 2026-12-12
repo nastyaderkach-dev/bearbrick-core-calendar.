@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Календар маркетингу CORE</title>
+<meta name="claude:search" content="Інтерактивний маркетинговий календар на 2027 рік: тижневий ритм, запуски дропів, погодження, CRO, SEO, email, реклама і свята по ринках. Можна гортати тижні, дивитися навантаження людей, план кожного запуску і список погоджень. Чорно-біла стрічка тижнів з червоними позначками ризиків, схоже на розклад або діаграму Ганта.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an operating calendar the team opens every Monday
+   IDEA a Swiss railway timetable: strict left edge, hanging dates, one signal red for deadlines and risks
+   PICTURE a 60-week ribbon: weekly load as black columns, launches as markers, Medicom closures shaded
+   COLOUR white ground, black ink, signal red #e4002b for Medicom and risks, quiet stream tints
+   TYPE Archivo wide 800 for titles and numerals, Archivo for text
+   LAYOUT black title band, ribbon full width, tabs and filters, then the chosen view; phone stacks days */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--mut:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f3f3f3,#191919);--red:#e4002b;--band:#0b0b0b;--bandink:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+h1,h2,h3{font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+button,select,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:var(--bandink);padding-block:clamp(18px,2.4vw,30px)}
+.top h1{font-size:clamp(32px,4.4vw,52px);text-wrap:balance}
+.top p{margin:10px 0 0;color:#bdbdbd;max-width:52ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:1px;background:#333;border:1px solid #333}
+.kpi{background:var(--band);padding:12px 14px}
+.kpi b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(20px,2.2vw,28px);line-height:1.1}
+.kpi span{color:#bdbdbd;font-size:13px}
+.kpi.r b{color:#ff5470}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+  <h1>Календар маркетингу CORE</h1>
+</header>
+
+<style>
+.rib{padding:18px max(4vw,16px) 8px;border-bottom:1px solid var(--line)}
+.ribhead{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.ribhead h2{font-size:20px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut)}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.rs{overflow-x:auto;padding-bottom:6px}
+.rgrid{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(26px,1fr);min-width:max-content;position:relative}
+.wk{position:relative;height:150px;border-left:1px solid var(--line);cursor:pointer;background:none;border-top:0;border-right:0;border-bottom:0;padding:0}
+.wk:hover{background:var(--soft)}
+.wk.sel{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.wk .mo{position:absolute;top:0;left:3px;font-size:12px;font-weight:700;white-space:nowrap}
+.wk .ld{position:absolute;bottom:22px;left:22%;width:56%;background:var(--ink);opacity:.85}
+.wk .cl{position:absolute;inset:18px 0 22px 0;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--red) 22%,transparent) 0 3px,transparent 3px 7px)}
+.wk .dt{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
+.wk .lm{position:absolute;left:50%;width:10px;height:10px;transform:translateX(-50%) rotate(45deg);background:var(--red)}
+.wk .lm.o{background:var(--bg);border:2px solid var(--red)}
+.wk .hd{position:absolute;left:50%;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--mut)}
+.wk.now::after{content:"";position:absolute;top:16px;bottom:20px;left:-1px;border-left:2px solid var(--red)}
+.lab{position:absolute;font-size:11px;font-weight:700;white-space:nowrap;pointer-events:none;padding:0 3px;background:var(--bg)}
+</style>
+<section class="rib" aria-label="Стрічка тижнів">
+  <div class="ribhead"><h2 id="ribtitle">Рік по тижнях</h2>
+    <div class="legend"><span><i style="background:var(--ink)"></i>години команди</span><span><i style="background:var(--red);transform:rotate(45deg)"></i>запуск</span><span><i style="background:repeating-linear-gradient(135deg,color-mix(in srgb,#e4002b 30%,transparent) 0 3px,transparent 3px 7px)"></i>Medicom не працює</span><span><i style="background:var(--mut);border-radius:50%"></i>свято на ринку</span></div>
+  </div>
+  <div class="rs" id="rs"><div class="rgrid" id="rgrid"></div></div>
+</section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ink)}
+.tabs a{padding:9px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;border-right:1px solid var(--ink);min-height:40px;display:flex;align-items:center}
+.tabs a:last-child{border-right:0}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flt select,.flt input{font-size:16px;padding:7px 10px;border:1px solid var(--line);background:var(--bg);min-height:40px}
+.flt label{font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.flt input[type=checkbox]{min-height:auto;width:18px;height:18px;accent-color:var(--ink)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:900px){.bar{position:static}}
+@media(max-width:600px){.wk{height:104px}.rib .legend{font-size:12px}.ribhead h2{font-size:17px}}
+</style>
+<nav class="bar" aria-label="Вигляди і фільтри">
+  <div class="tabs" id="tabs">
+    <a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#launches">Запуски</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a>
+  </div>
+  <div class="flt">
+    <select id="fp" aria-label="Людина"><option value="">Усі люди</option></select>
+    <select id="fs" aria-label="Напрям"><option value="">Усі напрями</option></select>
+    <input id="fq" type="search" placeholder="Пошук задачі" aria-label="Пошук">
+    <label><input type="checkbox" id="fw"> без щотижневих</label>
+    <button class="btn" id="fr" hidden>Скинути фільтри</button>
+  </div>
+</nav>
+
+<style>
+main{padding:20px max(4vw,16px) 48px}
+.vh{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.vh h2{font-size:clamp(24px,2.6vw,32px)}
+.btns{display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--ink);background:var(--bg);padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--soft)}
+a.btn{color:var(--ink)}
+.btn.k,a.btn.k{background:var(--ink);color:var(--bg)}
+.note{color:var(--mut);font-size:13px;margin:4px 0 0}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink)}
+.day{border-right:1px solid var(--line);padding:8px 8px 14px;min-height:120px}
+.day:last-child{border-right:0}
+.day h3{font-size:15px;font-stretch:100%;font-weight:700;display:flex;justify-content:space-between;gap:6px;margin-bottom:6px}
+.day h3 small{font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums}
+.day.we{background:var(--soft)}
+.day.td h3{color:var(--red)}
+.hol{font-size:12px;font-weight:700;color:var(--red);margin:0 0 6px}
+.hol.q{color:var(--mut);font-weight:600}
+.t{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 8px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.35}
+.t input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--ink)}
+.t.done .tt{text-decoration:line-through;color:var(--mut)}
+.tt{font-weight:600}
+.tm{grid-column:2;color:var(--mut);font-size:12.5px}
+.tn{grid-column:2;font-size:12.5px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.bd{display:inline-block;font-size:11px;font-weight:700;padding:0 5px;border:1px solid currentColor;margin:0 4px 0 0;white-space:nowrap;line-height:16px}
+.bd.r{color:var(--red)}
+.bd.g{color:var(--mut)}
+.t.gr{opacity:.45}.lc.gr{color:var(--mut)}.wk .lm.g{background:var(--mut)}
+.ms .tt::before{content:"◆ ";color:var(--red)}
+.span{margin-top:18px}
+.span h3{font-size:16px;margin-bottom:6px}
+.span .t{grid-template-columns:auto minmax(0,1fr)}
+@media(max-width:900px){.days{grid-template-columns:minmax(0,1fr)}.day{border-right:0;border-bottom:1px solid var(--line);min-height:0}.day.empty{display:none}}
+</style>
+<main id="main"><p>Завантаження календаря…</p></main>
+
+<style>
+.tbl{overflow-x:auto;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+.heat td{padding:0;border:1px solid var(--bg);text-align:center;font-size:12px;font-variant-numeric:tabular-nums;min-width:30px;height:30px;cursor:pointer}
+.heat th{white-space:nowrap;padding:4px 6px}
+.heat th.w{font-size:11px;font-weight:600;writing-mode:vertical-rl;transform:rotate(180deg);height:58px;padding:4px 2px}
+.heat td.p{text-align:left;font-weight:700;padding:0 10px 0 0;cursor:default;white-space:nowrap;font-size:13px;position:sticky;left:0;background:var(--bg)}
+.yr td{padding:0;border:1px solid var(--bg);height:26px;min-width:26px;text-align:center;cursor:pointer}
+.yr td.p{position:sticky;left:0;background:var(--bg);text-align:left;font-weight:700;padding:0 10px 0 0;white-space:nowrap;font-size:13px;cursor:default}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));margin:0 0 18px 1px}
+.lc{background:var(--bg);padding:12px 14px;cursor:pointer;border:1px solid var(--line);margin:0 0 -1px -1px;text-align:left}
+.lc:hover{background:var(--soft)}
+.lc[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lc b{display:block;font-stretch:112%;font-weight:800;font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
+.lc span{font-size:13px}
+.risk{border-left:3px solid var(--red);padding:8px 12px;margin:10px 0;background:color-mix(in srgb,var(--red) 7%,var(--bg))}
+.st{border-top:1px solid var(--line)}
+.st:last-of-type{border-bottom:1px solid var(--line)}
+.st>summary{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding:12px 4px;cursor:pointer;min-height:48px}
+.st>summary b{font-stretch:112%;font-weight:800;font-size:18px}
+.sm{color:var(--mut);font-size:13px}
+.sb a{color:var(--ink)}
+.nx{flex:1 1 20em;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sb{padding:0 4px 18px 26px}
+.sb>p{margin:0 0 8px;max-width:75ch}
+.mo2>summary{cursor:pointer;font-weight:700;padding:8px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.sb{padding-left:0}.nx{text-align:left;white-space:normal}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(20em,1fr));gap:20px 36px}
+.cols h3{font-size:19px;margin:0 0 8px}
+.cols ul{margin:0;padding-left:18px}
+.cols li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:12px}}
+</style>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=s=>{const [y,m,d]=s.split('-').map(Number);return Date.UTC(y,m-1,d)};
+const DAY=864e5;
+const fmt=(ms,o)=>{const d=new Date(ms);return String(d.getUTCDate()).padStart(2,'0')+'.'+String(d.getUTCMonth()+1).padStart(2,'0')+(o?'.'+d.getUTCFullYear():'')};
+const DN=['пн','вт','ср','чт','пт','сб','нд'];
+const MN=['січ','лют','бер','кві','тра','чер','лип','сер','вер','жов','лис','гру'];
+const COL={drop:'#e4002b',mt:'#b00020',crea:'#7a4dd8',meta:'#1d6fe0',gads:'#0f9d58',smm:'#d4378c',email:'#e07a00',cro:'#00897b',seo:'#5b6c00',pr:'#8d5a2b',site:'#455a64',loc:'#0277bd',prod:'#6d4c41',rep:'#212121',core:'#c2185b',bud:'#0b6e4f',hol:'#9e9e9e'};
+const FL={mt:['Medicom','r'],closure:['японські свята','r'],late:['запізнення','r'],risk:['ризик','r'],conflict:['конфлікт з фризом','r'],est:['орієнтовно','g'],tbd:['уточнити','g'],decision:['рішення','r'],budget:['бюджет','g'],booked:['заброньований день','g'],seq:['порядок кроків','r'],mtlate:['відповідь після 1-го','r'],cond:['якщо потрібно','g'],freeze:['код-фриз','g'],cutoff:['дедлайн доставки','r']};
+let D,S0,NW,state={view:'week',w:0,p:'',s:'',o:'AB',q:'',nw:false,L:'val'},done={};
+try{done=JSON.parse(localStorage.getItem('corecal-done')||'{}')}catch(e){}
+try{const f=JSON.parse(localStorage.getItem('corecal-f')||'{}');if(f.L)state.L=f.L}catch(e){}
+state.o='AB';
+const save=()=>{try{localStorage.setItem('corecal-done',JSON.stringify(done));localStorage.setItem('corecal-f',JSON.stringify({p:state.p,s:state.s,o:state.o,nw:state.nw,L:state.L}))}catch(e){}};
+const wi=ms=>Math.floor((ms-S0)/(7*DAY));
+const LN=id=>(D.launches.find(l=>l.id===id)||{}).short||'';
+const GR=id=>!!(D.launches.find(l=>l.id===id)||{}).grey;
+const visible=t=>{
+  if(state.o==='A'&&t.L==='optB')return false;
+  if(state.o==='B'&&t.L==='optA')return false;
+  if(state.p&&!t.o.includes(state.p)&&t.k!=='hol')return false;
+  if(state.s&&t.s!==state.s&&t.k!=='hol')return false;
+  if(state.nw&&t.f.includes('weekly'))return false;
+  if(state.q&&!(t.t+' '+t.n+' '+LN(t.L)).toLowerCase().includes(state.q.toLowerCase()))return false;
+  return true};
+const hrs=t=>state.p?(t.h[state.p]||0):Object.values(t.h).reduce((a,b)=>a+b,0);
+const badges=t=>t.f.filter(f=>FL[f]).map(f=>`<span class="bd ${FL[f][1]}">${FL[f][0]}</span>`).join('');
+const own=t=>t.o.length>4?t.o.slice(0,3).join(', ')+' +'+(t.o.length-3):t.o.join(', ');
+
+const CYC_DEF={brief:35,copy:30,design:20,mt:14,adsTZ:24,adsMake:14,adsOK:7,emails:'5, 10, 15'};
+const PILLARS=[
+ {k:'icon',n:'Ікона: дизайн-статемент',share:'15%',why:'Головна причина покупки — дизайн; BE@RBRICK як японська ікона з 2001 року',what:'Форма 400%, «A Speaker. A Collectible. A Statement.», MEDICOM TOY × RINARO, постійне видання Core',lines:'An audio icon. · A Speaker. A Collectible. A Statement. · The BE@RBRICK you’ve never heard before.',ads:'Холодна аудиторія, впізнаваність',mail:'Design & styling'},
+ {k:'interior',n:'Інтер’єр і лайфстайл',share:'25%',why:'78,8% купують, бо «пасує до мого інтер’єру»',what:'Core Black / White у реальних кімнатах, полиця колекціонера, щоденне слухання',lines:'Designed to live with you. · A design icon for everyday spaces. · Elevate your room.',ads:'Холодна аудиторія: головні креативи',mail:'Design & styling'},
+ {k:'tech',n:'Звук і технологія',share:'20%',why:'27,8% сумніваються в звуці; Rinaro ще не впізнають',what:'QUAD’360™, 20 000+ годин розробки, деталі (одна цифра всюди: 214 чи 200), 6 год роботи, стерео-пара',lines:'Immerse yourself in room-filling sound. · Over 20,000 hours of development. · Powered by Rinaro’s QUAD’360™ technology.',ads:'Середина воронки і ретаргет',mail:'Sound & engineering'},
+ {k:'hype',n:'Колекція і очікування',share:'15%',why:'49,5% цінують лімітованість, 45,5% — поруч зі своєю колекцією',what:'Архів дропів, тираж, лист очікування, ранній доступ 24 год, Core як вхід у колекцію',lines:'Missed a drop? Start with Core. · Originally released in limited numbers. · The collection grows.',ads:'Waitlist, дропи, колекціонери',mail:'Collector culture + Limited drops'},
+ {k:'proof',n:'Соціальний доказ',share:'10%',why:'Ціна зупиняє 56,7% — довіра знімає ризик',what:'Цитати преси, відгуки і фото власників, кількість власників',lines:'“An enhanced field of sound that makes the most of its size.” — Hypebeast',ads:'Ретаргет, кошики',mail:'Social proof'},
+ {k:'trust',n:'Впевнена покупка',share:'5%',why:'25,6% зупиняє мито, 24,4% — доставка',what:'Безкоштовна експрес-доставка, мито включено для більшості країн, гарантія як на сайті, терміни доставки',lines:'Free express shipping. · 3-year extended warranty (коли оновимо сайт).',ads:'Ретаргет і кошики',mail:'Purchase guidance'},
+ {k:'gift',n:'Подарунок',share:'10% (у подарункові місяці до 30%)',why:'20% жінок у вибірці — купують у подарунок; є приводи щомісяця, не лише Різдво',what:'Подарунок «для того, у кого все є»: японська ікона з голосом, статемент для дому; дата доставки під кожне свято',lines:'For the one who has everything else. · A gift worth hearing. · Some gifts are made to be displayed. Others are made to be heard.',ads:'Подарункові кампанії до дедлайну доставки',mail:'Gifting'}];
+const GIFT_OCC=[
+ ['Валентин · 14.02 · US, HK, SG','Пара Core Black + White, стерео-пара','Two of a kind. · One Black. One White. Better together. · Pair them. Hear them together.'],
+ ['Lunar New Year · 6.02 · APAC','Подарунок на новий рік, удача, японська ікона','A new year, a new icon. · Start the year with something worth hearing.'],
+ ['День матері · 9.05 · US, HK, SG','Для мами зі смаком: статемент для дому','For someone with taste. · A gift for her space.'],
+ ['День батька · 20.06 · US, HK, SG','Для тата, який навчив, як звучить добра музика','For the one who taught you what good music sounds like.'],
+ ['Qixi · 8.08 · HK, SG, MY, TW','Пара для двох, як на Валентина','Two of a kind. · Made to be heard together.'],
+ ['11.11 · HK, SG','Без знижок: річ, що лишається, а не розпродаж','Choose something that lasts. · Not a trend. An icon.'],
+ ['Різдво · замовлення до 20.12','Бриф Core Gift Messaging','For the one who has everything else. · Order by 20 Dec for Christmas delivery.'],
+ ['День народження, «просто так», собі','Постійний мотив, будь-який місяць','A gift worth hearing. · Treat yourself to the icon.']];
+const FOCUS={'2027-01':['gift','interior'],'2027-02':['gift','interior'],'2027-03':['tech','interior'],'2027-04':['interior','gift'],'2027-05':['hype','icon'],'2027-06':['hype','gift'],'2027-07':['proof','gift'],'2027-08':['interior','tech'],'2027-09':['tech','icon'],'2027-10':['hype','proof'],'2027-11':['icon','gift'],'2027-12':['gift','hype'],'2028-01':['gift','hype']};
+const PN=k=>(PILLARS.find(p=>p.k===k)||{}).n||k;
+let CYC=Object.assign({},CYC_DEF);
+try{Object.assign(CYC,JSON.parse(localStorage.getItem('corecal-cyc')||'{}'))}catch(e){}
+const MNOM=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
+const ISOd=ms=>new Date(ms).toISOString().slice(0,10);
+const wkday=ms=>{for(let i=0;i<5;i++){const d=new Date(ms),g=(d.getUTCDay()+6)%7,md=(d.getUTCMonth()+1)*100+d.getUTCDate();if(g>4||md===101||md===1225){ms-=DAY;continue}break}return ms}; // weekend or 25.12 / 1.01 -> working day before
+function mtDue(send){let extra=0,due=send+14*DAY;for(let k=0;k<4;k++){let x=0;for(const c of D.closures){const lo=Math.max(P(c.d),send),hi=Math.min(P(c.e),due);if(lo<=hi)x+=(hi-lo)/DAY+1}if(x===extra)break;extra=x;due=send+(14+extra)*DAY}return [due,extra]}
+function buildCycle(){
+  D.tasks=D.tasks.filter(t=>!t.cyc);
+  const em=String(CYC.emails).split(/[ ,;]+/).map(Number).filter(n=>n>=0&&n<29);
+  for(const m of D.cycle.months){
+    const S=P(m),mo=new Date(S).getUTCMonth(),nm=MNOM[mo],note=D.cycle.notes[String(mo+1)]||'',key=m.slice(0,7);
+    const b=wkday(S-CYC.brief*DAY),c=wkday(S-CYC.copy*DAY),g=wkday(S-CYC.design*DAY);
+    const T=(id,ms,t,st,o,h,n,f)=>D.tasks.push({id:'cyc-'+key+'-'+id,cyc:1,d:ISOd(ms),e:ISOd(ms),t,s:st,o,h,L:'',n:n||'',f:f||[],k:'task'});
+    const fc=FOCUS[key]||['design','sound'];const fnote=`Фокус місяця: ${PN(fc[0])} + ${PN(fc[1])}. `;
+    const at=wkday(S-CYC.adsTZ*DAY),am=wkday(S-CYC.adsMake*DAY),ao=wkday(S-CYC.adsOK*DAY);
+    T('b',b,`Бриф Core на ${nm}: розсилки, SMM, реклама`,'core',['Марія','Настя'],{'Марія':2,'Настя':2},fnote+note,['booked']);
+    T('c',c,`Копірайтинг на ${nm}: розсилки + тексти реклами`,'core',['Саймон'],{'Саймон':10},'Тексти для всієї місячної пачки реклами (24–32 креативи) і 3 розсилок.',['booked'].concat(c<=b?['seq']:[]));
+    T('g',g,`Дизайн розсилок на ${nm}`,'core',['Джеймс'],{'Джеймс':6},'',['booked'].concat(g<=c?['seq']:[]));
+    if(m>='2027-04-01')T('z',wkday(S-22*DAY),`Переклад на 繁中: тексти реклами HK/TW і банери сайту на ${nm}`,'loc',['Перекладач'],{'Перекладач':4},'Після копірайтингу Саймона, до адаптації Олегом. Влад завантажує EN і 繁中 разом.',['booked']);
+    T('t',at,`ТЗ на місячну пачку реклами Core на ${nm} (24–32 креативи)`,'crea',['Настя'],{'Настя':4},fnote+'По 6–8 на кожен тиждень, з контенту SMM і погоджених фото.',['booked'].concat(at<=c?[]:[]));
+    D.tasks.push({id:'cyc-'+key+'-a',cyc:1,d:ISOd(am),e:ISOd(am+4*DAY),t:`Олег: адаптація контенту під рекламу — пачка на ${nm}`,s:'crea',o:['Олег'],h:{'Олег':28},L:'',n:'4:5 + 9:16, Core Black, без знижок і «toy». Рекламні креативи Core — без Medicom.',f:['booked'].concat(am<=at?['seq']:[]),k:'task'});
+    T('o',ao,`Апрув пачки реклами на ${nm}`,'crea',['Джеймс','Настя'],{'Джеймс':3,'Настя':2},'Правки — за 2 дні, далі Влад завантажує до 1-го числа.',['booked'].concat(ao<=am+4*DAY?['seq']:[]));
+    T('u',wkday(S-3*DAY),`Влад: завантажити пачку реклами на ${nm} і розкласти ротацію по тижнях`,'meta',['Влад'],{'Влад':3},'',['booked']);
+    em.forEach((off,i)=>{const feb=m==='2027-02-01';let d=S+off*DAY,note='';
+      const g=(new Date(d).getUTCDay()+6)%7;if(g>4){d+=(7-g)*DAY;note='Вихідний → понеділок. '}
+      const L=D.launches.find(l=>l.t0&&!l.grey&&l.type!=='sep'&&Math.abs(d-P(l.t0))<=7*DAY);
+      if(L){const nd=P(L.t0)+8*DAY;const gg=(new Date(nd).getUTCDay()+6)%7;const nd2=gg>4?nd+(7-gg)*DAY:nd;note+=`Тиждень запуску «${L.short}» — перенесено з ${fmt(d)}, щоб не більше 3 листів на тиждень. `;d=nd2}
+      T('e'+i,d,`Email Core ${i+1} (${nm})`,'email',['Марія','Netpeak'],{'Марія':0.5},note+(feb?D.cycle.febnote:''),feb?['tbd']:[])});
+  }
+}
+
+const SMM_DEF={mode:'month',day:2,posts:3};
+let SMMC=Object.assign({},SMM_DEF);
+try{Object.assign(SMMC,JSON.parse(localStorage.getItem('corecal-smm')||'{}'))}catch(e){}
+const PUBD={1:[3],2:[1,3],3:[1,3,5],4:[0,1,3,5],5:[0,1,2,3,4],6:[0,1,2,3,4,5],7:[0,1,2,3,4,5,6]};
+const prevWork=ms=>{let x=ms;while((new Date(x).getUTCDay()+6)%7>4)x-=DAY;return x};
+function buildSMM(){
+  D.tasks=D.tasks.filter(t=>!t.smmc);
+  const st=P(D.smm_start),end=P(D.end),n=Math.max(1,Math.min(7,+SMMC.posts||3));
+  const T=(id,d,e,t,s,o,h,nn,f,k)=>D.tasks.push({id:'smm-'+id,smmc:1,d:ISOd(d),e:ISOd(e),t,s,o,h,L:'',n:nn||'',f:f||[],k:k||'task'});
+  // periods
+  const per=[];
+  if(SMMC.mode==='month'){for(const m of D.cycle.months)per.push([P(m),Date.UTC(new Date(P(m)).getUTCFullYear(),new Date(P(m)).getUTCMonth()+1,1)])}
+  else{const len=SMMC.mode==='2week'?14:7;for(let x=st;x<end;x+=len*DAY)per.push([x,x+len*DAY])}
+  const lead=SMMC.mode==='month'?14:17, prodDays=SMMC.mode==='month'?8:SMMC.mode==='2week'?5:3;
+  let firstPub=null;
+  for(const [ps,pe] of per){
+    let send=prevWork(ps-lead*DAY);let movedC=false;
+    for(const c of D.closures){if(send>=P(c.d)&&send<=P(c.e)){send=prevWork(P(c.d)-DAY);const md=new Date(send);while((md.getUTCMonth()===11&&md.getUTCDate()===25)||(md.getUTCMonth()===0&&md.getUTCDate()===1)){send=prevWork(send-DAY);md.setTime(send)}movedC=true}}
+    const wkMon=send-((new Date(send).getUTCDay()+6)%7)*DAY;
+    let appr=wkMon+(+SMMC.day)*DAY; if(appr>send)appr=send;
+    const ready=prevWork(appr-DAY), prod0=prevWork(ready-(prodDays-1)*DAY);
+    if(prod0<st)continue;
+    if(firstPub===null)firstPub=ps;
+    const weeks=Math.round((pe-ps)/(7*DAY)),np=n*weeks,lab=SMMC.mode==='month'?MNOM[new Date(ps).getUTCMonth()]:`${fmt(ps)}–${fmt(pe-DAY)}`;
+    let [due,extra]=mtDue(send);{const g=(new Date(due).getUTCDay()+6)%7;if(g>4)due+=(7-g)*DAY}const late=due>ps;
+    T(ISOd(ps)+'p',prod0,ready,`SMM: виробництво ${np} постів на ${lab} (тексти, візуали, відео)`,'smm',['SMM'],{'SMM':np*1.5},'Плюс контент для реклами: орієнтир з трекера Core — 16 фото і 4 відео на місяць, Олег адаптує під рекламу.',['booked']);
+    T(ISOd(ps)+'a',appr,appr,`Погодити візуали ${np} постів SMM на ${lab}`,'smm',['Марія','Джеймс'],{'Марія':Math.max(.5,np*.25),'Джеймс':Math.max(.5,np*.25)},'',['booked']);
+    T(ISOd(ps)+'m',send,send,`У Medicom: пости SMM на ${lab}`,'mt',['Міна'],{'Міна':.5},`Погодження до ${fmt(due)}`+(extra?` (+${extra} дн. японських свят)`:'')+(late?'. Пізніше за перший пост — відправити раніше.':'')+(movedC?'. Перенесено раніше: Medicom у цей час не працює.':''),['mt','booked'].concat(extra?['closure']:[],late?['mtlate']:[]));
+    T(ISOd(ps)+'k',due,due,`Medicom погодив: пости SMM на ${lab}`,'mt',['Medicom'],{},'',['mtok'],'ms');
+  }
+  // publishing
+  for(let w=st;w<end;w+=7*DAY)for(const i of PUBD[n]){const d=w+i*DAY;if(d>=end)break;
+    const early=firstPub===null||d<firstPub;
+    T(ISOd(d)+'pub',d,d,'Публікація посту SMM'+(early?' (з уже погоджених матеріалів)':''),'smm',['SMM'],{'SMM':.25},early?'Перші пости, створені SMM, пройдуть Medicom не раніше '+(firstPub?fmt(firstPub):'—')+'.':'',['weekly'])}
+}
+
+// ---------------- Budget forecast (media buyer model) ----------------
+const BUD_DEF={base:{'2026-12':396,'2027-01':400,'2027-02':400,'2027-03':420,'2027-04':420,'2027-05':400,'2027-06':400,'2027-07':420,'2027-08':400,'2027-09':450,'2027-10':450,'2027-11':380,'2027-12':500,'2028-01':400},
+  cpaBase:230,cpaDrop:230,cpaGift:240,cpaG:180,aov:660,aovDrop:740,google:50,waitlist:500,waitDays:10,launchAdd:300,rtDrop:80,giftXmas:375,target:220,breakeven:315};
+// CPA seasonality from the account, Dec 2025 – Dec 2026 (monthly CPA vs the average): Sep best, Nov worst
+const SEAS={1:.9,2:1,3:1,4:1,5:1.1,6:1.1,7:.95,8:1.05,9:.8,10:.95,11:1.35,12:.95};
+const CPAm=(key,cpa)=>cpa*(SEAS[+key.slice(5)]||1);
+let BUD=JSON.parse(JSON.stringify(BUD_DEF));
+try{const s=JSON.parse(localStorage.getItem('corecal-bud')||'null');if(s){BUD=Object.assign(BUD,s);BUD.base=Object.assign({},BUD_DEF.base,s.base||{})}}catch(e){}
+const GIFTS=[
+ {n:'Різдво 2026: подарункова кампанія Core (вже йде)',a:'2026-12-14',b:'2026-12-20',v:()=>+BUD.giftXmas,mk:'WW'},
+ {n:'LNY 2027: подарунок Core для APAC',a:'2027-01-18',b:'2027-02-01',v:()=>80,mk:'HK, SG, MY'},
+ {n:'День матері: подарунок Core',a:'2027-04-19',b:'2027-05-03',v:()=>100,mk:'US, HK, SG'},
+ {n:'День батька: подарунок Core',a:'2027-06-01',b:'2027-06-14',v:()=>100,mk:'US, HK, SG'},
+ {n:'11.11: Core для APAC',a:'2027-11-04',b:'2027-11-11',v:()=>80,mk:'HK, SG'},
+ {n:'Різдво 2027: подарункова кампанія Core (після піку CPM Black Friday)',a:'2027-12-01',b:'2027-12-20',v:()=>250,mk:'WW'}];
+function budDays(){
+  const out=[];const S=P(D.start),E=P(D.end);
+  const over=[];// {name,kind,a,b,v,cpa}
+  GIFTS.forEach(g=>over.push({n:g.n,k:'gift',a:P(g.a),b:P(g.b),v:g.v(),mk:g.mk}));
+  for(const l of D.launches){if(!l.t0||l.grey||l.type==='sep'||l.type==='opt')continue;const t0=P(l.t0);
+    if(l.type==='full'){const wd=Math.max(3,+BUD.waitDays||10);over.push({n:`${l.short}: збір waitlist (T−${wd}…T−1)`,k:'drop',a:t0-wd*DAY,b:t0-DAY,v:+BUD.waitlist,L:l.id});
+      over.push({n:`${l.short}: запуск (T0…T+6), кампанії на кошик і ретаргет waitlist`,k:'drop',a:t0,b:t0+6*DAY,v:+BUD.launchAdd,L:l.id});
+      over.push({n:`${l.short}: ретаргет дропу (T+7…T+20)`,k:'drop',a:t0+7*DAY,b:t0+20*DAY,v:+BUD.rtDrop,L:l.id})}
+    else if(l.type==='pdp'){const ev=l.ev?P(l.ev):t0+21*DAY;over.push({n:`${l.short}: кампанія до свята`,k:'drop',a:t0,b:ev-DAY,v:l.id==='qixi'?100:150,L:l.id})}
+    else if(l.type==='adv'){over.push({n:`${l.short}: 24 дні, охоплення + ретаргет`,k:'drop',a:t0,b:t0+23*DAY,v:80,L:l.id})}}
+  for(let d=S;d<=E;d+=DAY){const dt=new Date(d);const key=dt.getUTCFullYear()+'-'+String(dt.getUTCMonth()+1).padStart(2,'0');
+    let base=+BUD.base[key]||0;
+    if(d>=P('2026-12-21')&&d<=P('2026-12-31'))base=Math.round(base*0.9);
+    let drop=0,gift=0,g=d>=P('2026-12-15')?+BUD.google:0;
+    for(const o of over){if(d<o.a||d>o.b)continue;const v=o.v;if(o.k==='gift')gift+=v;else drop+=v;if(o.k==='drop'&&/запуск/.test(o.n))g+=30}
+    out.push({d,key,base,drop,gift,g})}
+  return {days:out,over};
+}
+function buildBudget(){
+  D.tasks=D.tasks.filter(t=>!t.budc);
+  if(!D.streams.find(s=>s[0]==='bud'))D.streams.splice(D.streams.length-1,0,['bud','Бюджет реклами']);
+  const {days,over}=budDays();
+  const T=(id,d,t,n,f,L)=>D.tasks.push({id:'bud-'+id,budc:1,d:ISOd(d),e:ISOd(d),t,s:'bud',o:['Влад'],h:{'Влад':0.5},L:L||'',n:n||'',f:f||['est'],k:'task'});
+  over.forEach((o,i)=>{if(o.b<P(D.start))return;const v='+'+o.v;
+    T('o'+i+'a',Math.max(o.a,P(D.start)),`Бюджет ↑ ${v} $/день: ${o.n}`,`До ${fmt(o.b)}${o.mk?' · '+o.mk:''}. Піднімати кроками до +20–30% раз на 2–3 дні, якщо покупка ≤ $${BUD.target}; якщо 7 днів дорожче $${BUD.breakeven} — урізати.`,['est','budget'],o.L);
+    T('o'+i+'b',o.b+DAY,`Бюджет ↓: завершити «${o.n}»`,'Повернути до базового, переможні креативи перенести в Core.',['est','budget'],o.L)});
+  const ks=Object.keys(BUD.base).sort();for(let i=1;i<ks.length;i++){const a=+BUD.base[ks[i-1]],b=+BUD.base[ks[i]];if(Math.abs(a-b)>=20){const d=P(ks[i]+'-01');if(d>=P(D.start)&&d<=P(D.end))T('m'+ks[i],d,`Базовий бюджет Meta: $${a} → $${b}/день`,b>a?`Лише якщо за останні 7 днів покупка ≤ $${BUD.target} і ROAS ≥ 3. Інакше лишаємо $${a}.`:'Сезонне зниження.',['est','budget'])}}
+  T('g0',P('2026-12-15'),`Google Ads: старт $${BUD.google}/день (пошук: бренд + Core)`,'Припущення для прогнозу — уточнити з Владом.',['est','budget','tbd']);
+}
+function vBudget(){
+  const {days}=budDays();
+  // weekly averages
+  const W=[];for(let i=0;i<days.length;i+=7){const ch=days.slice(i,i+7);const av=k=>ch.reduce((a,x)=>a+x[k],0)/ch.length;W.push({d:ch[0].d,base:av('base'),drop:av('drop'),gift:av('gift'),g:av('g')})}
+  const mx=Math.max(...W.map(w=>w.base+w.drop+w.gift+w.g));
+  const M={};for(const x of days){const m=M[x.key]=M[x.key]||{base:0,drop:0,gift:0,g:0,n:0};m.base+=x.base;m.drop+=x.drop;m.gift+=x.gift;m.g+=x.g;m.n++}
+  const rows=Object.entries(M).map(([k,m])=>{const meta=m.base+m.drop+m.gift,tot=meta+m.g;const ob=m.base/CPAm(k,BUD.cpaBase),od=m.drop/CPAm(k,BUD.cpaDrop),og=m.gift/CPAm(k,BUD.cpaGift),oG=m.g/BUD.cpaG;const ord=ob+od+og+oG;const rev=(ob+og+oG)*BUD.aov+od*BUD.aovDrop;return {k,...m,meta,tot,ord,rev}});
+  const sum=rows.reduce((a,r)=>{['base','drop','gift','g','tot','ord','rev'].forEach(k=>a[k]=(a[k]||0)+r[k]);return a},{});
+  const usd=v=>'$'+Math.round(v).toLocaleString('uk-UA');
+  const C={base:'#1d6fe0',drop:'#e4002b',gift:'#d4378c',g:'#0f9d58'};
+  let h=`<div class="vh"><div><h2>Бюджет реклами: прогноз медіабаєра</h2><p class="note">Середній бюджет на день по тижнях і прогноз покупок по місяцях. Усі цифри — модель на припущеннях нижче, не факт з кабінету; змінюйте їх, і календар перерахує задачі «Бюджет ↑/↓». Basquiat і Fortnite не враховані, поки сірі.</p></div></div>
+  <div class="lgrid" style="margin-bottom:16px"><div class="lc"><b>${usd(sum.tot)}</b><span>реклама, 14.12.2026–30.01.2028</span></div><div class="lc"><b>${Math.round(sum.ord)}</b><span>покупок з реклами (прогноз)</span></div><div class="lc"><b>${usd(sum.tot/sum.ord)}</b><span>середня ціна покупки</span></div><div class="lc"><b>${(sum.rev/sum.tot).toFixed(1)}</b><span>ROAS прогноз</span></div></div>
+  <div class="legend" style="margin-bottom:6px">${[['base','База Meta (Core)'],['drop','Дропи і події'],['gift','Подарункові кампанії Core'],['g','Google Ads']].map(([k,n])=>`<span><i style="background:${C[k]}"></i>${n}</span>`).join('')}</div>
+  <div class="rs"><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(18px,1fr);gap:2px;align-items:end;height:200px;min-width:max-content;border-bottom:1px solid var(--line)">${W.map(w=>{const t=w.base+w.drop+w.gift+w.g;return `<div title="${fmt(w.d)}: ≈${usd(t)}/день" style="display:flex;flex-direction:column-reverse;height:${t/mx*100}%">${['base','gift','drop','g'].map(k=>`<span style="display:block;background:${C[k]};height:${w[k]/t*100}%"></span>`).join('')}</div>`}).join('')}</div>
+  <div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(18px,1fr);gap:2px;min-width:max-content;font-size:11px;color:var(--mut)">${W.map((w,i)=>{const d=new Date(w.d);return `<span>${d.getUTCDate()<=7?MN[d.getUTCMonth()]:''}</span>`}).join('')}</div></div>
+  <div class="tbl" style="margin-top:18px"><table class="stack"><thead><tr><th>Місяць</th><th class="n">База Meta</th><th class="n">Дропи</th><th class="n">Подарункові</th><th class="n">Google</th><th class="n">Разом</th><th class="n">Покупок</th><th class="n">Виручка</th><th class="n">ROAS</th></tr></thead><tbody>
+  ${rows.map(r=>`<tr><td data-l="Місяць">${MNOM[+r.k.slice(5)-1]} ${r.k.slice(0,4)}${r.n<28?` <span class="tm">(${r.n} дн.)</span>`:''}</td><td class="n" data-l="База">${usd(r.base)}</td><td class="n" data-l="Дропи">${usd(r.drop)}</td><td class="n" data-l="Подарункові">${usd(r.gift)}</td><td class="n" data-l="Google">${usd(r.g)}</td><td class="n" data-l="Разом"><b>${usd(r.tot)}</b></td><td class="n" data-l="Покупок">${Math.round(r.ord)}</td><td class="n" data-l="Виручка">${usd(r.rev)}</td><td class="n" data-l="ROAS">${(r.rev/r.tot).toFixed(1)}</td></tr>`).join('')}
+  <tr><td><b>Разом</b></td><td class="n">${usd(sum.base)}</td><td class="n">${usd(sum.drop)}</td><td class="n">${usd(sum.gift)}</td><td class="n">${usd(sum.g)}</td><td class="n"><b>${usd(sum.tot)}</b></td><td class="n"><b>${Math.round(sum.ord)}</b></td><td class="n">${usd(sum.rev)}</td><td class="n">${(sum.rev/sum.tot).toFixed(1)}</td></tr></tbody></table></div>
+  <div class="cols" style="margin-top:24px">
+   <div><h3>Припущення</h3><div class="flt" style="align-items:flex-end">${[['target','Ціль: покупка ≤ $'],['breakeven','Беззбитковість: покупка $'],['cpaBase','Покупка, база Core $'],['cpaDrop','Покупка, дроп $'],['cpaGift','Покупка, подарункова $'],['cpaG','Покупка, Google $'],['aov','Середній чек Core $'],['aovDrop','Середній чек дропу $'],['google','Google $/день'],['waitlist','Збір waitlist $/день'],['waitDays','Днів збору waitlist'],['launchAdd','Тиждень запуску +$/день'],['rtDrop','Ретаргет дропу $/день']].map(([k,l])=>`<label style="flex-direction:column;align-items:flex-start;gap:2px">${l}<input type="number" step="any" id="bd-${k}" value="${BUD[k]}" style="width:7em"></label>`).join('')}</div>
+   <p class="note">Звідки, з кабінету за грудень 2025 – грудень 2026: покупка в середньому $247 за останні пів року (вересень $171 — найкраще, листопад $353 — найгірше, CPM $13,7), ROAS 2,9, середній чек ≈$715. Core 1–7.12 — $157, 8–11.12 — $209, ретаргет — $70. Беззбитковість: чистий чек ≈$549 мінус собівартість, доставка, мито і роялті Medicom ≈$234 (Production Tracker) = ≈$315. Сезонність ціни покупки по місяцях (×): ${Object.entries(SEAS).map(([m,v])=>MN[m-1]+' '+v).join(', ')}. Google ще не запущено — припущення.</p></div>
+   <div><h3>Базовий бюджет Meta, $/день</h3><div class="flt">${Object.keys(BUD_DEF.base).map(k=>`<label style="flex-direction:column;align-items:flex-start;gap:2px">${MN[+k.slice(5)-1]} ${k.slice(2,4)}<input type="number" id="bb-${k}" value="${BUD.base[k]}" style="width:5.5em"></label>`).join('')}</div>
+   <p class="note">Зараз у кабінеті Core: NA $174 + APAC $130 + RT $92 = $396/день, плюс подарункова $375 до 20.12 і TH $50. Минулі 12 місяців акаунт витрачав у середньому ≈$13 тис. на активний місяць; прогноз — ≈$17–18 тис., ближче до старого плану Core $19,5 тис./міс.</p></div>
+   <div><h3>Правила медіабаєра</h3><ul><li>Піднімаємо кроками до +20–30% раз на 2–3 дні і лише коли покупка за 7 днів ≤ $${BUD.target}, а ROAS ≥ 3.</li><li>Якщо 7 днів поспіль покупка дорожча за $${BUD.breakeven} (беззбитковість) — урізаємо на 20–30%.</li><li>Листопад: CPM найвищий (минулого року $13,7, покупка $353), а знижок ми не даємо — базу знижуємо до $400, тиждень Black Friday не масштабуємо, різдвяна подарункова кампанія стартує 1.12.</li><li>Дроп ≈ $${(BUD.waitlist*BUD.waitDays+BUD.launchAdd*7+BUD.rtDrop*14).toLocaleString('uk-UA')}: збір waitlist $${BUD.waitlist}/день за ${BUD.waitDays} днів до запуску (як Keith Haring і XO: $650–1 000/день на реєстрації), тиждень запуску +$${BUD.launchAdd}/день, ретаргет дропу $${BUD.rtDrop}/день ще 2 тижні.</li><li>Без дропу база Core ≈ $12–13 тис./міс.: у вересні 2026 при $8,4 тис. покупка була $171, у листопаді при $19 тис. — $353. Понад ≈$450/день віддача падає.</li><li>Подарункові кампанії Core — до останнього дня доставки, далі вимикаємо.</li><li>Оголошення без покупки після $375 — вимикаємо.</li><li>Розподіл бази: ≈40% NA, 35% APAC (HK, SG, MY), 25% ретаргет.</li><li>Сінгапур — лише після верифікації в кабінеті.</li></ul><button class="btn" id="bdr">Повернути припущення</button></div>
+  </div>`;
+  $('#main').innerHTML=h;
+  const upd=()=>{try{localStorage.setItem('corecal-bud',JSON.stringify(BUD))}catch(e){};buildBudget();render()};
+  $('#main').querySelectorAll('[id^="bd-"]').forEach(el=>el.onchange=()=>{BUD[el.id.slice(3)]=+el.value||BUD_DEF[el.id.slice(3)];upd()});
+  $('#main').querySelectorAll('[id^="bb-"]').forEach(el=>el.onchange=()=>{BUD.base[el.id.slice(3)]=+el.value||0;upd()});
+  $('#bdr').onclick=()=>{BUD=JSON.parse(JSON.stringify(BUD_DEF));try{localStorage.removeItem('corecal-bud')}catch(e){};buildBudget();render()};
+}
+
+function load(){ // hours per person per week, spread over weekdays of the span
+  const L={};D.people.forEach(p=>L[p]=new Array(NW).fill(0));
+  for(const t of D.tasks){
+    if(state.o==='A'&&t.L==='optB')continue;if(state.o==='B'&&t.L==='optA')continue;if(GR(t.L))continue;
+    const a=P(t.d),b=P(t.e);const days=[];for(let x=a;x<=b;x+=DAY){const g=(new Date(x).getUTCDay()+6)%7;if(g<5||a===b)days.push(x)}
+    if(!days.length)days.push(a);
+    for(const [p,h] of Object.entries(t.h)){if(!L[p])continue;for(const x of days){const w=wi(x);if(w>=0&&w<NW)L[p][w]+=h/days.length}}
+  }
+  return L}
+
+function kpis(){
+  const today=P(D.today);
+  const mt=D.tasks.filter(t=>t.f.includes('mt')&&P(t.d)>=today).sort((a,b)=>P(a.d)-P(b.d))[0];
+  const ln=D.launches.filter(l=>l.t0&&P(l.t0)>=today&&l.type!=='sep').sort((a,b)=>P(a.t0)-P(b.t0))[0];
+  const risks=D.launches.filter(l=>l.risk&&!l.grey).length+D.tasks.filter(t=>t.f.some(f=>f==='conflict'||f==='seq'||f==='mtlate')).length;
+  $('#kpis').innerHTML=`<div class="kpi r"><b>${DN[(new Date(P(mt.d)).getUTCDay()+6)%7]} ${fmt(P(mt.d))}</b><span>${esc(mt.t.replace('У Medicom: ',''))}</span></div>
+  <div class="kpi"><b>${fmt(P(ln.t0))}</b><span>Найближчий запуск: ${esc(ln.short)}</span></div>
+  <div class="kpi"><b>15.12</b><span>День народження бренду: пост з погоджених фото</span></div>
+  <div class="kpi r"><b>${risks}</b><span>ризиків і конфліктів у плані</span></div>`}
+
+function ribbon(){
+  const L=load();const tot=new Array(NW).fill(0);Object.entries(L).forEach(([p,a])=>{if(p!=='Netpeak'&&p!=='Medicom')a.forEach((v,i)=>tot[i]+=v)});
+  const mx=Math.max(...tot);
+  const launch={},hol={};
+  D.launches.forEach(l=>{if(!l.t0)return;if(state.o==='A'&&l.id==='optB')return;if(state.o==='B'&&l.id==='optA')return;const w=wi(P(l.t0));(launch[w]=launch[w]||[]).push(l)});
+  D.tasks.filter(t=>t.k==='hol').forEach(t=>{const w=wi(P(t.d));hol[w]=(hol[w]||0)+1});
+  const today=wi(P(D.today));
+  let h='',lastM=-1;
+  for(let w=0;w<NW;w++){
+    const ms=S0+w*7*DAY,d=new Date(ms),m=d.getUTCMonth();
+    const cl=D.closures.some(c=>P(c.d)<=ms+6*DAY&&P(c.e)>=ms);
+    const ls=launch[w]||[];
+    h+=`<button class="wk${w===state.w?' sel':''}${w===Math.max(0,today)?' now':''}" data-w="${w}" aria-label="Тиждень з ${fmt(ms)}">
+      ${m!==lastM?`<span class="mo">${MN[m]}${m===0||w===0?' '+String(d.getUTCFullYear()).slice(2):''}</span>`:''}
+      ${cl?'<span class="cl"></span>':''}
+      <span class="ld" style="height:calc((100% - 62px) * ${(tot[w]/mx).toFixed(3)})"></span>
+      ${ls.map((l,i)=>`<span class="lm${l.opt?' o':''}${l.grey?' g':''}" style="top:${24+i*14}px" title="${esc(l.short)}"></span>`).join('')}
+      ${hol[w]?`<span class="hd" style="bottom:15px"></span>`:''}
+      <span class="dt">${String(d.getUTCDate()).padStart(2,'0')}</span></button>`;
+    lastM=m}
+  const g=$('#rgrid');g.innerHTML=h;
+  // launch labels placed after layout
+  requestAnimationFrame(()=>{const cw=g.firstElementChild.getBoundingClientRect().width;let row=[];
+    Object.entries(launch).forEach(([w,ls])=>ls.forEach((l,i)=>{const x=w*cw+cw/2+8;let y=20+i*14;while(row.some(r=>Math.abs(r.y-y)<12&&x<r.x2))y+=14;
+      const s=document.createElement('span');s.className='lab';s.textContent=l.short;s.style.left=x+'px';s.style.top=y+'px';g.appendChild(s);row.push({y,x2:x+s.offsetWidth+4})}))});
+  g.onclick=e=>{const b=e.target.closest('.wk');if(!b)return;state.w=+b.dataset.w;if(state.view!=='week'&&state.view!=='load')location.hash='week';render()};
+  const sel=g.querySelector('.sel');if(sel){const rs=$('#rs');const x=sel.offsetLeft-rs.clientWidth/2;if(Math.abs(rs.scrollLeft-x)>rs.clientWidth/2)rs.scrollLeft=x}
+}
+
+function card(t){const k=t.id;const h=hrs(t);
+  return `<div class="t${done[k]?' done':''}${GR(t.L)?' gr':''}${t.k==='ms'?' ms':''}"><input type="checkbox" data-id="${k}" ${done[k]?'checked':''} aria-label="Виконано">
+  <div class="tt"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</div>
+  <div class="tm">${esc(own(t))}${h?' · '+(+h.toFixed(1))+' год':''}${t.L?' · '+esc(LN(t.L)):''}${t.e!==t.d?' · до '+fmt(P(t.e)):''}</div>
+  ${t.f.some(f=>FL[f])||t.n?`<div class="tn">${badges(t)}${t.n?'<span class="tm" style="display:inline">'+esc(t.n)+'</span>':''}</div>`:''}</div>`}
+
+function vWeek(){
+  const w0=S0+state.w*7*DAY,w1=w0+6*DAY,today=P(D.today);
+  const T=D.tasks.filter(visible);
+  const starts=T.filter(t=>{const a=P(t.d);return a>=w0&&a<=w1});
+  const ongoing=T.filter(t=>P(t.d)<w0&&P(t.e)>=w0&&t.k!=='hol');
+  const L=load();let tot=0;Object.entries(L).forEach(([p,a])=>{if(!state.p||p===state.p)tot+=a[state.w]||0});
+  let h=`<div class="vh"><div><h2>Тиждень ${fmt(w0)} – ${fmt(w1,1)}</h2><p class="note">${starts.filter(t=>t.k!=='hol').length} задач починається · ≈${Math.round(tot)} год${state.p?' у '+esc(state.p):' команди'}</p></div>
+  <div class="btns"><button class="btn" id="pw" ${state.w<=0?'disabled':''}>← Попередній</button><button class="btn" id="tw">Цей тиждень</button><button class="btn" id="nw" ${state.w>=NW-1?'disabled':''}>Наступний →</button><button class="btn k" id="cp">Копіювати тиждень</button></div></div><div class="days">`;
+  for(let i=0;i<7;i++){const ms=w0+i*DAY;const ds=starts.filter(t=>P(t.d)===ms);const hl=ds.filter(t=>t.k==='hol'),tk=ds.filter(t=>t.k!=='hol');
+    h+=`<div class="day${i>4?' we':''}${ms===today?' td':''}${!ds.length?' empty':''}"><h3>${DN[i]} <small>${fmt(ms)}</small></h3>
+    ${hl.map(t=>`<p class="hol${t.f.includes('est')?' q':''}">${esc(t.t)} · ${esc(t.n)}</p>`).join('')}
+    ${tk.map(card).join('')}</div>`}
+  h+='</div>';
+  if(ongoing.length)h+=`<div class="span"><h3>Триває з минулих тижнів</h3>${ongoing.map(card).join('')}</div>`;
+  $('#main').innerHTML=h;
+  $('#pw').onclick=()=>{state.w--;render()};$('#nw').onclick=()=>{state.w++;render()};
+  $('#tw').onclick=()=>{state.w=Math.max(0,wi(P(D.today)));render()};
+  $('#cp').onclick=e=>{const txt=`Тиждень ${fmt(w0)}–${fmt(w1)}\n`+[0,1,2,3,4,5,6].map(i=>{const ms=w0+i*DAY;const ds=starts.filter(t=>P(t.d)===ms&&t.k!=='hol');return ds.length?`\n${DN[i]} ${fmt(ms)}\n`+ds.map(t=>`• ${t.t} — ${t.o.join(', ')}`).join('\n'):''}).join('');
+    navigator.clipboard.writeText(txt).then(()=>{e.target.textContent='Скопійовано'},()=>{e.target.textContent='Не вдалося'})};
+}
+
+function vYear(){
+  const rows=D.streams.filter(([k])=>!state.s||k===state.s);
+  const cnt={};D.tasks.filter(visible).forEach(t=>{const w=wi(P(t.d));if(w<0||w>=NW)return;const k=t.s+'|'+w;cnt[k]=(cnt[k]||0)+1});
+  let h=`<div class="vh"><div><h2>Рік по напрямах</h2><p class="note">Колір клітинки — скільки задач стартує в цьому напрямі за тиждень. Натисніть клітинку, щоб відкрити тиждень.</p></div></div><div class="tbl"><table class="yr"><thead><tr><th></th>`;
+  for(let w=0;w<NW;w++){const d=new Date(S0+w*7*DAY);h+=`<th class="n" style="font-size:11px;padding:2px">${d.getUTCDate()<=7?MN[d.getUTCMonth()]:''}</th>`}
+  h+='</tr></thead><tbody>';
+  for(const [k,n] of rows){h+=`<tr><td class="p"><span class="dot" style="background:${COL[k]}"></span>${n}</td>`;
+    for(let w=0;w<NW;w++){const c=cnt[k+'|'+w]||0;h+=`<td data-w="${w}" title="${n}: ${c}" style="background:${c?`color-mix(in srgb,${COL[k]} ${Math.min(95,18+c*11)}%,var(--bg))`:'transparent'}">${c||''}</td>`}h+='</tr>'}
+  h+='</tbody></table></div>';
+  $('#main').innerHTML=h;
+  $('#main').querySelector('tbody').onclick=e=>{const td=e.target.closest('td[data-w]');if(!td)return;state.w=+td.dataset.w;location.hash='week'};
+}
+
+function vLoad(){
+  const L=load();const ppl=D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak'&&(!state.p||p===state.p));
+  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень</h2><p class="note">Орієнтовні години з задач календаря. Червоне — понад 30 год. Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div><div class="tbl"><table class="heat"><thead><tr><th></th>`;
+  for(let w=0;w<NW;w++){h+=`<th class="w">${fmt(S0+w*7*DAY)}</th>`}h+='</tr></thead><tbody>';
+  for(const p of ppl){h+=`<tr><td class="p">${p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const c=v>30?'var(--red)':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
+    h+=`<td data-w="${w}" data-p="${p}" style="background:${c};color:${v>18?'var(--bg)':'var(--ink)'}">${v>=0.5?Math.round(v):''}</td>`}h+='</tr>'}
+  h+='</tbody></table></div>';
+  $('#main').innerHTML=h;
+  $('#main').querySelector('tbody').onclick=e=>{const td=e.target.closest('td[data-w]');if(!td)return;state.w=+td.dataset.w;state.p=td.dataset.p;$('#fp').value=state.p;save();location.hash='week'};
+}
+
+function vLaunches(){
+  const ls=D.launches.filter(l=>!(state.o==='A'&&l.id==='optB')&&!(state.o==='B'&&l.id==='optA'));
+  if(!ls.find(l=>l.id===state.L))state.L=ls[0].id;
+  const L=ls.find(l=>l.id===state.L);
+  let h=`<div class="vh"><div><h2>Запуски 2027</h2><p class="note">Дати з Міро від 9.12.2026. План розраховано назад від дня запуску (T0) за вашим шаблоном Critical Path; погодження Medicom — 14 днів.</p></div></div><div class="lgrid">`+
+  ls.map(l=>`<button class="lc${l.grey?' gr':''}" data-l="${l.id}" aria-pressed="${l.id===state.L}"><b>${l.t0?fmt(P(l.t0)):'без дати'}</b><span>${esc(l.short)}${l.tbd?' · дата TBD':''}${l.grey?' · немає даних':l.risk?' · <span style="color:var(--red)">ризик</span>':''}</span></button>`).join('')+'</div>';
+  h+=`<h2 style="font-size:24px">${esc(L.name)}</h2><p class="note">${L.t0?'Запуск '+fmt(P(L.t0),1):''}${L.ev?' · подія '+fmt(P(L.ev),1):''} · ринки: ${esc(L.mk)} · ${({full:'нова версія, 6 місяців',pdp:'лише сторінка товару, 2 місяці',adv:'онлайн-формат',sep:'окремий план',opt:'опція'})[L.type]}</p><p>${esc(L.note)}</p>${L.risk&&!L.grey?`<div class="risk">${esc(L.risk)}</div>`:''}`;
+  const T=D.tasks.filter(t=>t.L===L.id&&visible(t)).sort((a,b)=>P(a.d)-P(b.d));
+  if(T.length){h+=`<div class="tbl"><table class="stack"><thead><tr><th>Дата</th><th class="n">T−</th><th>Задача</th><th>Хто</th><th class="n">Год</th><th>Примітка</th></tr></thead><tbody>`+
+    T.map(t=>{const off=L.t0?Math.round((P(t.d)-P(L.t0))/DAY):'';return `<tr${t.k==='ms'?' class="ms"':''}><td class="d" data-l="Дата">${fmt(P(t.d))}${t.e!==t.d?'–'+fmt(P(t.e)):''}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Задача"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td><td class="n" data-l="Год">${hrs(t)||''}</td><td data-l="Примітка">${badges(t)}${esc(t.n)}</td></tr>`}).join('')+'</tbody></table></div>'}
+  $('#main').innerHTML=h;
+  $('#main').querySelector('.lgrid').onclick=e=>{const b=e.target.closest('.lc');if(!b)return;state.L=b.dataset.l;save();vLaunches()};
+}
+
+const SDESC={
+ drop:'Запуски нових версій і PDP-подій: бриф, арт-дирекшн, зйомка, тексти, сторінка товару, тизер → reveal → запуск → звіт. Розраховано назад від дня запуску за шаблоном Critical Path.',
+ mt:'Погодження Medicom: PDP, пости SMM, прес-реліз, прес-фото, зображення нових продуктів. Надсилати за 2 тижні; рекламні креативи Core не погоджуємо.',
+ crea:'Реклама Core: ТЗ щопонеділка (Настя), адаптація контенту SMM під рекламу вт–чт (Олег), тексти (Саймон), апрув щочетверга (Джеймс). Креативи дропів — окремо, у плані кожного запуску.',
+ meta:'Meta: запуск креативів щопонеділка, оптимізація щосереди, кампанії під дропи (waitlist з T−14, бюджет ×1,5–2 на T0…T+7, ретаргет до T+21).',
+ gads:'Google Ads: запуск 15.12, щоденний контроль першого тижня, далі оптимізація щосереди, брендові кампанії під дропи.',
+ smm:'SMM-команда з січня: бриф 21–23.12, онбординг 04.01, контент-план на лютий 07.01, щомісячний звіт. виробництво постів і контенту за обраним темпом, погодження візуалів Марією і Джеймсом, публікації. До того — пости з уже погоджених матеріалів.',
+ email:'Email і утримання з Netpeak: переїзд на Yespo, ланцюжки без знижки, розсилки Core на 5, 10, 15 день місяця, листи під дропи з раннім доступом 24 год.',
+ cro:'CRO з Netpeak щомісяця: гіпотези і дизайн (Netpeak) → погодження → впровадження (розробник) → перевірка і звіт. Без змін на сайті T−7…T+7 навколо запусків.',
+ bud:'Бюджет реклами: базовий бюджет Meta по місяцях, підвищення під дропи, PDP-події і подарункові кампанії Core, Google Ads. Прогноз і припущення — у вкладці «Бюджет».',
+ seo:'SEO / AI з Netpeak з січня: бриф 30.12, доступи і вступна зустріч 04.01. Пілот на 3 місяці без оновлення сайту (технічні ТЗ, hreflang для 繁中, видимість в AI, контент, посилання до $500). Наприкінці березня — рішення, чи продовжувати.',
+ pr:'PR: стратегія і пітчі веде Настя (прес-кіт Core, медіа-лист, пітч щомісяця, подарункові гайди, сидинг, квартальний звіт) + PR по кожному дропу.',
+ loc:'Локалізація сайту. Фаза 1 — 繁體中文 для HK, TW і Macau: HK і TW дають ≈17% продажів (червень–грудень 2026). Січень — рішення, глосарій, переклад; лютий — налаштування за ТЗ Netpeak SEO і QA; live 01.03 (після код-фризу Валентина, до Basquiat). Далі кожен дроп і місячна пачка реклами для HK/TW виходять EN + 繁中. 10.05 — рішення по другій мові.',
+ site:'Сайт: сторінки товарів для запусків, QA, код-фриз навколо запусків, гарантія, сторінки доставки і повернень.',
+ prod:'Продукт: бриф, дизайн кольору, зразки, виробництво і відвантаження на склад — для нових версій.',
+ rep:'Звіти і зустрічі: тижневий звіт щопонеділка, синк команди, місячний звіт, зустріч з Netpeak, квартальний перегляд.',
+ core:'Місячна пачка Core: бриф (Марія, Настя), копірайтинг розсилок (Саймон), дизайн розсилок (Джеймс) — за налаштованими днями до 1-го числа.',
+ hol:'Свята і ключові дати на ринках US, HK, SG, а також день народження бренду і останній день замовлень до Різдва.'};
+let openS=new Set();
+function vStreams(){
+  const today=P(D.today);
+  let h=`<div class="vh"><div><h2>Пул робіт по напрямах</h2><p class="note">Розгорніть напрям: що в ньому робиться, хто і скільки годин, що найближче, і всі задачі по місяцях. Фільтр людини вгорі звужує список.</p></div><div class="btns"><button class="btn" id="sx">Розгорнути все</button><button class="btn" id="sc">Згорнути все</button></div></div>`;
+  for(const [k,n] of D.streams){
+    if(state.s&&state.s!==k)continue;
+    const T=D.tasks.filter(t=>t.s===k&&visible(t)&&!GR(t.L)).sort((a,b)=>P(a.d)-P(b.d));
+    if(!T.length)continue;
+    const ppl={};T.forEach(t=>Object.entries(t.h).forEach(([p,v])=>ppl[p]=(ppl[p]||0)+v));
+    const tot=Object.values(ppl).reduce((a,b)=>a+b,0);
+    const up=T.filter(t=>P(t.e)>=today&&t.k!=='ms').slice(0,3);
+    const risk=T.filter(t=>t.f.some(f=>['risk','late','conflict','seq','mtlate','closure'].includes(f))).length;
+    const byM={};T.forEach(t=>{const d=new Date(P(t.d));const key=d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0');(byM[key]=byM[key]||[]).push(t)});
+    const mh={};T.forEach(t=>{const d=new Date(P(t.d));const key=d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0');mh[key]=(mh[key]||0)+Object.values(t.h).reduce((a,b)=>a+b,0)});
+    const mx=Math.max(1,...Object.values(mh));
+    const curM=new Date(today);const curK=curM.getUTCFullYear()+'-'+String(curM.getUTCMonth()+1).padStart(2,'0');const nm2=new Date(Date.UTC(curM.getUTCFullYear(),curM.getUTCMonth()+1,1));const nxK=nm2.getUTCFullYear()+'-'+String(nm2.getUTCMonth()+1).padStart(2,'0');
+    h+=`<details class="st" data-k="${k}" ${openS.has(k)?'open':''}><summary><span class="dot" style="background:${COL[k]};width:12px;height:12px"></span><b>${n}</b><span class="sm">${T.length} задач${tot?' · ≈'+Math.round(tot)+' год':''}${risk?` · <span style="color:var(--red)">${risk} з ризиком</span>`:''}</span><span class="sm nx">${up.length?'далі: '+fmt(P(up[0].d))+' '+esc(up[0].t):''}</span></summary>
+    <div class="sb"><p>${SDESC[k]||''}</p>
+    ${k==='mt'?`<div class="risk"><b>Коли Medicom не працює (орієнтовно):</b> ${D.closures.map(c=>`${fmt(P(c.d))}–${fmt(P(c.e),1)} ${esc(c.t)}`).join(' · ')}. Пакети на ці дати отримують відповідь пізніше — це враховано.</div>`:''}
+    <div class="cols" style="margin:10px 0 14px">
+     <div><h3>Хто працює</h3>${Object.keys(ppl).length?`<div class="tbl" style="border-top:0"><table><tbody>${Object.entries(ppl).filter(([p])=>p!=='Medicom').sort((a,b)=>b[1]-a[1]).map(([p,v])=>`<tr><td><a href="#me-${SLUG[p]||''}">${esc(p)}</a></td><td class="n">${v>=1?Math.round(v)+' год':'—'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">Зовнішні виконавці, години не рахуємо.</p>'}</div>
+     <div><h3>Найближче</h3>${up.map(t=>`<p style="margin:4px 0"><b>${fmt(P(t.d))}</b> ${esc(t.t)} <span class="tm">· ${esc(own(t))}</span></p>`).join('')||'<p class="note">Нічого не заплановано.</p>'}</div>
+     <div><h3>Години по місяцях</h3><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:end;gap:3px;height:70px">${Object.keys(byM).map(m=>`<span title="${m}: ${Math.round(mh[m])} год" style="display:block;background:${COL[k]};opacity:.85;height:${Math.max(2,mh[m]/mx*64)}px"></span>`).join('')}</div><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;font-size:11px;color:var(--mut)">${Object.keys(byM).map(m=>`<span style="text-align:center">${MN[+m.slice(5)-1]}</span>`).join('')}</div></div>
+    </div>
+    ${Object.entries(byM).map(([m,ts])=>`<details class="mo2" ${m===curK||m===nxK?'open':''}><summary>${MNOM[+m.slice(5)-1]} ${m.slice(0,4)} <span class="sm">${ts.length} задач</span></summary>${ts.map(t=>card(t).replace('<div class="tt">',`<div class="tt"><span class="tm" style="font-weight:400">${DN[(new Date(P(t.d)).getUTCDay()+6)%7]} ${fmt(P(t.d))} · </span>`)).join('')}</details>`).join('')}
+    </div></details>`;
+  }
+  $('#main').innerHTML=h;
+  $('#main').querySelectorAll('details.st').forEach(d=>d.addEventListener('toggle',()=>{d.open?openS.add(d.dataset.k):openS.delete(d.dataset.k)}));
+  $('#sx').onclick=()=>{D.streams.forEach(([k])=>openS.add(k));vStreams()};
+  $('#sc').onclick=()=>{openS.clear();vStreams()};
+}
+
+function nextOf(fn){const today=P(D.today);return D.tasks.filter(t=>fn(t)&&P(t.d)>=today).sort((a,b)=>P(a.d)-P(b.d))}
+const BOOK=[
+ ['SMM','за темпом SMM','Виробництво постів і контенту',t=>t.smmc&&t.t.startsWith('SMM: виробництво')],
+ ['SMM','3 рази на тиждень','Публікація постів',t=>t.smmc&&t.t.startsWith('Публікація')],
+ ['Марія, Джеймс','за темпом SMM','Погодження візуалів постів SMM',t=>t.smmc&&t.t.startsWith('Погодити візуали')],
+ ['Міна','за темпом SMM','Пости SMM у Medicom',t=>t.smmc&&t.s==='mt'&&t.f.includes('mt')],
+ ['Настя','раз на місяць','ТЗ на місячну пачку реклами',t=>t.cyc&&t.t.startsWith('ТЗ на місячну пачку')],
+ ['Олег','раз на місяць, 5 днів','Адаптація контенту під рекламу: пачка 24–32 креативи',t=>t.cyc&&t.t.startsWith('Олег: адаптація')],
+ ['Джеймс, Настя','раз на місяць','Апрув пачки реклами',t=>t.cyc&&t.t.startsWith('Апрув пачки реклами')],
+ ['Марія, Настя','раз на місяць','Бриф Core',t=>t.cyc&&t.s==='core'&&t.o.includes('Марія')],
+ ['Саймон','раз на місяць','Копірайтинг: розсилки + тексти реклами',t=>t.cyc&&t.s==='core'&&t.o.includes('Саймон')],
+ ['Джеймс','раз на місяць','Дизайн розсилок',t=>t.cyc&&t.s==='core'&&t.o.includes('Джеймс')],
+ ['Влад','щопонеділка','Звіт і ротація креативів Core з пачки',t=>t.t.startsWith('Запуск')&&t.f.includes('weekly')],
+ ['Влад','щосереди','Оптимізація Meta і Google Ads',t=>t.t.startsWith('Оптимізація Meta')],
+ ['Настя','щомісяця, 1-й вівторок','PR-пітч місяця',t=>t.t.startsWith('PR-пітч')],
+ ['Розробник','раз на місяць','Вікно впровадження CRO',t=>t.t.startsWith('Впровадження гіпотез CRO')]];
+function vRules(){
+  const nx=D.cycle.months.find(m=>P(m)>P(D.today))||D.cycle.months[0];
+  const prev=D.tasks.filter(t=>t.cyc&&t.id.includes(nx.slice(0,7))&&t.k!=='ms').sort((a,b)=>P(a.d)-P(b.d));
+  const warn=D.tasks.filter(t=>t.cyc&&t.f.includes('seq')).length;
+  const sp=D.tasks.filter(t=>t.smmc&&t.k!=='ms'&&!t.t.startsWith('Публікація')).sort((a,b)=>P(a.d)-P(b.d)).slice(0,3);
+  const fp=D.tasks.find(t=>t.smmc&&t.t.startsWith('Публікація')&&!t.t.includes('(з уже'));
+  const sw=D.tasks.filter(t=>t.smmc&&t.f.includes('mtlate')).length;
+  $('#main').innerHTML=`<div class="vh"><div><h2>Темп SMM</h2><p class="note">SMM працює з ${fmt(P(D.smm_start),1)}: створює пости і контент. Марія і Джеймс погоджують візуали, Міна відправляє в Medicom за 2 тижні до першого посту періоду. Олег лише адаптує контент під рекламу.</p></div></div>
+  <div class="cols" style="margin-bottom:10px">
+   <div class="flt" style="align-items:flex-end;align-self:start">
+    <label style="flex-direction:column;align-items:flex-start;gap:2px">Як часто погоджуємо<select id="sm-mode">${[['week','щотижня'],['2week','раз на 2 тижні'],['month','раз на місяць']].map(([v,l])=>`<option value="${v}" ${SMMC.mode===v?'selected':''}>${l}</option>`).join('')}</select></label>
+    <label style="flex-direction:column;align-items:flex-start;gap:2px">День погодження (Марія, Джеймс)<select id="sm-day">${DN.slice(0,5).map((d,i)=>`<option value="${i}" ${+SMMC.day===i?'selected':''}>${d}</option>`).join('')}</select></label>
+    <label style="flex-direction:column;align-items:flex-start;gap:2px">Постів на тиждень<input type="number" min="1" max="7" id="sm-posts" value="${SMMC.posts}" style="width:5em"></label>
+   </div>
+   <div><h3>Перший цикл SMM</h3><div class="tbl"><table><tbody>${sp.map(t=>`<tr><td class="d">${DN[(new Date(P(t.d)).getUTCDay()+6)%7]} ${fmt(P(t.d),1)}</td><td>${esc(t.t)}</td><td>${esc(t.o.join(', '))}</td></tr>`).join('')}${fp?`<tr><td class="d">${DN[(new Date(P(fp.d)).getUTCDay()+6)%7]} ${fmt(P(fp.d),1)}</td><td>Перший пост, створений SMM</td><td>SMM</td></tr>`:''}</tbody></table></div>
+   ${sw?`<div class="risk">${sw} пакетів постів отримають відповідь Medicom після першого посту через японські свята — їх треба відправити раніше.</div>`:''}</div>
+  </div>
+  <div class="vh" style="margin-top:28px"><div><h2>Місячна пачка Core</h2><p class="note">Кожен місяць починається 1-го числа. Задачі ставляться за стільки днів до 1-го, скільки вказано; вихідні зсуваються на п'ятницю. Змініть число — календар, навантаження і Medicom перерахуються. Зберігається у вашому браузері.</p></div><div class="btns"><button class="btn" id="cr">Як у вкладці Core</button></div></div>
+  <div class="cols" style="margin-bottom:10px">
+   <div class="flt" style="align-items:flex-end;align-self:start">${[['brief','Бриф (Марія, Настя)'],['copy','Копірайтинг розсилок і реклами (Саймон)'],['design','Дизайн розсилок (Джеймс)'],['adsTZ','ТЗ на пачку реклами (Настя)'],['adsMake','Адаптація реклами (Олег)'],['adsOK','Апрув реклами (Джеймс)']].map(([k,l])=>`<label style="flex-direction:column;align-items:flex-start;gap:2px">${l}<span><input type="number" min="1" max="60" id="cy-${k}" value="${CYC[k]}" style="width:5.5em"> дн. до 1-го</span></label>`).join('')}
+   <label style="flex-direction:column;align-items:flex-start;gap:2px">Розсилки (дні місяця)<input id="cy-emails" value="${esc(CYC.emails)}" style="width:9em"></label></div>
+   <div><h3>${MNOM[new Date(P(nx)).getUTCMonth()]} ${nx.slice(0,4)}: як це виглядає</h3><div class="tbl"><table><tbody>${prev.map(t=>`<tr><td class="d">${DN[(new Date(P(t.d)).getUTCDay()+6)%7]} ${fmt(P(t.d),1)}</td><td>${esc(t.t)}</td><td>${esc(t.o.join(', '))}</td></tr>`).join('')}</tbody></table></div>
+   ${warn?`<div class="risk">${warn} задач у циклі мають порушений порядок кроків: бриф, копірайтинг і дизайн мають іти один за одним.</div>`:''}</div>
+  </div>
+  <div class="vh" style="margin-top:28px"><div><h2>Хто який день бронює</h2><p class="note">Фіксовані дні замість термінових задач. Кнопка копіює найближчі дати, щоб людина поставила їх у свій календар.</p></div></div>
+  <div class="tbl" style="margin-bottom:28px"><table class="stack"><thead><tr><th>Хто</th><th>Коли</th><th>Що</th><th>Найближчі дати</th><th></th></tr></thead><tbody>
+  ${BOOK.map((r,i)=>{const ds=nextOf(r[3]).slice(0,4);return `<tr><td data-l="Хто"><b>${r[0]}</b></td><td data-l="Коли">${r[1]}</td><td data-l="Що">${r[2]}</td><td class="d" data-l="Дати">${ds.map(t=>fmt(P(t.d))).join(', ')}</td><td><button class="btn" data-bk="${i}">Копіювати дати</button></td></tr>`}).join('')}
+  </tbody></table></div>
+  <div class="vh" style="margin-top:28px"><div><h2>Контент-пілари</h2><p class="note">Спільні для SMM, реклами й розсилок. Категорії — з таблиці Саймона «IG Core Release Messaging» (Generic, Interior, Lifestyle, Audio / Tech, Social proof, Shipping × warranty, Anticipation) плюс новий пілар «Подарунок» з брифу Core Gift Messaging. Кожен місячний бриф бере 2 пілари у фокус.</p></div></div>
+  <div class="tbl" style="margin-bottom:14px"><table class="stack"><thead><tr><th>Пілар</th><th>Частка</th><th>Чому</th><th>Про що</th><th>Приклади фраз</th><th>Реклама</th><th>Email</th></tr></thead><tbody>${PILLARS.map(p=>`<tr><td data-l="Пілар"><b>${p.n}</b>${p.k==='gift'?' <span class="bd r">новий</span>':''}</td><td data-l="Частка">${p.share}</td><td data-l="Чому">${p.why}</td><td data-l="Про що">${p.what}</td><td data-l="Приклади"><i>${p.lines}</i></td><td data-l="Реклама">${p.ads}</td><td data-l="Email">${p.mail}</td></tr>`).join('')}</tbody></table></div>
+  <div class="tbl" style="margin-bottom:28px"><table><thead><tr><th>Місяць</th><th>Фокус 1</th><th>Фокус 2</th><th>Чому</th></tr></thead><tbody>${Object.entries(FOCUS).map(([k,v])=>`<tr><td class="d">${MNOM[+k.slice(5)-1]} ${k.slice(0,4)}</td><td>${PN(v[0])}</td><td>${PN(v[1])}</td><td class="tm">${({'2027-01':'LNY і Валентин','2027-02':'Валентин, пара Black + White','2027-03':'без подій — переконуємо звуком','2027-04':'весна, День матері','2027-05':'тизер літнього кольору','2027-06':'дроп 1.06, День батька','2027-07':'літо, Qixi з 19.07','2027-08':'Qixi 8.08, міжсезоння','2027-09':'найдешевша покупка — холодні аудиторії','2027-10':'Halloween','2027-11':'11.11, без Black Friday-знижок','2027-12':'Різдво, адвент, перевипуск, день народження','2028-01':'CNY 2028'})[k]||''}</td></tr>`).join('')}</tbody></table></div>
+  <h3 style="margin:0 0 8px">Подарунок: приводи на рік</h3>
+  <div class="tbl" style="margin-bottom:10px"><table class="stack"><thead><tr><th>Привід</th><th>Кут</th><th>Приклади фраз (EN, чернетка для Саймона)</th></tr></thead><tbody>${GIFT_OCC.map(r=>`<tr><td data-l="Привід"><b>${r[0]}</b></td><td data-l="Кут">${r[1]}</td><td data-l="Фрази"><i>${r[2]}</i></td></tr>`).join('')}</tbody></table></div>
+  <p class="note">Правила для подарункових текстів: без знижок навіть на 11.11 і Black Friday; доставку обіцяємо лише з конкретною датою («Order by 20 Dec…»), без зірочки; наявність — як на складі (зараз лише Core Black); гарантія — як на сайті; одна цифра деталей усюди (у брифі 214, в інших текстах 200); не «toy».</p>
+  <p class="note" style="margin:6px 0 28px">Місячний мікс: SMM ≈12–13 постів (інтер’єр 3, звук 3, ікона 2, колекція 2, соцдоказ 1, подарунок 1; у подарункові місяці подарунок 3–4). Реклама 24–32 креативи: інтер’єр 8, звук 6, ікона 4, колекція 4, подарунок 4, соцдоказ і впевнена покупка 4.</p>
+  <div class="vh"><h2>Ритм і правила</h2></div>
+  <div class="tbl" style="margin-bottom:24px"><table class="stack"><thead><tr><th>День</th><th>Що відбувається щотижня (Core)</th><th>Хто</th><th class="n">Год</th></tr></thead><tbody>
+  ${[['пн','Тижневий звіт: Meta + Google Ads + email за минулий тиждень','Настя, Влад','2 + 2'],['пн','Синк команди 30 хв: пріоритети, блокери','усі','0,5'],['пн','Ротація 6–8 креативів Core з місячної пачки','Влад','2'],['ср','Оптимізація Meta і Google Ads','Влад','2 + 2'],['вт, чт, сб','Пости SMM (план додасть Настя)','Марія','0,5 × 3'],['щомісяця','Пачка Core: бриф → копірайтинг (розсилки + реклама) → ТЗ реклами → SMM робить контент → Олег адаптує рекламу → апрув → Medicom для постів → завантаження до 1-го','Марія, Настя, Саймон, SMM, Олег, Джеймс, Міна, Влад','див. «Хто який день бронює»'],['пт','До лютого: пакет постів у Medicom на тиждень +2; з лютого — місячна пачка','Міна','1']].map(r=>`<tr><td data-l="День">${r[0]}</td><td data-l="Що">${r[1]}</td><td data-l="Хто">${r[2]}</td><td class="n" data-l="Год">${r[3]}</td></tr>`).join('')}
+  </tbody></table></div>
+  <div class="cols">
+   <div><h3>Як рухається креатив Core</h3><ul><li>З лютого реклама робиться раз на місяць: ТЗ за 24 дні до 1-го, Олег адаптує з 14-го дня до 1-го (після погодження контенту SMM), апрув за 7, Влад завантажує за 3.</li><li>Щопонеділка Влад ротує 6–8 креативів з пачки. Medicom креативи Core не погоджує.</li><li>Пости SMM з лютого йдуть у Medicom місячною пачкою разом з розсилками.</li><li>Креативи дропів — окремо від 6–8 Core, у плані кожного запуску.</li></ul></div>
+   <div><h3>Правила</h3><ul><li>Без знижок. Підписникам — ранній доступ 24 год до кожного дропу.</li><li>Medicom погоджує PDP, пости, прес-реліз, прес-фото і зображення нових продуктів — за 2 тижні. Рекламні креативи Core — без Medicom.</li><li>Код-фриз сайту T−7…T+7 навколо кожного запуску: гіпотези CRO впроваджуємо до або після.</li><li>Гарантія в рекламі — як на сайті (оновлюємо до 3 років). Без «toy», без імен художників у рекламі, Core Black у рекламі.</li><li>Нові версії змінюють лише колір ведмедя.</li><li>Дедлайн замовлень до Різдва — 20.12.</li></ul></div>
+   <div><h3>Бюджет під дроп</h3><ul><li>T−10…T−1: збір waitlist ≈$500/день.</li><li>T0…T+6: +$300/день на кошик і ретаргет waitlist.</li><li>T+7…T+20: ретаргет дропу $80/день, далі базовий.</li><li>Прогноз і всі точки підвищення — у вкладці «Бюджет».</li></ul></div>
+   <div><h3>Що відкрито</h3><ul><li>Basquiat і Fortnite — сірим, поки не підтверджено.</li><li>1 червня: якщо продуктові кроки ще не почато, 6 місяців не вміщуються (див. «Запуски»).</li><li>Ліцензії Basquiat, Fortnite і Keith Haring.</li><li>План SMM — від Насті; бюджети — з кабінету.</li><li>Medicom: чи погоджує перекладені PDP і які офіційні китайські назви бренду (запит 04.01).</li><li>Хто вичитує 繁中 з боку клієнта — чи є носій мови в ERA Toys.</li><li>SEO для 繁中 — входить у пілот Netpeak чи окремо.</li><li>Друга мова (10.05): 简体中文, 한국어, ไทย чи Español — за даними після 繁中.</li><li>Розсилки лютого: у вкладці Core — 6, 11, 16.02, у плані Netpeak — 4 і 18.02. Який план лишаємо?</li><li>Бюджет на сидинг Core для креаторів.</li><li>Хто пише SEO-тексти за ТЗ Netpeak (від 10 на місяць у M2–M3) — у плані стоїть Саймон.</li></ul></div>
+  </div>`;
+  ['brief','copy','design','adsTZ','adsMake','adsOK','emails'].forEach(k=>{const el=$('#cy-'+k);el.onchange=()=>{CYC[k]=k==='emails'?el.value:Math.max(1,+el.value||CYC_DEF[k]);try{localStorage.setItem('corecal-cyc',JSON.stringify(CYC))}catch(e){};buildCycle();render()}});
+  ['mode','day','posts'].forEach(k=>{$('#sm-'+k).onchange=e=>{SMMC[k]=e.target.value;try{localStorage.setItem('corecal-smm',JSON.stringify(SMMC))}catch(x){};buildSMM();render()}});
+  $('#cr').onclick=()=>{CYC=Object.assign({},CYC_DEF);try{localStorage.removeItem('corecal-cyc')}catch(e){};buildCycle();render()};
+  $('#main').querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>{const r=BOOK[+b.dataset.bk];const ds=nextOf(r[3]).slice(0,12);
+    navigator.clipboard.writeText(`${r[0]} — ${r[2]}\n`+ds.map(t=>`${DN[(new Date(P(t.d)).getUTCDay()+6)%7]} ${fmt(P(t.d),1)} — ${t.t}`).join('\n')).then(()=>b.textContent='Скопійовано',()=>b.textContent='Не вдалося')});
+}
+
+
+const SLUG={'Настя':'nastya','Влад':'vlad','Олег':'oleh','Джеймс':'james','Саймон':'simon','Марія':'maria','Міна':'mina','SMM':'smm','Юля':'yulia','Розробник':'dev','Перекладач':'translator','Netpeak':'netpeak'};
+const BYSLUG=Object.fromEntries(Object.entries(SLUG).map(([k,v])=>[v,k]));
+function vMe(){
+  const sl=location.hash.slice(4);let me=BYSLUG[sl];
+  if(!me){try{me=localStorage.getItem('corecal-me')||''}catch(e){me=''}}
+  const pick=`<div class="btns" style="margin-bottom:16px">${Object.keys(SLUG).map(p=>`<a class="btn${p===me?' k':''}" style="text-decoration:none;display:flex;align-items:center" href="#me-${SLUG[p]}">${p}</a>`).join('')}</div>`;
+  if(!me){$('#main').innerHTML=`<div class="vh"><div><h2>Хто ви?</h2><p class="note">Оберіть себе — побачите свій тиждень, навантаження і фіксовані дні. Вибір запам'ятається в цьому браузері, а посиланням можна поділитися з людиною.</p></div></div>${pick}`;return}
+  try{localStorage.setItem('corecal-me',me)}catch(e){}
+  const L=load()[me]||[];const today=P(D.today);const w0=Math.max(0,wi(today));
+  const mine=D.tasks.filter(t=>t.o.includes(me)&&t.k!=='hol'&&!(state.o==='A'&&t.L==='optB')&&!(state.o==='B'&&t.L==='optA'));
+  const wk=w=>{const a=S0+w*7*DAY,b=a+6*DAY;return mine.filter(t=>P(t.d)<=b&&P(t.e)>=a).sort((x,y)=>P(x.d)-P(y.d))};
+  const mx=Math.max(30,...L);const next4=L.slice(w0,w0+4).reduce((a,b)=>a+b,0);
+  const bk=BOOK.filter(r=>r[0].split(', ').includes(me));
+  const mtMine=mine.filter(t=>t.f.includes('mt')&&P(t.d)>=today).slice(0,1)[0];
+  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Посилання саме для вас: додайте #me-${SLUG[me]} до адреси сторінки або натисніть кнопку.</p></div><div class="btns"><button class="btn k" id="mel">Копіювати моє посилання</button></div></div>${pick}
+  <div class="lgrid" style="margin-bottom:18px"><div class="lc"><b>${Math.round(L[w0]||0)} год</b><span>цей тиждень</span></div><div class="lc"><b>${Math.round(next4)} год</b><span>наступні 4 тижні</span></div><div class="lc"><b>${wk(w0).length}</b><span>задач цього тижня</span></div><div class="lc"><b>${mtMine?fmt(P(mtMine.d)):'—'}</b><span>${mtMine?'наступна відправка в Medicom':'Medicom — не ваша задача'}</span></div></div>
+  <h3 style="font-size:16px;margin:0 0 6px">Навантаження по тижнях</h3><div class="rs" style="margin-bottom:20px"><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(22px,1fr);align-items:end;height:90px;gap:2px;min-width:max-content">${L.map((v,i)=>`<button data-w="${i}" title="${fmt(S0+i*7*DAY)}: ${Math.round(v)} год" style="border:0;padding:0;cursor:pointer;height:${Math.max(2,v/mx*86)}px;background:${v>30?'var(--red)':i===w0?'var(--ink)':'color-mix(in srgb,var(--ink) 45%,var(--bg))'}"></button>`).join('')}</div></div>`;
+  if(bk.length)h+=`<h3 style="font-size:16px;margin:0 0 6px">Мої фіксовані дні</h3><div class="tbl" style="margin-bottom:20px"><table><tbody>${bk.map(r=>`<tr><td><b>${r[1]}</b></td><td>${r[2]}</td><td class="d">${nextOf(r[3]).slice(0,4).map(t=>fmt(P(t.d))).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;
+  for(let w=w0;w<Math.min(NW,w0+4);w++){const ts=wk(w);const a=S0+w*7*DAY;
+    h+=`<div class="span"><h3>${w===w0?'Цей тиждень':'Тиждень'} ${fmt(a)}–${fmt(a+6*DAY)} · ${Math.round(L[w]||0)} год</h3>${ts.length?ts.map(t=>card(t).replace('<div class="tt">',`<div class="tt"><span class="tm" style="font-weight:400">${DN[(new Date(Math.max(P(t.d),a)).getUTCDay()+6)%7]} ${fmt(Math.max(P(t.d),a))} · </span>`)).join(''):'<p class="note">Задач немає.</p>'}</div>`}
+  $('#main').innerHTML=h;
+  $('#mel').onclick=e=>{const u=location.href.split('#')[0]+'#me-'+SLUG[me];navigator.clipboard.writeText(u).then(()=>e.target.textContent='Скопійовано',()=>e.target.textContent=u)};
+  $('#main').querySelector('.rs').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;state.w=+b.dataset.w;state.p=me;$('#fp').value=me;save();location.hash='week'};
+}
+
+const VIEWS={me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules};
+function syncReset(){const on=!!(state.p||state.s||state.q||state.nw);const b=$('#fr');if(b)b.hidden=!on}
+function render(){
+  const hs=location.hash.slice(1);let me0='';try{me0=localStorage.getItem('corecal-me')||''}catch(e){}
+  state.view=hs.startsWith('me')?'me':VIEWS[hs]?hs:(me0?'me':'week');
+  document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+state.view));
+  ribbon();VIEWS[state.view]();syncReset();save()}
+
+fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  D=d;S0=P(D.start);NW=wi(P(D.end))+1;buildCycle();buildSMM();buildBudget();
+  const now=new Date();const tl=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+  D.today=new Date(Math.max(tl,P(D.today))).toISOString().slice(0,10);
+  state.w=Math.min(NW-1,Math.max(0,wi(P(D.today))));
+  $('#fp').innerHTML+=D.people.map(p=>`<option>${p}</option>`).join('');
+  $('#fs').innerHTML+=D.streams.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+  $('#fp').value=state.p;$('#fs').value=state.s;$('#fw').checked=state.nw;
+  $('#fp').onchange=e=>{state.p=e.target.value;render()};
+  $('#fs').onchange=e=>{state.s=e.target.value;render()};
+  $('#fw').onchange=e=>{state.nw=e.target.checked;render()};
+  let qt;$('#fq').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value;render()},200)};
+  $('#main').addEventListener('change',e=>{const c=e.target.closest('input[data-id]');if(!c)return;if(c.checked)done[c.dataset.id]=1;else delete done[c.dataset.id];c.closest('.t').classList.toggle('done',c.checked);save()});
+  $('#fr').onclick=()=>{state.p='';state.s='';state.q='';state.nw=false;$('#fp').value='';$('#fs').value='';$('#fq').value='';$('#fw').checked=false;render()};
+  window.addEventListener('hashchange',()=>{render();const m=$('#main');const top=m.getBoundingClientRect().top;if(top>window.innerHeight*0.6||top<0){const bar=document.querySelector('.bar');const off=(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+8;window.scrollTo({top:window.scrollY+top-off,behavior:'instant'})}});
+  render();
+}).catch(()=>{$('#main').innerHTML='<p>Не вдалося завантажити дані календаря. Оновіть сторінку.</p>'});
+}
+</script>
+</body>
+</html>
