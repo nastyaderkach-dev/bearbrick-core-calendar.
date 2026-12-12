@@ -241,8 +241,12 @@ function buildCycle(){
     const T=(id,ms,t,st,o,h,n,f)=>D.tasks.push({id:'cyc-'+key+'-'+id,cyc:1,d:ISOd(ms),e:ISOd(ms),t,s:st,o,h,L:'',n:n||'',f:f||[],k:'task'});
     const fc=FOCUS[key]||['design','sound'];const fnote=`Фокус місяця: ${PN(fc[0])} + ${PN(fc[1])}. `;
     const at=wkday(S-CYC.adsTZ*DAY),ao=wkday(S-CYC.adsOK*DAY);let am=wkday(S-CYC.adsMake*DAY),amNote='';
-    {const busy=D.tasks.filter(t=>{if(t.cyc||t.budc||GR(t.L))return false;const h=(t.h||{})['Олег']||0;const dd=Math.max(1,Math.round((P(t.e)-P(t.d))/DAY*5/7)+1);return h>=4&&h/dd>=2});const hit=a=>busy.filter(t=>P(t.d)<=a+4*DAY&&P(t.e)>=a);
-     if(hit(am).length){const base=am;for(const sh of [3,5,7,9]){const c2=wkday(base-sh*DAY);if(c2<=at)break;if(!hit(c2).length){am=c2;amNote=`Почато на ${Math.round((base-c2)/DAY)} дн. раніше: у ці дні в Олега «${hit(base)[0].t.slice(0,40)}». `;break}}}}
+    {const busy=D.tasks.filter(t=>{if(t.cyc||t.budc||GR(t.L))return false;const h=(t.h||{})['Олег']||0;const dd=Math.max(1,Math.round((P(t.e)-P(t.d))/DAY*5/7)+1);return h>=4&&h/dd>=2});
+     const wd5=(x,y)=>{let n=0;for(let d=x;d<=y;d+=DAY){const g=(new Date(d).getUTCDay()+6)%7;if(g<5)n++}return n};
+     const ov=a=>busy.reduce((acc,t)=>{const x=Math.max(a,P(t.d)),y=Math.min(a+4*DAY,P(t.e));if(x>y)return acc;const dd=Math.max(1,wd5(P(t.d),P(t.e)));return acc+(t.h['Олег']/dd)*wd5(x,y)},0);
+     const base=am;let best=base,bo=ov(base);
+     if(bo>0){for(const sh of [3,5,7,9]){const c2=wkday(base-sh*DAY);if(c2<=at)break;const o=ov(c2);if(o<bo-0.01){best=c2;bo=o}}}
+     if(best!==base){const hb=busy.find(t=>P(t.d)<=base+4*DAY&&P(t.e)>=base);am=best;amNote=`Почато на ${Math.round((base-best)/DAY)} дн. раніше: менше перетину з «${hb?hb.t.slice(0,40):'задачами дропу'}». `}}
     T('b',b,`Бриф на ${nm}: Core, дропи, SMM, розсилки, реклама — ідеї і референси + арт-дирекшн Джеймса`,'core',['Марія','Настя','SMM','Джеймс'],{'Марія':2,'Настя':2,'SMM':2,'Джеймс':2},'Ідеї і референси готують Настя, Марія і SMM; Джеймс раз на місяць задає арт-дирекшн на рівні брифу; SMM-агенція реалізує. '+fnote+note,['booked']);
     T('c',c,`Копірайтинг на ${nm}: розсилки + тексти реклами`,'core',['Саймон'],{'Саймон':10},'Тексти для всієї місячної пачки реклами (24–32 креативи) і 3 розсилок.',['booked'].concat(c<=b?['seq']:[]));
     T('g',g,`Дизайн розсилок на ${nm} (з майстер-шаблону)`,'core',['Netpeak'],{},'Netpeak збирає листи з майстер-шаблону і фото з пачки SMM; Джеймс не залучений. Уточнити, що це в обсязі Netpeak.',['booked','tbd'].concat(g<=c?['seq']:[]));
