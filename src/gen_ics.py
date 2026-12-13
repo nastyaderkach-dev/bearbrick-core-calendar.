@@ -68,9 +68,15 @@ def write(fname, name, tasks, person=None):
 
 
 T = [t for t in D['tasks'] if t['L'] not in grey]
+# 13.12.2026: Nastya asked to keep these tasks in the calendar but hide them from her Google Calendar feed
+HIDE = {'Настя': [('2026-12-14', 'Бриф Валентина'), ('2026-12-14', 'Google Ads: фінальна перевірка'), ('2026-12-14', 'Гайди до Валентина і LNY'),
+                  ('2026-12-15', 'Літній колір: узгодити дроп'), ('2026-12-16', 'Project Brief «Літній колір»'), ('2026-12-17', 'Внутрішнє погодження пакета Валентин'),
+                  ('2026-12-17', 'Email: Gift Edition ч.2'), ('2026-12-17', 'Згода на підписку при оформленні'), ('2026-12-18', 'Календар дропів на 3–6 місяців'),
+                  ('2026-12-18', 'Майстер-шаблон листа від Netpeak')]}
+hidden = lambda p, t: any(t['d'] == d and t['t'].startswith(pre) for d, pre in HIDE.get(p, []))
 n = {}
 for p, sl in SLUG.items():
-    mine = [t for t in T if p in t['o'] and t['k'] != 'hol' and not t['t'].startswith('Публікація посту')]
+    mine = [t for t in T if p in t['o'] and t['k'] != 'hol' and not t['t'].startswith('Публікація посту') and not hidden(p, t)]
     n[sl] = write(f'{sl}.ics', f'CORE — {p}', mine, p)
     write(f'{sl}-key.ics', f'CORE — {p} (без щотижневих)', [t for t in mine if 'weekly' not in t['f']], p)
 key = [t for t in T if ('launch' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
