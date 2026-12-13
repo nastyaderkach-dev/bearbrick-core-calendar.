@@ -771,7 +771,6 @@ JAMES_OWN = ('Апрув Джеймса', 'Креативна зустріч', '
 for t in tasks:
     if 'Джеймс' in t['o'] and not t['t'].startswith(JAMES_OWN):
         t['h']['Джеймс'] = 0
-        t['n'] = (t['n'] + ' ' if t['n'] else '') + 'Джеймс — у вівторковому апруві, години окремо не рахуємо.'
 for t in tasks:
     t.pop('jan3', None)
     if t['L'] and 'Настя' in t['o'] and 'Марія' not in t['o']:
