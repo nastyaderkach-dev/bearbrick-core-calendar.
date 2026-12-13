@@ -859,6 +859,36 @@ for t in tasks:
         k = f'{base}{j}'; j += 1
     seen.add(k); t['id'] = k
 
+# Павло: final approval of big changes on the Thursday general meeting
+def _thu_on_or_after(iso):
+    d = dt.date.fromisoformat(iso)
+    while d.weekday() != 3:
+        d += dt.timedelta(1)
+    return d.isoformat()
+LN = {l['id']: l for l in LAUNCHES}
+for lid, l in LN.items():
+    if l.get('type') not in ('full',):
+        continue
+    ds = [t['d'] for t in tasks if t['L'] == lid and t['t'].startswith(('Цілі дропу, KPI, бюджет', 'Ціни, SKU/EAN'))]
+    if not ds:
+        continue
+    add(_thu_on_or_after(max(ds)), f'Затвердити з Павлом дроп {l["short"]}: дата запуску, ринки, ціна, бюджет', 'drop', ['Павло', 'Настя', 'Марія'],
+        {'Павло': 0.5, 'Настя': 0.5, 'Марія': 0.5}, L=lid, f=['decision'], n='На загальній зустрічі в четвер. Після цього дата, ринки, ціна і бюджет дропу змінюються лише з Павлом.')
+add('2026-12-17', 'Затвердити з Павлом: Валентин (пара, ринки, дата 13.01) і Літній колір (дата 01.06, колір, ринки)', 'drop', ['Павло', 'Настя', 'Марія'],
+    {'Павло': 0.5, 'Настя': 0.5, 'Марія': 0.5}, f=['decision'], n='На загальній зустрічі в четвер — перед відправкою пакета Валентина в Medicom 18.12.')
+add('2027-06-10', 'Затвердити з Павлом: адвент-календар — концепція, бюджет на трафік, ринки', 'drop', ['Павло', 'Настя', 'Марія'],
+    {'Павло': 0.5, 'Настя': 0.5, 'Марія': 0.5}, L='adv', f=['decision'], n='Після «Концепція адвента: погодити» 04.06.')
+add('2027-05-20', 'Затвердити з Павлом: Qixi — пара, ринки HK/SG/MY/TW, бюджет', 'drop', ['Павло', 'Настя', 'Марія'],
+    {'Павло': 0.5, 'Настя': 0.5, 'Марія': 0.5}, L='qixi', f=['decision'], n='Перед медіапланом події 25.05.')
+for t in [t for t in tasks if t['t'].startswith('Квартальний перегляд: стратегія')]:
+    add(_thu_on_or_after(t['d']), 'Квартальний перегляд: затвердити з Павлом — календар дропів, ринки, бюджет на квартал', 'rep', ['Павло', 'Настя', 'Марія'],
+        {'Павло': 1, 'Настя': 0.5, 'Марія': 0.5}, f=['decision'])
+PAV_DEC = ('Старт локалізації', 'Рішення по фазі 2', 'Рішення: продовжувати SEO', 'Levanta: старт', 'Levanta: рішення після 3 місяців')
+for t in tasks:
+    if t['t'].startswith(PAV_DEC) and 'Павло' not in t['o']:
+        t['o'].append('Павло'); t['h']['Павло'] = 0.5
+        t['n'] = ((t['n'] + ' ') if t['n'] else '') + 'Підрядник і бюджет — остаточно затверджує Павло (загальна зустріч у четвер).'
+
 out = dict(smm_start=SMM_START, cycle=CYCLE, start=ISO(START), end=ISO(END), today='2026-12-13', launches=LAUNCHES, tasks=tasks, closures=closures,
            streams=[
                ['drop', 'Дропи'], ['mt', 'Medicom'], ['crea', 'Креативи'], ['meta', 'Meta'], ['gads', 'Google Ads'],
