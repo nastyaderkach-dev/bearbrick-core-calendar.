@@ -16,15 +16,15 @@ async def main():
             # interactions
             await pg.evaluate("location.hash='week'"); await pg.wait_for_timeout(300)
             await pg.click('#nw'); await pg.click('#nw'); await pg.click('#pw')
-            await pg.click('#rgrid .wk >> nth=20'); await pg.wait_for_timeout(200)
+            await pg.evaluate("location.hash='ov'"); await pg.wait_for_timeout(500); await pg.click('#rgrid .wk >> nth=20'); await pg.wait_for_timeout(300)
             for sel,val in [('#fp','Джеймс'),('#fs','pr'),('#fp',''),('#fs','')]:
                 await pg.select_option(sel,val); await pg.wait_for_timeout(200)
             await pg.check('#fw'); await pg.uncheck('#fw')
             await pg.fill('#fq','Medicom'); await pg.wait_for_timeout(400); await pg.fill('#fq','')
             await pg.evaluate("location.hash='launches'"); await pg.wait_for_timeout(300)
-            n=await pg.locator('.lc').count()
+            n=await pg.locator('#main .lc').count()
             for i in range(n):
-                await pg.locator('.lc').nth(i).click(); await pg.wait_for_timeout(100)
+                await pg.locator('#main .lc').nth(i).click(); await pg.wait_for_timeout(100)
             await pg.evaluate("location.hash='streams'"); await pg.wait_for_timeout(300)
             await pg.click('#sx'); await pg.wait_for_timeout(500); await pg.click('#sc')
             await pg.evaluate("location.hash='rules'"); await pg.wait_for_timeout(300)
@@ -36,7 +36,7 @@ async def main():
             await pg.evaluate("location.hash='year'"); await pg.wait_for_timeout(300)
             await pg.click('.yr td[data-w] >> nth=3'); await pg.wait_for_timeout(300)
             await pg.evaluate("location.hash='me-james'"); await pg.wait_for_timeout(300)
-            await pg.click('.rs [data-w] >> nth=10'); await pg.wait_for_timeout(300)
+            await pg.click('#main .rs [data-w] >> nth=10'); await pg.wait_for_timeout(300)
             print(vw, '\n  '+'\n  '.join(out)); print('  ERR',errs)
             await pg.close()
         await b.close()
