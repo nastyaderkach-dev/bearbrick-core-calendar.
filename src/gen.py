@@ -386,7 +386,7 @@ for m in mondays():
     send, moved = before_closure(wd(m, 4))
     due, extra = mt_due(send)
     if m < D('2027-01-04'):
-        add(send, 'У Medicom: пости SMM на тиждень +2', 'mt', ['Міна'], {'Міна': 1},
+        add(send, 'У Medicom: пости SMM на тиждень +2', 'mt', ['Марія'], {'Марія': 1},
             n=f'Погодження до {due.strftime("%d.%m")}' + (f' (+{extra} дн. японських свят)' if extra else '') + '. З січня пости веде SMM (темп — у «Ритм і правила»).',
             f=['mt', 'weekly'] + (['closure'] if extra else []))
     if wd(m, 8) <= END:
