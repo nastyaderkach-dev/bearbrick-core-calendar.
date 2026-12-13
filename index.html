@@ -291,7 +291,7 @@ function buildCycle(){
   }
 }
 
-const SMM_DEF={mode:'month',day:2,posts:3};
+const SMM_DEF={mode:'month',day:1,posts:3,weekUntil:'2027-04-01'}; // перші місяці — погодження щотижня, далі щомісяця
 let SMMC=Object.assign({},SMM_DEF);
 try{Object.assign(SMMC,JSON.parse(localStorage.getItem('corecal-smm')||'{}'))}catch(e){}
 const PUBD={1:[3],2:[1,3],3:[1,3,4],4:[0,1,3,4],5:[0,1,2,3,4],6:[0,1,2,3,4,5],7:[0,1,2,3,4,5,6]};
@@ -301,12 +301,16 @@ function buildSMM(){
   const st=P(D.smm_start),end=P(D.end),n=Math.max(1,Math.min(7,+SMMC.posts||3));
   const T=(id,d,e,t,s,o,h,nn,f,k)=>D.tasks.push({id:'smm-'+id,smmc:1,d:ISOd(d),e:ISOd(e),t,s,o,h,L:'',n:nn||'',f:f||[],k:k||'task'});
   // periods
-  const per=[];
-  if(SMMC.mode==='month'){for(const m of D.cycle.months)per.push([P(m),Date.UTC(new Date(P(m)).getUTCFullYear(),new Date(P(m)).getUTCMonth()+1,1)])}
-  else{const len=SMMC.mode==='2week'?14:7;for(let x=st;x<end;x+=len*DAY)per.push([x,x+len*DAY])}
-  const lead=SMMC.mode==='month'?14:17, prodDays=SMMC.mode==='month'?8:SMMC.mode==='2week'?5:3;
-  let firstPub=null;
-  for(const [ps,pe] of per){
+  const per=[];const mEnd=m=>Date.UTC(new Date(m).getUTCFullYear(),new Date(m).getUTCMonth()+1,1);
+  if(SMMC.mode==='month'){
+    const WU0=SMMC.weekUntil?P(SMMC.weekUntil):0;
+    if(WU0){const m0=D.cycle.months.map(P).find(m=>m>=st+21*DAY);let x=m0;for(;x<WU0;x+=7*DAY)per.push([x,x+7*DAY,'week']);const WU=x;
+      if(WU<mEnd(WU-DAY)&&mEnd(WU-DAY)-WU>=14*DAY)per.push([WU,mEnd(WU-DAY),'month']);
+      for(const m of D.cycle.months){const pm=P(m);if(pm>=WU)per.push([pm,mEnd(pm),'month'])}}
+    else for(const m of D.cycle.months)per.push([P(m),mEnd(P(m)),'month'])}
+  else{const len=SMMC.mode==='2week'?14:7;for(let x=st;x<end;x+=len*DAY)per.push([x,x+len*DAY,SMMC.mode])}
+  let firstPub=null;const planDone={};
+  for(const [ps,pe,kind] of per){const lead=kind==='month'?14:17, prodDays=kind==='month'?8:kind==='2week'?5:3;
     let send=prevWork(ps-lead*DAY);let movedC=false;
     for(const c of D.closures){if(send>=P(c.d)&&send<=P(c.e)){send=prevWork(P(c.d)-DAY);const md=new Date(send);while((md.getUTCMonth()===11&&md.getUTCDate()===25)||(md.getUTCMonth()===0&&md.getUTCDate()===1)){send=prevWork(send-DAY);md.setTime(send)}movedC=true}}
     {const dueOf=x=>{let [d]=mtDue(x);const g=(new Date(d).getUTCDay()+6)%7;if(g>4)d+=(7-g)*DAY;return d};const inC=x=>D.closures.some(c=>x>=P(c.d)&&x<=P(c.e))||/-(12-25|01-01)$/.test(ISOd(x));
@@ -316,7 +320,9 @@ function buildSMM(){
     const ready=prevWork(appr-DAY), prod0=prevWork(ready-(prodDays-1)*DAY);
     if(prod0<st)continue;
     if(firstPub===null)firstPub=ps;
-    const weeks=Math.round((pe-ps)/(7*DAY)),np=n*weeks,lab=SMMC.mode==='month'?MNOM[new Date(ps).getUTCMonth()]:`${fmt(ps)}–${fmt(pe-DAY)}`;
+    const weeks=Math.round((pe-ps)/(7*DAY)),np=n*weeks,lab=kind==='month'?MNOM[new Date(ps).getUTCMonth()]:`тиждень ${fmt(ps)}–${fmt(pe-DAY)}`;
+    {const mk=ISOd(ps).slice(0,7);if(!planDone[mk]&&mk>'2027-02'){planDone[mk]=1;const cp=prevWork(prod0-DAY);
+      T(mk+'cp',cp,cp,`Погодити контент-план SMM на ${MNOM[new Date(ps).getUTCMonth()]}: теми, тексти, референси візуалів`,'smm',['SMM','Настя','Марія','Джеймс'],{'SMM':3,'Настя':1,'Марія':1,'Джеймс':0},'SMM надсилає контент-план за день до погодження. Після погодження — виробництво постів.',['booked'])}}
     let [due,extra]=mtDue(send);{const g=(new Date(due).getUTCDay()+6)%7;if(g>4)due+=(7-g)*DAY}const late=due>ps;
     T(ISOd(ps)+'p',prod0,ready,`SMM: виробництво ${np} постів на ${lab} (тексти, візуали, відео)`,'smm',['SMM'],{'SMM':np*1.5},'Плюс контент для реклами: орієнтир з трекера Core — 16 фото і 4 відео на місяць, Олег адаптує під рекламу.',['booked']);
     T(ISOd(ps)+'a',appr,appr,`Погодити візуали ${np} постів SMM на ${lab}`,'smm',['Марія','Джеймс'],{'Марія':Math.max(.5,np*.25),'Джеймс':0},'',['booked']);
@@ -627,7 +633,7 @@ function vRules(){
   <p class="note">Правила для подарункових текстів: без знижок навіть на 11.11 і Black Friday; доставку обіцяємо лише з конкретною датою («Order by 20 Dec…»), без зірочки; наявність — як на складі (зараз лише Core Black); гарантія — як на сайті; одна цифра деталей усюди (у брифі 214, в інших текстах 200); не «toy».</p>
   <p class="note" style="margin:6px 0 28px">Місячний мікс: SMM ≈12–13 постів (інтер’єр 3, звук 3, ікона 2, колекція 2, соцдоказ 1, подарунок 1; у подарункові місяці подарунок 3–4). Реклама 24–32 креативи: інтер’єр 8, звук 6, ікона 4, колекція 4, подарунок 4, соцдоказ і впевнена покупка 4.</p>
   <details id="cfgd" ${CFGOPEN?'open':''} style="margin-top:28px;border-top:2px solid var(--ink);padding-top:12px"><summary style="cursor:pointer;font-weight:700;font-size:20px">Налаштування планування: темп SMM і місячна пачка Core</summary><p class="risk" style="margin:10px 0">Зміни тут бачите лише ви, у цьому браузері — у колег календар не зміниться. Щоб змінити план для всіх, скажіть Насті.</p>
-  <div class="vh"><div><h2>Темп SMM</h2><p class="note">SMM працює з ${fmt(P(D.smm_start),1)}: створює пости і контент. Марія і Джеймс погоджують візуали, Міна відправляє в Medicom за 2 тижні до першого посту періоду. Олег лише адаптує контент під рекламу.</p></div></div>
+  <div class="vh"><div><h2>Темп SMM</h2><p class="note">SMM працює з ${fmt(P(D.smm_start),1)}: створює пости і контент. Марія і Джеймс погоджують візуали: лютий–березень щотижня, з квітня — раз на місяць; контент-план на місяць погоджують Настя, Марія і Джеймс. Міна відправляє в Medicom за 2 тижні до першого посту періоду. Олег лише адаптує контент під рекламу.</p></div></div>
   <div class="cols" style="margin-bottom:10px">
    <div class="flt" style="align-items:flex-end;align-self:start">
     <label style="flex-direction:column;align-items:flex-start;gap:2px">Як часто погоджуємо<select id="sm-mode">${[['week','щотижня'],['2week','раз на 2 тижні'],['month','раз на місяць']].map(([v,l])=>`<option value="${v}" ${SMMC.mode===v?'selected':''}>${l}</option>`).join('')}</select></label>
