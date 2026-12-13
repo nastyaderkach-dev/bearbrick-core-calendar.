@@ -58,4 +58,7 @@ function doPost(e) {
 }
 
 // Run once from the editor (select testNotify → Run) to grant the email permission and get a test letter.
-function testNotify() { notify_('перевірка', 'Календар', 'Тестова задача', 'Якщо ви бачите цей лист — сповіщення працюють.'); }
+function testNotify() {
+  ScriptApp.requireScopes(ScriptApp.AuthMode.FULL, ['https://www.googleapis.com/auth/script.send_mail']);
+  notify_('перевірка', 'Календар', 'Тестова задача', 'Якщо ви бачите цей лист — сповіщення працюють.');
+}
