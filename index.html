@@ -27,8 +27,9 @@ button,select,input{font:inherit;color:inherit}
 </head>
 <body>
 <style>
-.top{background:var(--band);color:var(--bandink);padding-block:clamp(18px,2.4vw,30px)}
-.top h1{font-size:clamp(32px,4.4vw,52px);text-wrap:balance}
+.top{background:var(--band);color:var(--bandink);padding-block:12px}
+.flt.min>*:not(#fq){display:none}
+.top h1{font-size:clamp(20px,2.2vw,28px);text-wrap:balance}
 .top p{margin:10px 0 0;color:#bdbdbd;max-width:52ch}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:1px;background:#333;border:1px solid #333}
 .kpi{background:var(--band);padding:12px 14px}
@@ -62,14 +63,7 @@ button,select,input{font:inherit;color:inherit}
 .wk.now::after{content:"";position:absolute;top:16px;bottom:20px;left:-1px;border-left:2px solid var(--red)}
 .lab{position:absolute;font-size:11px;font-weight:700;white-space:nowrap;pointer-events:none;padding:0 3px;background:var(--bg)}
 </style>
-<section id="goals" aria-label="Цілі 2027" style="padding:14px 0 4px"></section>
-<section class="rib" aria-label="Стрічка тижнів">
-  <div class="ribhead"><h2 id="ribtitle">Рік по тижнях</h2>
-    <div class="legend"><span><i style="background:var(--ink)"></i>години команди</span><span><i style="background:var(--red);transform:rotate(45deg)"></i>запуск</span><span><i style="background:repeating-linear-gradient(135deg,color-mix(in srgb,#e4002b 30%,transparent) 0 3px,transparent 3px 7px)"></i>Medicom не працює</span><span><i style="background:var(--mut);border-radius:50%"></i>свято на ринку</span></div>
-  </div>
-  <div class="rs" id="rs"><div class="rgrid" id="rgrid"></div></div>
-</section>
-<section id="ovw" aria-label="Огляд" style="padding:10px max(4vw,16px) 12px;border-bottom:1px solid var(--line)"></section>
+
 
 <style>
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
@@ -88,7 +82,7 @@ button,select,input{font:inherit;color:inherit}
 <nav class="bar" aria-label="Вигляди і фільтри">
   <details id="chg" style="margin:0 0 10px"></details>
   <div class="tabs" id="tabs">
-    <a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#launches">Запуски</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a>
+    <a href="#ov">Огляд</a><a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#launches">Запуски</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a>
   </div>
   <div class="flt">
     <select id="fp" aria-label="Людина"><option value="">Усі люди</option></select>
@@ -138,6 +132,16 @@ a.btn{color:var(--ink)}
 .span .t{grid-template-columns:auto minmax(0,1fr)}
 @media(max-width:900px){.days{grid-template-columns:minmax(0,1fr)}.day{border-right:0;border-bottom:1px solid var(--line);min-height:0}.day.empty{display:none}}
 </style>
+<div id="dash" hidden>
+<section id="goals" aria-label="Цілі 2027" style="padding:14px 0 4px"></section>
+<section class="rib" aria-label="Стрічка тижнів">
+  <div class="ribhead"><h2 id="ribtitle">Рік по тижнях</h2>
+    <div class="legend"><span><i style="background:var(--ink)"></i>години команди</span><span><i style="background:var(--red);transform:rotate(45deg)"></i>запуск</span><span><i style="background:repeating-linear-gradient(135deg,color-mix(in srgb,#e4002b 30%,transparent) 0 3px,transparent 3px 7px)"></i>Medicom не працює</span><span><i style="background:var(--mut);border-radius:50%"></i>свято на ринку</span></div>
+  </div>
+  <div class="rs" id="rs"><div class="rgrid" id="rgrid"></div></div>
+</section>
+<section id="ovw" aria-label="Огляд" style="padding:10px max(4vw,16px) 12px;border-bottom:1px solid var(--line)"></section>
+</div>
 <main id="main"><p>Завантаження календаря…</p></main>
 
 <style>
@@ -748,8 +752,8 @@ function subBlock(me){const sl=SLUG[me];if(!sl)return '';
   return `<details class="mo2" style="margin:0 0 16px"><summary>Мої задачі в Google / Outlook / Apple Calendar</summary><p class="note" style="margin:8px 0">Підписка оновлюється сама (календарі перечитують її раз на кілька годин). Задачі — події на весь день, з описом і посиланням сюди. Якщо кнопка не відкриває календар: скопіюйте адресу і додайте «Календар за URL».</p><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}</tbody></table></div></details>`}
 
 // ---------- team communication ----------
-const CHG_V='2026-12-13n';
-const CHANGES=[['13.12.2026',['Зручність: на телефоні — кнопка «↑ Вкладки», більші галочки; у «Що змінилося» — 6 останніх змін, решта під «Усі зміни»; у картках запусків — той самий стан 🔴🟠, що в «Огляді»; фільтр «сховати щотижневі»; прибрано повторювану примітку про години Джеймса.','«Мій план» для команди: одразу під заголовком — задачі цього тижня; при першому відкритті календар пропонує обрати себе.','Увімкнено спільні статуси і коментарі: галочку «виконано» і коментарі бачать усі (у версії на GitHub). Щоб ваше ім’я стояло біля статусу, оберіть себе в «Мій план».','Нагадування про статуси: у «Мій план» — блок задач з минулим терміном без позначки; у «Копіювати план тижня для чату» — хто скільки не відмітив; у підписці на календар — щоп’ятниці о 16:00 «Відмітити виконане за тиждень (2 хв)».','В «Огляді» — блок «Прострочено»: задачі, термін яких минув, а «виконано» не відмічено, по людях. Щоп’ятниці кожен відмічає свої задачі в «Мій план».','Під «Роком по тижнях» — згортуваний «Огляд»: найближчий запуск, хто перевантажений, рішення для Насті, і стан кожного запуску, що рахується автоматично з дат (склад за 14 днів до запуску, зйомка і зразки, резерв після Medicom).','CMO: контрольні точки каналів після 3 місяців (Google Ads 18.03, CRO і email 01.04, SMM 08.04): у звітах — реклама на продаж і брендовий пошук.','У кожен дроп додано кроки з Critical Path Марії, яких бракувало: шот-лист і сторіборд, дедлайн замовлення зразків для сидингу, трекінг (GA4, Pixel/CAPI), чекаут (ліміт на покупця, захист від ботів), тест листів, чистка сайту перед дропом, блог-стаття, розробник на зв’язку в день запуску.','Basquiat: продуктовий ланцюжок починається з брифу фабриці 14.12; зйомка — на зразку 1. Ризик складу — у «Потребує уточнення».','Олега прибрано з креативної зустрічі: він здає роботу до вівторка, правки отримує після апруву Джеймса.','Basquiat: Project Brief і дизайн уже погоджені з Medicom — ці задачі прибрано.','Для команди: у картці задачі — години кожної людини («Настя 2 год, Марія 1 год») або «по 1 год», а не сума; у «Мій план» — лише ваші години.','Фільтр «Людина» одразу відкриває план цієї людини. Посилання і «Копіювати план тижня» ведуть на сторінку на GitHub, доступну всім.','«Ритм і правила»: спершу — що відбувається щотижня; налаштування планування згорнуті внизу (зміни там бачите лише ви).','Пакети постів SMM у Medicom перед японськими святами відправляємо раніше, щоб погодження приходило до першого посту.','Basquiat погоджено з Medicom — більше не сірий, задачі і бюджет у плані.','Ціль — $112 реклами на один продаж Core (уся реклама ÷ усі продажі, з фінаналізу); граничний ліміт додаткового продажу — $283. Правила бюджету оновлено.','Креативна зустріч і апрув Джеймса — щовівторка; щочетверга — загальна маркетингова зустріч Павло, Марія, Настя.','Договір CRO погоджено — задачу прибрано.','Літній колір: узгоджуємо на креативній зустрічі у вт 15.12, Project Brief — 16–17.12, у Medicom — 18.12.','Прибрано цілі по waitlist.','Адвент: концепція (Марія, Джеймс, Настя) з травня, дизайн (Джеймс і Олег), програмування за дизайном; окремий бюджет на трафік у вкладці «Бюджет» ($80/день, можна змінити).','Адвент: лист «Адвент відкрито» 01.12; вікно 7 — перевипуск (того ж дня); звіт по адвенту — 04.01.2028.','Цілі вгорі рахуються з вкладки «Бюджет» автоматично; біля ціни покупки і ROAS — прогноз.','Бюджет Валентина і Qixi закінчується в день дедлайну доставки, а не перед святом.','Розсилки Core: не поспіль із листами дропу, у місяці запуску — 2 замість 3.','Різдво 2026: вимкнення «до Різдва» в рекламі налаштовуємо в п’ятницю 18.12 на кінець неділі 20.12.']],['12.12.2026',['Угорі — цілі 2027 зі шкалою прогресу (пропозиція з прогнозу, затвердити).','Ринки дропів: US, HK, TH; SG — під питанням.','Перевипуск — 07.12, щоб встигнути з доставкою до Різдва.','У «Мій план» — підписка на свої задачі в Google, Outlook і Apple Calendar.','Статуси і коментарі до задач для всієї команди — у версії на GitHub, після підключення спільної таблиці.','Настя і Марія — у задачах Netpeak, де потрібні погодження і правки (CRO, SEO, email, щомісячна зустріч).','Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
+const CHG_V='2026-12-13o';
+const CHANGES=[['13.12.2026',['Легша перша сторінка: «Цілі 2027», «Рік по тижнях» і «Огляд» переїхали в окрему першу вкладку «Огляд»; заголовок компактний; фільтри людей і напрямів — лише там, де потрібні (пошук — завжди).','Зручність: на телефоні — кнопка «↑ Вкладки», більші галочки; у «Що змінилося» — 6 останніх змін, решта під «Усі зміни»; у картках запусків — той самий стан 🔴🟠, що в «Огляді»; фільтр «сховати щотижневі»; прибрано повторювану примітку про години Джеймса.','«Мій план» для команди: одразу під заголовком — задачі цього тижня; при першому відкритті календар пропонує обрати себе.','Увімкнено спільні статуси і коментарі: галочку «виконано» і коментарі бачать усі (у версії на GitHub). Щоб ваше ім’я стояло біля статусу, оберіть себе в «Мій план».','Нагадування про статуси: у «Мій план» — блок задач з минулим терміном без позначки; у «Копіювати план тижня для чату» — хто скільки не відмітив; у підписці на календар — щоп’ятниці о 16:00 «Відмітити виконане за тиждень (2 хв)».','В «Огляді» — блок «Прострочено»: задачі, термін яких минув, а «виконано» не відмічено, по людях. Щоп’ятниці кожен відмічає свої задачі в «Мій план».','Під «Роком по тижнях» — згортуваний «Огляд»: найближчий запуск, хто перевантажений, рішення для Насті, і стан кожного запуску, що рахується автоматично з дат (склад за 14 днів до запуску, зйомка і зразки, резерв після Medicom).','CMO: контрольні точки каналів після 3 місяців (Google Ads 18.03, CRO і email 01.04, SMM 08.04): у звітах — реклама на продаж і брендовий пошук.','У кожен дроп додано кроки з Critical Path Марії, яких бракувало: шот-лист і сторіборд, дедлайн замовлення зразків для сидингу, трекінг (GA4, Pixel/CAPI), чекаут (ліміт на покупця, захист від ботів), тест листів, чистка сайту перед дропом, блог-стаття, розробник на зв’язку в день запуску.','Basquiat: продуктовий ланцюжок починається з брифу фабриці 14.12; зйомка — на зразку 1. Ризик складу — у «Потребує уточнення».','Олега прибрано з креативної зустрічі: він здає роботу до вівторка, правки отримує після апруву Джеймса.','Basquiat: Project Brief і дизайн уже погоджені з Medicom — ці задачі прибрано.','Для команди: у картці задачі — години кожної людини («Настя 2 год, Марія 1 год») або «по 1 год», а не сума; у «Мій план» — лише ваші години.','Фільтр «Людина» одразу відкриває план цієї людини. Посилання і «Копіювати план тижня» ведуть на сторінку на GitHub, доступну всім.','«Ритм і правила»: спершу — що відбувається щотижня; налаштування планування згорнуті внизу (зміни там бачите лише ви).','Пакети постів SMM у Medicom перед японськими святами відправляємо раніше, щоб погодження приходило до першого посту.','Basquiat погоджено з Medicom — більше не сірий, задачі і бюджет у плані.','Ціль — $112 реклами на один продаж Core (уся реклама ÷ усі продажі, з фінаналізу); граничний ліміт додаткового продажу — $283. Правила бюджету оновлено.','Креативна зустріч і апрув Джеймса — щовівторка; щочетверга — загальна маркетингова зустріч Павло, Марія, Настя.','Договір CRO погоджено — задачу прибрано.','Літній колір: узгоджуємо на креативній зустрічі у вт 15.12, Project Brief — 16–17.12, у Medicom — 18.12.','Прибрано цілі по waitlist.','Адвент: концепція (Марія, Джеймс, Настя) з травня, дизайн (Джеймс і Олег), програмування за дизайном; окремий бюджет на трафік у вкладці «Бюджет» ($80/день, можна змінити).','Адвент: лист «Адвент відкрито» 01.12; вікно 7 — перевипуск (того ж дня); звіт по адвенту — 04.01.2028.','Цілі вгорі рахуються з вкладки «Бюджет» автоматично; біля ціни покупки і ROAS — прогноз.','Бюджет Валентина і Qixi закінчується в день дедлайну доставки, а не перед святом.','Розсилки Core: не поспіль із листами дропу, у місяці запуску — 2 замість 3.','Різдво 2026: вимкнення «до Різдва» в рекламі налаштовуємо в п’ятницю 18.12 на кінець неділі 20.12.']],['12.12.2026',['Угорі — цілі 2027 зі шкалою прогресу (пропозиція з прогнозу, затвердити).','Ринки дропів: US, HK, TH; SG — під питанням.','Перевипуск — 07.12, щоб встигнути з доставкою до Різдва.','У «Мій план» — підписка на свої задачі в Google, Outlook і Apple Calendar.','Статуси і коментарі до задач для всієї команди — у версії на GitHub, після підключення спільної таблиці.','Настя і Марія — у задачах Netpeak, де потрібні погодження і правки (CRO, SEO, email, щомісячна зустріч).','Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
 // ---------- goals 2027 ----------
 // fact: update weekly from Shopify / Meta (Claude does it on request); plan: monthly forecast from the budget tab
 const GOALS_UPD='';  // date of the last fact update, e.g. '18.01.2027'
@@ -787,7 +791,7 @@ function renderOv(){const el=$('#ovw');if(!el)return;
   const nred=ls.filter(l=>st(l)==='🔴').length,nor=ls.filter(l=>st(l)==='🟠').length;
   const od=overdue();
   const byP={};od.forEach(t=>{const who=t.o.filter(o=>o!=='Medicom')[0]||'—';(byP[who]=byP[who]||[]).push(t)});
-  let gs='';try{gs=localStorage.getItem('corecal-ov')||''}catch(e){}const op=gs?gs==='open':window.innerWidth>=700;
+  let gs='';try{gs=localStorage.getItem('corecal-ov')||''}catch(e){}const op=gs?gs==='open':true;
   const c=(t,b,n)=>`<div class="lc" style="cursor:default"><span>${t}</span><b style="margin:4px 0;font-size:18px">${b}</b><span class="tm">${n||''}</span></div>`;
   el.innerHTML=`<details id="ovd" ${op?'open':''}><summary style="cursor:pointer"><b style="font-size:20px">Огляд</b> <span class="note">· ${od.length?'прострочено '+od.length+' · ':''}${nred?nred+' 🔴 ':''}${nor?nor+' 🟠 ':''}${!nred&&!nor?'усе за планом ':''}· дані календаря оновлено ${CHANGES[0][0]}</span></summary>
    <div class="lgrid" style="margin:10px 0">
@@ -805,6 +809,7 @@ function renderOv(){const el=$('#ovw');if(!el)return;
    <p class="note" style="margin:6px 0 0">🔴 — товар на складі пізніше, ніж за 14 днів до запуску, або після погодження Medicom менше 3 робочих днів до запуску. 🟠 — зйомка раніше за маркетингові зразки. Стан рахується автоматично з дат календаря.</p></details>`;
   $('#ovd').ontoggle=e=>{try{localStorage.setItem('corecal-ov',e.target.open?'open':'closed')}catch(x){}}}
 
+function vOvTab(){$('#main').innerHTML=''}
 function renderGoals(){const el=$('#goals');if(!el)return;syncGoals();
   const now=new Date(),y0=Date.UTC(2027,0,1),y1=Date.UTC(2028,0,1);const tl=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
   const frac=Math.min(1,Math.max(0,(tl-y0)/(y1-y0)));const mi=Math.floor(frac*12);
@@ -816,8 +821,8 @@ function renderGoals(){const el=$('#goals');if(!el)return;syncGoals();
       body=`<div style="position:relative;height:12px;background:color-mix(in srgb,currentColor 12%,transparent);margin:8px 0 4px" role="img" aria-label="${pct.toFixed(0)}% цілі"><div style="height:100%;width:${pct}%;background:#e4002b"></div><div title="план на сьогодні" style="position:absolute;top:-3px;bottom:-3px;left:${pp}%;width:2px;background:currentColor"></div></div><p class="note" style="margin:0">${val(g,g.f)} з ${val(g,g.t)} · ${pct.toFixed(0)}% · план на сьогодні ${pl==null?'—':val(g,pl)}</p>`}
     else{const ok=g.f==null?null:g.k==='max'?g.f<=g.t:g.f>=g.t;body=`<p style="margin:8px 0 0;font-size:22px;font-weight:700">${val(g,g.f)}</p><p class="note" style="margin:0">ціль ${g.k==='max'?'≤':'≥'} ${val(g,g.t)}${ok==null?'':ok?' · у межах цілі':' · поза ціллю'}${g.fn?`<br>${g.fn}`:''}</p>`}
     return `<div style="border:1px solid color-mix(in srgb,currentColor 25%,transparent);padding:10px 12px;min-width:0"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 6px;align-items:baseline"><b style="font-size:14px;min-width:0">${g.n}</b><span class="bd ${g.st==='уточнити'?'r':'g'}" style="flex:none">${g.st}</span></div>${body}</div>`};
-  let gs='';try{gs=localStorage.getItem('corecal-goals')||''}catch(e){}const op=gs?gs==='open':window.innerWidth>=700;
-  el.innerHTML=`<div style="max-width:1240px;margin:0 auto;padding:0 16px"><details id="gd" ${op?'open':''}><summary style="cursor:pointer"><b style="font-size:20px">Цілі 2027</b> <span class="note">· факт ${GOALS_UPD?'на '+GOALS_UPD:'з 01.01.2027'} · вертикальна риска — де маємо бути за прогнозом</span></summary>
+  let gs='';try{gs=localStorage.getItem('corecal-goals')||''}catch(e){}const op=gs?gs==='open':true;
+  el.innerHTML=`<div style="padding:0 max(4vw,16px)"><details id="gd" ${op?'open':''}><summary style="cursor:pointer"><b style="font-size:20px">Цілі 2027</b> <span class="note">· факт ${GOALS_UPD?'на '+GOALS_UPD:'з 01.01.2027'} · вертикальна риска — де маємо бути за прогнозом</span></summary>
    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin:10px 0 6px">${GOALS.map(card).join('')}</div>
    <p class="note" style="margin:0 0 6px">Виручка і покупки рахуються з вкладки «Бюджет» автоматично: змінили припущення — змінилися й цілі. Пропозиція, затвердити. Факт оновлюємо щопонеділка зі звіту (Shopify і Meta).</p></details></div>`;
   $('#gd').ontoggle=e=>{try{localStorage.setItem('corecal-goals',e.target.open?'open':'closed')}catch(x){}}}
@@ -906,13 +911,14 @@ function vOpen(){
   $('#main').innerHTML=h;
   document.querySelectorAll('.op-w').forEach(a=>a.onclick=e=>{e.preventDefault();state.w=Math.min(NW-1,Math.max(0,+a.dataset.w));location.hash='#week'});
 }
-const VIEWS={me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
+const VIEWS={ov:vOvTab,me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
 function syncReset(){const on=!!(state.p||state.s||state.q||state.nw);const b=$('#fr');if(b)b.hidden=!on;const x=$('#fx');if(x)x.textContent=on?'Завантажити в Excel (за фільтрами)':'Завантажити в Excel'}
 function render(){
   const hs=location.hash.slice(1);let me0='';try{me0=localStorage.getItem('corecal-me')||''}catch(e){}
   state.view=hs.startsWith('me')?'me':VIEWS[hs]?hs:'me';
   document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+state.view));
-  ribbon();renderOv();renderChg();renderGoals();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
+  const ov=state.view==='ov'&&!(state.q&&state.q.trim().length>=2);$('#dash').hidden=!ov;const fl=document.querySelector('.flt');if(fl)fl.classList.toggle('min',['me','ov','budget','rules','open'].includes(state.view));
+  if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
 
 fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   D=d;S0=P(D.start);NW=wi(P(D.end))+1;buildCycle();buildSMM();buildBudget();
@@ -933,7 +939,7 @@ fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   syncLoad();setInterval(()=>{if(document.visibilityState==='visible')syncLoad(true)},180000);
   $('#fx').onclick=()=>exportXlsx('',true,$('#fxs'));
   $('#fr').onclick=()=>{state.p='';state.s='';state.q='';state.nw=false;$('#fp').value='';$('#fs').value='';$('#fq').value='';$('#fw').checked=false;render()};
-  window.addEventListener('hashchange',()=>{render();const m=$('#main');const top=m.getBoundingClientRect().top;if(top>window.innerHeight*0.6||top<0){const bar=document.querySelector('.bar');const off=(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+8;window.scrollTo({top:window.scrollY+top-off,behavior:'instant'})}});
+  window.addEventListener('hashchange',()=>{render();const m=state.view==='ov'&&!$('#dash').hidden?$('#dash'):$('#main');const top=m.getBoundingClientRect().top;if(top>window.innerHeight*0.6||top<0){const bar=document.querySelector('.bar');const off=(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)+8;window.scrollTo({top:window.scrollY+top-off,behavior:'instant'})}});
   render();
 }).catch((err)=>{$('#main').innerHTML='<p>Не вдалося завантажити дані календаря. Оновіть сторінку.</p>'});
 }
