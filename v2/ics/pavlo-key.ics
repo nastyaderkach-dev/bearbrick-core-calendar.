@@ -1,0 +1,268 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Павло (без щотижневих)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ba86f2e8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:КТ T−90: продукт\, ринки\, бізнес-цілі\, 
+ попередня економіка · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:491e7440@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:КТ T−90: продукт\, ринки\, бізнес-цілі\, 
+ попередня економіка · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e464a6e5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Go / No-Go: фінальне рішення про запуск (н
+ емає товару на складі → перенесення або 
+ пре-ордер) · Basquiat
+DESCRIPTION:Хто: Настя\, Павло\, Марія\, Міна\nГод
+ ини: 0.5\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1a348f0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:КТ T+30: фінансовий результат (фактичн
+ і продажі після відвантаження) і висновк
+ и · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:990d5e24@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Go / No-Go: фінальне рішення про запуск (н
+ емає товару на складі → перенесення або 
+ пре-ордер) · Літній колір
+DESCRIPTION:Хто: Настя\, Павло\, Марія\, Міна\nГод
+ ини: 0.5\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb60eedb@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:КТ T+30: фінансовий результат (фактичн
+ і продажі після відвантаження) і висновк
+ и · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8408ead5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:КТ T−90: продукт\, ринки\, бізнес-цілі\, 
+ попередня економіка · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67d9d81c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:КТ T−90: продукт\, ринки\, бізнес-цілі\, 
+ попередня економіка · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19822818@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Go / No-Go: фінальне рішення про запуск (н
+ емає товару на складі → перенесення або 
+ пре-ордер) · Halloween
+DESCRIPTION:Хто: Настя\, Павло\, Марія\, Міна\nГод
+ ини: 0.5\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a964576e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:КТ T−90: продукт\, ринки\, бізнес-цілі\, 
+ попередня економіка · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:235eacf2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:КТ T+30: фінансовий результат (фактичн
+ і продажі після відвантаження) і висновк
+ и · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7873abf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Go / No-Go: фінальне рішення про запуск (н
+ емає товару на складі → перенесення або 
+ пре-ордер) · Перевипуск
+DESCRIPTION:Хто: Настя\, Павло\, Марія\, Міна\nГод
+ ини: 0.5\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e81c263@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:КТ T+30: фінансовий результат (фактичн
+ і продажі після відвантаження) і висновк
+ и · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23005979@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280125
+SUMMARY:Go / No-Go: фінальне рішення про запуск (н
+ емає товару на складі → перенесення або 
+ пре-ордер) · CNY 2028
+DESCRIPTION:Хто: Настя\, Павло\, Марія\, Міна\nГод
+ ини: 0.5\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01b138d4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:КТ T+30: фінансовий результат (фактичн
+ і продажі після відвантаження) і висновк
+ и · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 1\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
+  — +7…15 замовлень на місяць\, продаж ≈ $120
+ –250
+DESCRIPTION:Хто: Павло\, Марія\, Настя\, Влад\nГод
+ ини: 0.5\nПозначки: рішення\nКожен новий ка
+ нал отримує 3 місяці і KPI (фінаналіз «Анал
+ із»\, розділ 8)\; наступний вмикаємо\, лише 
+ якщо попередні окупились. Обговорити на 
+ загальній зустрічі.\nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81f17977@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:CRO після договору: продовжуємо? KPI — о
+ плата з ≈21% до 23–28% тих\, хто почав оформл
+ ення
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76d23a1a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Email / retention після 3 місяців: продовжуєм
+ о? KPI — 5–8% продажів сайту з листів\, база 
+ під дропи
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5849700a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SMM-агенція після 3 місяців: продовжує
+ мо? KPI — +5 замовлень на місяць (UTM)\, брендо
+ вий пошук\, контент для реклами
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

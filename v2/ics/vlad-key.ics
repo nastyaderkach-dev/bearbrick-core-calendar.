@@ -1,0 +1,2306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Влад (без щотижневих)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5aa77d33@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Google Ads з зображеннями (PMax / Demand Gen) — ли
+ ше з погоджених Medicom
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: якщо
+  потрібно\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e44fc208@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Google Ads: фінальна перевірка текстів (г
+ арантія як на сайті\, без знижок\, без «toy»
+ \, без імен художників)
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8285fa22@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Meta: пояснити або прибрати «Arrives before Chr
+ istmas*»
+DESCRIPTION:Хто: Влад\nГодини: 1\nПозначки: ризик
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4bae3e9e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Запуск Google Ads
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9191ef9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261219
+SUMMARY:Щоденний контроль запуску Google Ads: кон
+ версії\, запити
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d11b3cbb@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Запланувати на кінець нд 20.12: вимкнут
+ и «до Різдва» в рекламі\, увімкнути Core alway
+ s-on / новорічний подарунок
+DESCRIPTION:Хто: Влад\nГодини: 2\n20.12 — неділя\, о
+ станній день замовлення до Різдва. Налаш
+ тувати розклад у п’ятницю\, щоб у пн 21.12 «
+ до Різдва» вже ніде не крутилося\; у пн — 
+ лише перевірити.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d6d9627@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Місячний звіт маркетингу за грудень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a148d87@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270109
+SUMMARY:Кампанії Валентин: Meta + Google\, US/HK/SG
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:PDP live + реклама + пост — Валентин
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 3\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:490c7b2c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Прибрати обіцянку доставки до LNY 2027 з
+  реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 06.02\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7632e303@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Engagement-кампанія: медіаплан — частка б
+ ази Core\, ринки\, аудиторії\, KPI (ThruPlay\, ціна 
+ перегляду\, ER)
+DESCRIPTION:Хто: Влад\, Настя\nГодини: 2\nМета — т
+ еплі аудиторії до весни і дропу 1 червня: 
+ перегляди 50/75% → ретаргет Core і waitlist.\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/
+ #me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9da39e0c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Місячний звіт маркетингу за січень: 
+ продажі\, канали\, реклама на продаж (ціль
+  $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba218fdd@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Engagement-кампанія: завантажити шоуріл і
+  нарізки (чернетки)\, UTM
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36d3595a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Basquiat
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50b497d4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Прибрати обіцянку доставки до Дня св
+ ятого Валентина з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 14.02\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc70647@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Запуск реклами на engagement: шоуріл і нар
+ ізки (після погодження Medicom)
+DESCRIPTION:Хто: Влад\nГодини: 2\nБюджет — з бази
+  Core\, окремого підвищення немає.\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00ebcb1d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Звіт по Валентину
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32aedd43@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Engagement: аудиторії переглядів 50/75% → у 
+ ретаргет Core і майбутній waitlist Літнього ко
+ льору
+DESCRIPTION:Хто: Влад\nГодини: 1\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63e428fa@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Місячний звіт маркетингу за лютий: п
+ родажі\, канали\, реклама на продаж (ціль $
+ 112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4c9415@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
+ tlist і покупки\, UTM — перевірка · Basquiat
+DESCRIPTION:Хто: Влад\, Розробник\nГодини: 2\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e03d1a62@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270323
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · Basquiat
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433e0f9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270323
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · Basquiat
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cca4159@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Літній колір
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6770018b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270330
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · Basquiat
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36be7998@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:Реклама HK/TW: тексти 繁中\, тест EN vs 繁中\,
+  посадкові на китайську версію\; Google Ads — 
+ ключові слова 繁中
+DESCRIPTION:Хто: Влад\, Перекладач\nГодини: 4\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b2ef0e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Basquiat
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5258403e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:КТ T−14: сайт\, ціни\, залишки\, логісти
+ ка\, бюджет · Basquiat
+DESCRIPTION:Хто: Марія\, Юля\, Влад\nГодини: 1\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bae32c20@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Місячний звіт маркетингу за березен
+ ь: продажі\, канали\, реклама на продаж (ці
+ ль $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6198ec3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Basquiat
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nГодини: 
+ 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ba
+ squiat
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  3\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29bab919@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:КТ T+1: технічні проблеми\, продажі\, ви
+ трати · Basquiat
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3893bbd6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
+ tlist і покупки\, UTM — перевірка · Літній ко
+ лір
+DESCRIPTION:Хто: Влад\, Розробник\nГодини: 2\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a33b8fbc@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:КТ T+7: оптимізація кампанії · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:388c306f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · BB1
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60801c95@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Звіт по замовленнях дропу: замовленн
+ я\, канали\, ROAS (фактичні продажі — після 
+ відвантаження\, на КТ T+30) · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae92eb6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Прибрати обіцянку доставки до Дня ма
+ тері з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 09.05\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0bc45b0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · Літній колір
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d8f3202@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Місячний звіт маркетингу за квітень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c422a458@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · Літній колір
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8de5a494@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · Літній колір
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fae1e4c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Літній колір
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4692d2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:КТ T−14: сайт\, ціни\, залишки\, логісти
+ ка\, бюджет · Літній колір
+DESCRIPTION:Хто: Марія\, Юля\, Влад\nГодини: 1\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d65d3a4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Літній колір
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nГодини: 
+ 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202116b8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Медіаплан події: бюджет\, ринки\, ауди
+ торії · Qixi
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
+ ітній колір
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  3\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:963e470b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Місячний звіт маркетингу за травень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26e63ebd@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:КТ T+1: технічні проблеми\, продажі\, ви
+ трати · Літній колір
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bd844ce@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270608
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · BB1
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86c68608@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270608
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · BB1
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81d2067f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:КТ T+7: оптимізація кампанії · Літній 
+ колір
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:265303e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270615
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · BB1
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9d6795@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Прибрати обіцянку доставки до Дня ба
+ тька з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 20.06\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52e2904e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · BB1
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba023d61@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Звіт по замовленнях дропу: замовленн
+ я\, канали\, ROAS (фактичні продажі — після 
+ відвантаження\, на КТ T+30) · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7caf9e41@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ЗАПУСК BB1 (продукт — окремий план)
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nП
+ означки: уточнити\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e840733@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Завантажити оголошення події (черне
+ тки) + QA · Qixi
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab63e91@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:КТ T−14: PDP\, ціни\, залишки\, бюджет · Qixi
+DESCRIPTION:Хто: Марія\, Влад\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de3b2e94@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270708
+SUMMARY:Кампанії під подію: Meta + Google\, аудитор
+ ії ринків · Qixi
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33ff99b7@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Місячний звіт маркетингу за червень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + реклама + пост · Qixi
+DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 3\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/
+ #me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f193b3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Прибрати обіцянку доставки до Qixi з р
+ еклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 08.08\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca385229@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:КТ T+14: результат події і висновки · Qix
+ i
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23d26132@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Місячний звіт маркетингу за липень: 
+ продажі\, канали\, реклама на продаж (ціль
+  $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c335c22@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270824
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Halloween
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21d2f538@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Місячний звіт маркетингу за серпень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0498c5c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270921
+SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
+ tlist і покупки\, UTM — перевірка · Halloween
+DESCRIPTION:Хто: Влад\, Розробник\nГодини: 2\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb6bdb68@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270930
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · Перевипуск
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2980bcc1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271005
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · Halloween
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd63204c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271006
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · Halloween
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6630c188@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Місячний звіт маркетингу за вересен
+ ь: продажі\, канали\, реклама на продаж (ці
+ ль $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47e2d934@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271012
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · Halloween
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:460c00a5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Halloween
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71e39f65@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:КТ T−14: сайт\, ціни\, залишки\, логісти
+ ка\, бюджет · Halloween
+DESCRIPTION:Хто: Марія\, Юля\, Влад\nГодини: 1\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ea7a206@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Halloween
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nГодини: 
+ 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed63d16@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Медіаплан адвента: окремий бюджет на
+  трафік (вкладка «Бюджет»)\, ринки\, аудит
+ орії\, KPI — ціна кліку і переходи на сторі
+ нку · Адвент
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a59d42c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Прибрати обіцянку доставки до Halloween 
+ з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 31.10\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ceb11be@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
+ tlist і покупки\, UTM — перевірка · Перевипус
+ к
+DESCRIPTION:Хто: Влад\, Розробник\nГодини: 2\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
+ lloween
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  3\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2dc74309@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:КТ T+1: технічні проблеми\, продажі\, ви
+ трати · Halloween
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57256219@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Місячний звіт маркетингу за жовтень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cb1f05c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:КТ T+7: оптимізація кампанії · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff00dcc3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · Перевипуск
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce9ad56@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271113
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · Перевипуск
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1eab5fcf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271116
+SUMMARY:Завантажити оголошення адвента (чер
+ нетки): UTM\, посилання на сторінку · Адвен
+ т
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0292906a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Звіт по замовленнях дропу: замовленн
+ я\, канали\, ROAS (фактичні продажі — після 
+ відвантаження\, на КТ T+30) · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:QA реклами адвента + апрув старту · Ад
+ вент
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7baa77@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Медіаплан дропу: бюджет по етапах (wait
+ list → запуск → ретаргет)\, ринки\, аудитор
+ ії\, KPI · CNY 2028
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 3\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd08157e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · Перевипуск
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6b8690b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · Перевипуск
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf7d1a6c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:КТ T−14: сайт\, ціни\, залишки\, логісти
+ ка\, бюджет · Перевипуск
+DESCRIPTION:Хто: Марія\, Юля\, Влад\nГодини: 1\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:992b7168@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Перевипуск
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nГодини: 
+ 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Старт адвента: вікно 1 · Адвент
+DESCRIPTION:Хто: Марія\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
+ еревипуск
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  3\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8963b203@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Місячний звіт маркетингу за листопа
+ д: продажі\, канали\, реклама на продаж (ці
+ ль $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc327ead@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:КТ T+1: технічні проблеми\, продажі\, ви
+ трати · Перевипуск
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8390e6c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:КТ T+7: оптимізація кампанії · Перевип
+ уск
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7368169f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271218
+SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
+ tlist і покупки\, UTM — перевірка · CNY 2028
+DESCRIPTION:Хто: Влад\, Розробник\nГодини: 2\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43599d5f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Прибрати обіцянку доставки до Різдв
+ а з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 25.12\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac27637b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Звіт по замовленнях дропу: замовленн
+ я\, канали\, ROAS (фактичні продажі — після 
+ відвантаження\, на КТ T+30) · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54b3c962@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20280101
+SUMMARY:Meta: аудиторії\, події\, каталог\, кампа
+ нії дропу · CNY 2028
+DESCRIPTION:Хто: Влад\nГодини: 6\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e7a9053@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280104
+SUMMARY:Google Ads під дроп: брендові запити\, тек
+ сти · CNY 2028
+DESCRIPTION:Хто: Влад\nГодини: 3\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c90ae6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Звіт по адвенту: переходи\, ціна клік
+ у\, підписки\, продажі з UTM адвента · Адвен
+ т
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd525008@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Місячний звіт маркетингу за грудень:
+  продажі\, канали\, реклама на продаж (ціл
+ ь $112)\, брендовий пошук
+DESCRIPTION:Хто: Настя\, Влад\nГодини: 2\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3582b39@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280111
+SUMMARY:Завантажити оголошення дропу в Meta і G
+ oogle (чернетки): UTM\, посилання\, ринки\, мови
+  · CNY 2028
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c08174@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:QA реклами дропу + апрув старту waitlist-к
+ ампанії · CNY 2028
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf48cf2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:КТ T−14: сайт\, ціни\, залишки\, логісти
+ ка\, бюджет · CNY 2028
+DESCRIPTION:Хто: Марія\, Юля\, Влад\nГодини: 1\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb01303b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · CNY 2028
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nГодини: 
+ 1\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95bbc81a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Прибрати обіцянку доставки до CNY 2028 з
+  реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nГодини: 1\nПозначки: 
+ уточнити\nДедлайн ≈ за тиждень до 26.01\; то
+ чну дату дасть Юля.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
+ Y 2028
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  3\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f063e3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:КТ T+1: технічні проблеми\, продажі\, ви
+ трати · CNY 2028
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 1\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1a1464@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:КТ T+7: оптимізація кампанії · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:750a1b4b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Звіт по замовленнях дропу: замовленн
+ я\, канали\, ROAS (фактичні продажі — після 
+ відвантаження\, на КТ T+30) · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 2\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
+  — +7…15 замовлень на місяць\, продаж ≈ $120
+ –250
+DESCRIPTION:Хто: Павло\, Марія\, Настя\, Влад\nГод
+ ини: 1\nПозначки: рішення\nКожен новий кан
+ ал отримує 3 місяці і KPI (фінаналіз «Аналі
+ з»\, розділ 8)\; наступний вмикаємо\, лише я
+ кщо попередні окупились. Обговорити на з
+ агальній зустрічі.\nКалендар: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Влад: завантажити пачку реклами на л
+ ютий і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Влад: завантажити пачку реклами на б
+ ерезень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Влад: завантажити пачку реклами на к
+ вітень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Влад: завантажити пачку реклами на т
+ равень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Влад: завантажити пачку реклами на ч
+ ервень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Влад: завантажити пачку реклами на л
+ ипень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Влад: завантажити пачку реклами на с
+ ерпень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Влад: завантажити пачку реклами на в
+ ересень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Влад: завантажити пачку реклами на ж
+ овтень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Влад: завантажити пачку реклами на л
+ истопад і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Влад: завантажити пачку реклами на г
+ рудень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-u@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Влад: завантажити пачку реклами на с
+ ічень і розкласти ротацію по тижнях
+DESCRIPTION:Хто: Влад\nГодини: 3\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o0b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Бюджет ↓: запланувати завершення «Р
+ іздво 2026: подарункова кампанія Core (вже йд
+ е)» на кінець 20.12
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nОстанній день — 20.12 (нд): 
+ поставити розклад в Ads Manager у п'ятницю. Да
+ лі — до базового\, переможні креативи пе
+ ренести в Core.\nКалендар: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o1a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Бюджет ↑ +150 $/день: Валентин: кампані
+ я до свята (до дедлайну доставки 05.02)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 05.02. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o1b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Бюджет ↓: завершити «Валентин: кампа
+ нія до свята (до дедлайну доставки 05.02)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 06.02 (сб) — заплан
+ увати в Ads Manager у п'ятницю. Повернути до ба
+ зового\, переможні креативи перенести в C
+ ore.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o2a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Бюджет ↑ +500 $/день: Basquiat: збір waitlist (T−
+ 10…T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 14.04. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o2b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Бюджет ↓: завершити «Basquiat: збір waitlist 
+ (T−10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o3a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Бюджет ↑ +300 $/день: Basquiat: запуск (T0…T+6)
+ \, кампанії на кошик і ретаргет waitlist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 21.04. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o3b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Бюджет ↓: завершити «Basquiat: запуск (T0
+ …T+6)\, кампанії на кошик і ретаргет waitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o4a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Бюджет ↑ +80 $/день: Basquiat: ретаргет дро
+ пу (T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 05.05. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o4b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Бюджет ↓: завершити «Basquiat: ретаргет 
+ дропу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o5a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Бюджет ↑ +500 $/день: Літній колір: збір
+  waitlist (T−10…T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 22.05 (сб) — заплан
+ увати в Ads Manager у п'ятницю. До 31.05. Додавати
+  +20–30% раз на 2–3 дні\, поки додатковий про
+ даж дешевший за $283\; якщо дорожче — повер
+ нути назад. Ціль місяця — $112 на продаж (у
+ ся реклама ÷ усі продажі).\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o5b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Бюджет ↓: завершити «Літній колір: з
+ бір waitlist (T−10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o6a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Бюджет ↑ +300 $/день: Літній колір: запу
+ ск (T0…T+6)\, кампанії на кошик і ретаргет wai
+ tlist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 07.06. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o6b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Бюджет ↓: завершити «Літній колір: з
+ апуск (T0…T+6)\, кампанії на кошик і ретарге
+ т waitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o7a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Бюджет ↑ +80 $/день: Літній колір: рета
+ ргет дропу (T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 21.06. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o7b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Бюджет ↓: завершити «Літній колір: р
+ етаргет дропу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o8a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Бюджет ↑ +500 $/день: BB1: збір waitlist (T−10…
+ T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 30.06. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o8b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Бюджет ↓: завершити «BB1: збір waitlist (T−
+ 10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o9a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Бюджет ↑ +300 $/день: BB1: запуск (T0…T+6)\, к
+ ампанії на кошик і ретаргет waitlist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 07.07. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o9b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Бюджет ↓: завершити «BB1: запуск (T0…T+6)
+ \, кампанії на кошик і ретаргет waitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o10a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Бюджет ↑ +80 $/день: BB1: ретаргет дропу (
+ T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 21.07. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o10b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Бюджет ↓: завершити «BB1: ретаргет дро
+ пу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o11a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Бюджет ↑ +100 $/день: Qixi: кампанія до св
+ ята (до дедлайну доставки 30.07)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 30.07. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o11b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Бюджет ↓: завершити «Qixi: кампанія до 
+ свята (до дедлайну доставки 30.07)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 31.07 (сб) — заплан
+ увати в Ads Manager у п'ятницю. Повернути до ба
+ зового\, переможні креативи перенести в C
+ ore.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o12a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Бюджет ↑ +500 $/день: Halloween: збір waitlist (T
+ −10…T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 28.10. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o12b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Бюджет ↓: завершити «Halloween: збір waitlist
+  (T−10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o13a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Бюджет ↑ +300 $/день: Halloween: запуск (T0…T+6
+ )\, кампанії на кошик і ретаргет waitlist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 04.11. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o13b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Бюджет ↓: завершити «Halloween: запуск (T0
+ …T+6)\, кампанії на кошик і ретаргет waitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o14a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Бюджет ↑ +80 $/день: Halloween: ретаргет дро
+ пу (T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 18.11. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o14b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Бюджет ↓: завершити «Halloween: ретаргет 
+ дропу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o15a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Бюджет ↑ +80 $/день: Адвент: трафік на с
+ торінку адвента\, 24 дні (окремий бюджет)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 24.12. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o15b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Бюджет ↓: завершити «Адвент: трафік 
+ на сторінку адвента\, 24 дні (окремий бюдж
+ ет)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 25.12 (сб) — заплан
+ увати в Ads Manager у п'ятницю. Повернути до ба
+ зового\, переможні креативи перенести в C
+ ore.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o16a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Бюджет ↑ +500 $/день: Перевипуск: збір wa
+ itlist (T−10…T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 27.11 (сб) — заплан
+ увати в Ads Manager у п'ятницю. До 06.12. Додавати
+  +20–30% раз на 2–3 дні\, поки додатковий про
+ даж дешевший за $283\; якщо дорожче — повер
+ нути назад. Ціль місяця — $112 на продаж (у
+ ся реклама ÷ усі продажі).\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o16b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Бюджет ↓: завершити «Перевипуск: збі
+ р waitlist (T−10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o17a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Бюджет ↑ +300 $/день: Перевипуск: запус
+ к (T0…T+6)\, кампанії на кошик і ретаргет waitl
+ ist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 13.12. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o17b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Бюджет ↓: завершити «Перевипуск: зап
+ уск (T0…T+6)\, кампанії на кошик і ретаргет w
+ aitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o18a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Бюджет ↑ +80 $/день: Перевипуск: ретарг
+ ет дропу (T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 27.12. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o18b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Бюджет ↓: завершити «Перевипуск: рет
+ аргет дропу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o19a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Бюджет ↑ +500 $/день: CNY 2028: збір waitlist (T−
+ 10…T−1)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 16.01 (нд) — заплан
+ увати в Ads Manager у п'ятницю. До 25.01. Додавати
+  +20–30% раз на 2–3 дні\, поки додатковий про
+ даж дешевший за $283\; якщо дорожче — повер
+ нути назад. Ціль місяця — $112 на продаж (у
+ ся реклама ÷ усі продажі).\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o19b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Бюджет ↓: завершити «CNY 2028: збір waitlist 
+ (T−10…T−1)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o20a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Бюджет ↑ +300 $/день: CNY 2028: запуск (T0…T+6)
+ \, кампанії на кошик і ретаргет waitlist
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 01.02. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o20b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:Бюджет ↓: завершити «CNY 2028: запуск (T0
+ …T+6)\, кампанії на кошик і ретаргет waitlist»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o21a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:Бюджет ↑ +80 $/день: CNY 2028: ретаргет дро
+ пу (T+7…T+20)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nДо 15.02. Додавати +20–30% раз
+  на 2–3 дні\, поки додатковий продаж дешев
+ ший за $283\; якщо дорожче — повернути наза
+ д. Ціль місяця — $112 на продаж (уся реклам
+ а ÷ усі продажі).\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o21b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+SUMMARY:Бюджет ↓: завершити «CNY 2028: ретаргет 
+ дропу (T+7…T+20)»
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nПовернути до базового\, п
+ ереможні креативи перенести в Core.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-03@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Базовий бюджет Meta: $400 → $420/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЛише якщо додатковий про
+ даж за останні 7 днів дешевший за $283. Інак
+ ше лишаємо $400.\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-05@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Базовий бюджет Meta: $420 → $400/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 01.05 (сб) — заплан
+ увати в Ads Manager у п'ятницю. Сезонне знижен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-07@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Базовий бюджет Meta: $400 → $420/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЛише якщо додатковий про
+ даж за останні 7 днів дешевший за $283. Інак
+ ше лишаємо $400.\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-08@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Базовий бюджет Meta: $420 → $400/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 01.08 (нд) — заплан
+ увати в Ads Manager у п'ятницю. Сезонне знижен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-09@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Базовий бюджет Meta: $400 → $450/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЛише якщо додатковий про
+ даж за останні 7 днів дешевший за $283. Інак
+ ше лишаємо $400.\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-11@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Базовий бюджет Meta: $450 → $380/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nСезонне зниження.\nКален
+ дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#m
+ e-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-12@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Базовий бюджет Meta: $380 → $500/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЛише якщо додатковий про
+ даж за останні 7 днів дешевший за $283. Інак
+ ше лишаємо $380.\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2028-01@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Базовий бюджет Meta: $500 → $400/день
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\nЗміна на 01.01 (сб) — заплан
+ увати в Ads Manager у п'ятницю. Сезонне знижен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-g0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Google Ads: старт $50/день (пошук: бренд + Core)
+DESCRIPTION:Хто: Влад\nГодини: 0.5\nПозначки: оріє
+ нтовно\, бюджет\, уточнити\nПрипущення дл
+ я прогнозу — уточнити з Владом.\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-vl
+ ad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

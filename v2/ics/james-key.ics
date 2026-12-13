@@ -1,0 +1,1042 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Джеймс (без щотижневих)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:9ae91ac2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Netpeak email: бренд-ассети — лого\, шрифти\
+ , фото Core в інтер’єрах
+DESCRIPTION:Хто: Джеймс\nГодини: 1\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:302d6c41@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Внутрішнє погодження пакета Валенти
+ н
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3a3a130@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Майстер-шаблон листа від Netpeak — пого
+ дити
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57770bae@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261226
+SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
+ — Літній колір
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 10\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-
+ james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07666915@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Відібрати пости на січень з уже пого
+ джених матеріалів (≈13) і передати SMM
+DESCRIPTION:Хто: Марія\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c632e346@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
+ і Олег) — Літній колір
+DESCRIPTION:Хто: Джеймс\, Олег\, Міна\nГодини: 4\nП
+ еренесено з 01.01.\nКалендар: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0035619@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Огляд зразка: go / no-go · Basquiat
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nПеренесено з 01.01.\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5477f63a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Евергрін прес-кіт Core: факти\, Rinaro\, цит
+ ати\, фото
+DESCRIPTION:Хто: Настя\, Саймон\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2667bc48@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Шоуріл: апрув (Настя\, Марія\, Джеймс) +
+  правки
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у щотижневому апруві. Джеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783fc70f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Огляд зразка: go / no-go · Літній колір
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bf3c12a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:КТ T−60: зразки\, виробництво\, концепц
+ ія\, ресурси · Basquiat
+DESCRIPTION:Хто: Міна\, Джеймс\nДжеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa09119@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270226
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Basquiat
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9975cc2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5837c52@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:КТ T−60: зразки\, виробництво\, концепц
+ ія\, ресурси · Літній колір
+DESCRIPTION:Хто: Міна\, Джеймс\nДжеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:364fcc76@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270414
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Літній колір
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47377a31@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25703823@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270515
+SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
+ — Halloween
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 10\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-
+ james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce80c15@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · BB1
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:483c112e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270526
+SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
+ і Олег) — Halloween
+DESCRIPTION:Хто: Джеймс\, Олег\, Міна\nГодини: 4\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfd977e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270606
+SUMMARY:Концепція адвента: ідея\, механіка 24 
+ вікон без знижок\, що в кожному вікні\, ці
+ ль — трафік · Адвент
+DESCRIPTION:Хто: Марія\, Джеймс\, Настя\nГодини: 6
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f628a06@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Внутрішній апрув креативів події · Qi
+ xi
+DESCRIPTION:Хто: Джеймс\, Настя\, Марія\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6757d4d3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270624
+SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
+ — Перевипуск
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 10\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-
+ james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2de9e130@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
+ і Олег) — Перевипуск
+DESCRIPTION:Хто: Джеймс\, Олег\, Міна\nГодини: 4\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf1dada@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Огляд зразка: go / no-go · Halloween
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40936596@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270810
+SUMMARY:Дизайн адвента: сторінка-календар\, 24
+  вікна\, стани (закрито / відкрито)\, банер
+ и і лист (Джеймс і Олег) · Адвент
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 10\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-
+ james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbdf93ad@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270813
+SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
+ — CNY 2028
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 10\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-
+ james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16c0a8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Огляд зразка: go / no-go · Перевипуск
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c99d188@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270813
+SUMMARY:Дизайн адвента: апрув на креативній 
+ зустрічі (Настя\, Марія\, Джеймс) + правки 
+ Олега · Адвент
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2e2bcaf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
+ і Олег) — CNY 2028
+DESCRIPTION:Хто: Джеймс\, Олег\, Міна\nГодини: 4\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89677dea@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:КТ T−60: зразки\, виробництво\, концепц
+ ія\, ресурси · Halloween
+DESCRIPTION:Хто: Міна\, Джеймс\nДжеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0674d5de@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270910
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Halloween
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c499f53@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed07a282@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Огляд зразка: go / no-go · CNY 2028
+DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
+ дини: 1\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c2b5c52@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:КТ T−60: зразки\, виробництво\, концепц
+ ія\, ресурси · Перевипуск
+DESCRIPTION:Хто: Міна\, Джеймс\nДжеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea051fbe@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271020
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Перевипуск
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc832a7@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caa4820f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:КТ T−60: зразки\, виробництво\, концепц
+ ія\, ресурси · CNY 2028
+DESCRIPTION:Хто: Міна\, Джеймс\nДжеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38767366@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271209
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · CNY 2028
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf3ed46@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Внутрішній апрув рекламних креативі
+ в дропу (до Medicom) · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c79cd2e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Літній колір: узгодити дроп (колір\, р
+ инки\, дата 01.06) — на креативній зустрічі
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nПозначк
+ и: рішення\nРішення потрібне до брифу: Proje
+ ct Brief для Medicom — 16–17.12\, відправка — пт 18.12
+  (до закриття Medicom на Новий рік).\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-jame
+ s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Бриф на лютий: Core\, дропи\, SMM\, розсилк
+ и\, реклама — ідеї і референси + арт-дирек
+ шн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Інтер’єр і лайфстайл. В
+ алентин 14.02\, LNY 6.02.\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Апрув пачки реклами на лютий
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Бриф на березень: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Звук і технологія + Інтер’єр і лайф
+ стайл. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Апрув пачки реклами на березень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Бриф на квітень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Інтер’єр і лайфстайл + Подарунок. \n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Апрув пачки реклами на квітень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Бриф на травень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Ікона: диза
+ йн-статемент. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Апрув пачки реклами на травень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Бриф на червень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Подарунок. 
+ День батька — 20.06.\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Апрув пачки реклами на червень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Бриф на липень: Core\, дропи\, SMM\, розсил
+ ки\, реклама — ідеї і референси + арт-дире
+ кшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Соціальний доказ + Подарунок. \nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/
+ #me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Апрув пачки реклами на липень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Бриф на серпень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Інтер’єр і лайфстайл + Звук і техно
+ логія. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Апрув пачки реклами на серпень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Бриф на вересень: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Звук і технологія + Ікона: дизайн-ст
+ атемент. \nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Апрув пачки реклами на вересень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Бриф на жовтень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Колекція і очікування + Соціальний 
+ доказ. \nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Апрув пачки реклами на жовтень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Бриф на листопад: Core\, дропи\, SMM\, розс
+ илки\, реклама — ідеї і референси + арт-ди
+ рекшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Ікона: дизайн-статемент + Подарунок
+ . \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Апрув пачки реклами на листопад
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Бриф на грудень: Core\, дропи\, SMM\, розси
+ лки\, реклама — ідеї і референси + арт-дир
+ екшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Колекція і очікування. 
+ Доставка до Різдва — дедлайн у рекламі 
+ ≈17.12 (уточнити з Юлею).\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Апрув пачки реклами на грудень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Бриф на січень: Core\, дропи\, SMM\, розсил
+ ки\, реклама — ідеї і референси + арт-дире
+ кшн Джеймса
+DESCRIPTION:Хто: Марія\, Настя\, SMM\, Джеймс\nГоди
+ ни: 2\nПозначки: заброньований день\nІдеї 
+ і референси готують Настя\, Марія і SMM\; Дж
+ еймс раз на місяць задає арт-дирекшн на р
+ івні брифу\; SMM-агенція реалізує. Фокус мі
+ сяця: Подарунок + Колекція і очікування. C
+ NY 2028 — 26.01 (APAC).\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-o@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Апрув пачки реклами на січень
+DESCRIPTION:Хто: Настя\, Джеймс\nПозначки: забро
+ ньований день\nУ вівторок — на креативні
+ й зустрічі\, апрув Джеймса одразу після. 
+ Правки — за 1–2 дні\, далі Влад завантажу
+ є до 1-го числа.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-02-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Погодити візуали 12 постів SMM на лютий
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-03-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Погодити візуали 12 постів SMM на берез
+ ень
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-04-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Погодити візуали 12 постів SMM на квіте
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-05-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Погодити візуали 12 постів SMM на траве
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-06-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Погодити візуали 12 постів SMM на черве
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-07-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Погодити візуали 12 постів SMM на липен
+ ь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-08-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Погодити візуали 12 постів SMM на серпе
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-09-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Погодити візуали 12 постів SMM на верес
+ ень
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-10-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Погодити візуали 12 постів SMM на жовте
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-11-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Погодити візуали 12 постів SMM на листо
+ пад
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-12-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Погодити візуали 12 постів SMM на груде
+ нь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2028-01-01a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Погодити візуали 12 постів SMM на січен
+ ь
+DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
+ ньований день\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

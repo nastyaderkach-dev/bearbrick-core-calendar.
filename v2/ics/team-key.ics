@@ -1,0 +1,1761 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — запуски\, Medicom\, дедлайни\, ріш
+ ення
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ebd7020e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Механіка пари: бандл чи сторінка з дв
+ ома товарами — вирішити до текстів і пак
+ ета в Medicom · Валентин
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4bae3e9e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Запуск Google Ads
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4759bc4f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:У Medicom: PDP пари\, пости\, банер листа — 
+ Валентин
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 11.01 (14 днів 
+ + 10 дн. японських свят). Надіслати не пізн
+ іше 18.12: далі японські свята.\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15cc31b1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:У Medicom: Project Brief — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 11.01 (14 днів 
+ + 10 дн. японських свят)\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:949eca6b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:У Medicom: пости SMM на тиждень +2
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 11.01 (+10 дн. я
+ понських свят). З січня пости веде SMM (тем
+ п — у «Ритм і правила»).\nКалендар: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:676ec7b0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Останній день замовлення до Різдва
+DESCRIPTION:Позначки: дедлайн доставки\nУсі\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44ce1a76@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:У Medicom: пости SMM на тиждень +2
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 18.01 (+10 дн. я
+ понських свят). З січня пости веде SMM (тем
+ п — у «Ритм і правила»). 25.12 — вихідний у H
+ K.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c6f16f4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:У Medicom: пости SMM на тиждень +2
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 17.01 (+10 дн. я
+ понських свят). З січня пости веде SMM (тем
+ п — у «Ритм і правила»).\nКалендар: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9aa4737@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Зразок 1 готовий · Basquiat
+DESCRIPTION:Хто: Міна\nПеренесено з 01.01.\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#ope
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0118d10d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:У Medicom: зразок кольору — Basquiat
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 19.01 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfef8ffe@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:У Medicom: Product design — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ ризик\nПогодження до 20.01 (14 днів). Дизайн і
+ де в Medicom до відповіді на Project Brief — узгод
+ ити з Міною паралельне погодження: якщо M
+ edicom змінить бриф\, дизайн доведеться пер
+ еробити.\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:296e1bc4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Basqui
+ at
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 22.01 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74171905@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Очікуємо погодження Medicom: PDP пари\, по
+ сти\, банер листа — Валентин
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a294b3c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Очікуємо погодження Medicom: Project Brief — Л
+ ітній колір
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:PDP live + реклама + пост — Валентин
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 4\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd27ce9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Очікуємо погодження Medicom: зразок кол
+ ьору — Basquiat
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60b91c1a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Рішення: закрити Mailchimp до продовженн
+ я 27.01
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1.0\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2e1715@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Очікуємо погодження Medicom: Product design — 
+ Літній колір
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209bcbe0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Очікуємо погодження Medicom: арт-дирекш
+ н і прес-реліз — Basquiat
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9b3690@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:У Medicom: шоуріл і рекламні нарізки
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 05.02 (14 днів). Medicom погоджує в
+ сі зображення продукту.\nКалендар: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82655d9a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:У Medicom: прес-реліз і прес-фото Core (евер
+ грін прес-кіт)
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 08.02 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5584005@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Дедлайн «доставка до LNY 2027» у рекламі
+  і листах (≈за тиждень до свята — уточни
+ ти з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nHK\, SG\, MY\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:225d8207@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Старт локалізації: мова фази 1 — 繁體
+ 中文 для HK\, TW\, Macau\; обсяг сторінок\, бюджет
+ \, підрядник
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 4\nПознач
+ ки: рішення\nДані Shopify\, червень–грудень 2
+ 026: HK $41\,9k + TW $18\,7k (≈17% продажів)\, HK — ринок
+  №2 після US. Англійська лишається для US\, C
+ A\, SG\, UK\, AU\, MY. Translate & Adapt уже встановлено\, 
+ мова поки лише англійська.\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92645824@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Levanta: старт — договір і тариф\, цілі (п
+ родажі через креаторів\, частка в оборот
+ і)\, ринки US/HK/SG
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nПознач
+ ки: рішення\nLevanta — платформа афіліатів і
+  креаторів (є застосунок для Shopify): маркет
+ плейс креаторів\, семплінг\, трекінг прод
+ ажів\, виплати. Модель на їхньому лендінг
+ у для Shopify: платформа + 4% від продажів\, як
+ і привели їхні афіліати — уточнити умов
+ и.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47dcd239@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Дедлайн «доставка до Дня святого Вал
+ ентина» у рекламі і листах (≈за тиждень 
+ до свята — уточнити з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nUS\, HK\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b734753@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Очікуємо погодження Medicom: шоуріл і ре
+ кламні нарізки
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:681786a9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Правові сторінки (умови\, конфіденці
+ йність): перекладати чи лишити EN з приміт
+ кою — рішення
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1.0\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ab455b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Очікуємо погодження Medicom: прес-реліз 
+ і прес-фото Core (евергрін прес-кіт)
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814ad428@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Зразок 1 готовий · Літній колір
+DESCRIPTION:Хто: Міна\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ccf6b4d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:У Medicom: гайдлайн для креаторів Levanta (я
+ к показуємо продукт)
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 25.02 (14 днів). Погоджуємо оди
+ н раз правила\, а не кожен пост креатора 
+ — уточнити з Міною\, чи Medicom так працює.\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ccbafc@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:У Medicom: зразок кольору — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 26.02 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a30cbf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Маркетингові зразки для зйомки · Basqui
+ at
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: ризик
+ \nПродуктовий ланцюжок зсунуто: стартува
+ в пізно.\nКалендар: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c13ef6a6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Літ
+ ній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 10.03 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c67cf92e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Очікуємо погодження Medicom: гайдлайн д
+ ля креаторів Levanta (як показуємо продукт)
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e00b23ff@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Очікуємо погодження Medicom: зразок кол
+ ьору — Літній колір
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8a81ac@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Basquiat
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 12.03 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5e36ac@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Levanta: запуск програми\, відправка пер
+ ших зразків
+DESCRIPTION:Хто: Марія\, Юля\nГодини: 4\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd97000@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:У Medicom: переклад 繁中: PDP Core і ключові с
+ торінки
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 18.03 (14 днів). Лише якщо Medicom 
+ підтвердить\, що погоджує переклади (зап
+ ит 01.02).\nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814a48ed@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Очікуємо погодження Medicom: арт-дирекш
+ н і прес-реліз — Літній колір
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b2cb41e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Очікуємо погодження Medicom: PDP\, план і п
+ ости SMM\, рекламні креативи\, прес-фото\, б
+ анери листів (EN + 繁中) — Basquiat
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a0cdf33@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Очікуємо погодження Medicom: переклад 繁
+ 中: PDP Core і ключові сторінки
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:138cc1e4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Go / no-go: публікація 繁中 29.03
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 1.5\nПозна
+ чки: рішення\nКалендар: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51429d2e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Маркетингові зразки для зйомки · Літ
+ ній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: ризик
+ \nПродуктовий ланцюжок зсунуто: стартува
+ в пізно.\nКалендар: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44ced1d2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Сайт 繁體中文 live: HK\, TW\, Macau
+DESCRIPTION:Хто: Розробник\, Настя\nГодини: 2\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32916e33@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Рішення: продовжувати SEO після пілот
+ у? KPI vs baseline
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45c67754@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 28.04 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ba
+ squiat
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70ae4ff4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Очікуємо погодження Medicom: PDP\, план і п
+ ости SMM\, рекламні креативи\, прес-фото\, б
+ анери листів (EN + 繁中) — Літній колір
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0475ca3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Дедлайн «доставка до Дня матері» у р
+ екламі і листах (≈за тиждень до свята — 
+ уточнити з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nUS\, HK\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f97d7557@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:У Medicom: Project Brief — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 20.05 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c1839047@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:У Medicom: рекламні креативи (EN + 繁中) — BB1
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 28.05 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ed51283@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Очікуємо погодження Medicom: Project Brief — Ha
+ lloween
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63dc5ad5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:У Medicom: Product design — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 08.06 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ac96219@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Очікуємо погодження Medicom: рекламні к
+ реативи (EN + 繁中) — BB1
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:883fb7b3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Levanta: рішення після 3 місяців — масшт
+ абувати чи ні (продажі\, ціна продажу чер
+ ез креатора vs Meta)
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
+ ітній колір
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72caeb6e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:У Medicom: PDP пари\, пости\, банер листа (EN +
+  繁中) — Qixi
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 17.06 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:385495b5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Концепція адвента: погодити (Настя\, 
+ Марія) · Адвент
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nПознач
+ ки: рішення\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bc2d5a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Очікуємо погодження Medicom: Product design — H
+ alloween
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:975d1536@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Дедлайн «доставка до Дня батька» у р
+ екламі і листах (≈за тиждень до свята — 
+ уточнити з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nUS\, HK\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c13cf47@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Рішення по фазі 2: результати 繁中 і на
+ ступна мова — 简体中文 (MY\, SG\, CN)\, 한국어\, ไท
+ ย чи Español (MX)
+DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nПознач
+ ки: рішення\nКритерії: конверсія HK/TW на 繁
+ 中 вища\, ніж на EN\; частка сесій 繁中 ≥30% у H
+ K/TW. Фаза 2 ≈ 8 тижнів\, go-live не в код-фриз 1 ч
+ ервня (25.05–08.06) — реалістично серпень. Та
+ м же — чи робимо листи Yespo на 繁中.\nКаленд
+ ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#ope
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d22d4ae@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:У Medicom: Project Brief — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 28.06 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e71c132e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Очікуємо погодження Medicom: PDP пари\, по
+ сти\, банер листа (EN + 繁中) — Qixi
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cebc59ed@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Зразок 1 готовий · Halloween
+DESCRIPTION:Хто: Міна\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52d39eb@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Очікуємо погодження Medicom: Project Brief — П
+ еревипуск
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7caf9e41@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ЗАПУСК BB1 (продукт — окремий план)
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 5\nП
+ означки: уточнити\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5a23d2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:У Medicom: зразок кольору — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 15.07 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1742bd6d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:У Medicom: Product design — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 16.07 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1529028@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Очікуємо погодження Medicom: зразок кол
+ ьору — Halloween
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90a5a5b8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Очікуємо погодження Medicom: Product design — 
+ Перевипуск
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + реклама + пост · Qixi
+DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 4.5\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v
+ 2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8a3c30@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Hallow
+ een
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 06.08 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:924ffa24@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Дедлайн «доставка до Qixi» у рекламі і 
+ листах (≈за тиждень до свята — уточнити 
+ з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nHK\, TW\, SG\, MY\nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813181b0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:У Medicom: Project Brief — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 21.08 (14 днів 
+ + 4 дн. японських свят)\nКалендар: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04bd8e38@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Зразок 1 готовий · Перевипуск
+DESCRIPTION:Хто: Міна\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f45f1419@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Очікуємо погодження Medicom: арт-дирекш
+ н і прес-реліз — Halloween
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efad60c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:У Medicom: зразок кольору — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\, 
+ японські свята\nПогодження до 27.08 (14 днів 
+ + 4 дн. японських свят)\nКалендар: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:049c9f62@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Маркетингові зразки для зйомки · Hallow
+ een
+DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b66c9ff0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:У Medicom: Product design — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 03.09 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2840ad99@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Очікуємо погодження Medicom: Project Brief — CN
+ Y 2028
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa30609@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Очікуємо погодження Medicom: зразок кол
+ ьору — Перевипуск
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399dc7b9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:У Medicom: дизайн сторінки\, усі 24 вікна а
+ двента + рекламні креативи · Адвент
+DESCRIPTION:Хто: Міна\nГодини: 2\nПозначки: Medicom\n
+ Погодження до 10.09 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d87a7bf7@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Пер
+ евипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 15.09 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5259301c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Очікуємо погодження Medicom: Product design — C
+ NY 2028
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69d5778b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Очікуємо погодження Medicom: дизайн сто
+ рінки\, усі 24 вікна адвента + рекламні кре
+ ативи · Адвент
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56242484@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 24.09 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22846326@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Очікуємо погодження Medicom: арт-дирекш
+ н і прес-реліз — Перевипуск
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:204659fd@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Маркетингові зразки для зйомки · Пер
+ евипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c257916@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Очікуємо погодження Medicom: PDP\, план і п
+ ости SMM\, рекламні креативи\, прес-фото\, б
+ анери листів (EN + 繁中) — Halloween
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fab07e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Зразок 1 готовий · CNY 2028
+DESCRIPTION:Хто: Міна\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7812f132@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:У Medicom: зразок кольору — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 12.10 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acf8302a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Очікуємо погодження Medicom: зразок кол
+ ьору — CNY 2028
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf229a3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 03.11 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c880e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — CNY 20
+ 28
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 04.11 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a910b16@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Дедлайн «доставка до Halloween» у реклам
+ і і листах (≈за тиждень до свята — уточн
+ ити з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nUS\, HK\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
+ lloween
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c969c30f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Очікуємо погодження Medicom: PDP\, план і п
+ ости SMM\, рекламні креативи\, прес-фото\, б
+ анери листів (EN + 繁中) — Перевипуск
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00c6bdc4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Очікуємо погодження Medicom: арт-дирекш
+ н і прес-реліз — CNY 2028
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:731f50e7@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Маркетингові зразки для зйомки · CNY 20
+ 28
+DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Старт адвента: вікно 1 · Адвент
+DESCRIPTION:Хто: Марія\, Влад\nГодини: 3\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
+ еревипуск
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d18bca26@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
+ Погодження до 23.12 (14 днів)\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19d0fc69@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Дедлайн «доставка до Різдва» у рекла
+ мі і листах (≈за тиждень до свята — уточ
+ нити з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nUS\, HK\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c48b947d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Очікуємо погодження Medicom: PDP\, план і п
+ ости SMM\, рекламні креативи\, прес-фото\, б
+ анери листів (EN + 繁中) — CNY 2028
+DESCRIPTION:Хто: Medicom\nПлановий строк 14 днів. Ко
+ ли погодять фактично — відмітьте галочк
+ ою\; якщо повернули з правками — заклада
+ ємо 3–5 робочих днів і повторне погоджен
+ ня.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:284b595f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Дедлайн «доставка до CNY 2028» у рекламі
+  і листах (≈за тиждень до свята — уточни
+ ти з Юлею)
+DESCRIPTION:Позначки: дедлайн доставки\, уточн
+ ити\nHK\, TW\, SG\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
+ Y 2028
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c79cd2e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Літній колір: узгодити дроп (колір\, р
+ инки\, дата 01.06) — на креативній зустрічі
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 2
+ \nПозначки: рішення\nРішення потрібне до 
+ брифу: Project Brief для Medicom — 16–17.12\, відправк
+ а — пт 18.12 (до закриття Medicom на Новий рік).\
+ nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cale
+ ndar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
+  — +7…15 замовлень на місяць\, продаж ≈ $120
+ –250
+DESCRIPTION:Хто: Павло\, Марія\, Настя\, Влад\nГод
+ ини: 3.0\nПозначки: рішення\nКожен новий ка
+ нал отримує 3 місяці і KPI (фінаналіз «Анал
+ із»\, розділ 8)\; наступний вмикаємо\, лише 
+ якщо попередні окупились. Обговорити на 
+ загальній зустрічі.\nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81f17977@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:CRO після договору: продовжуємо? KPI — о
+ плата з ≈21% до 23–28% тих\, хто почав оформл
+ ення
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 2.0
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76d23a1a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Email / retention після 3 місяців: продовжуєм
+ о? KPI — 5–8% продажів сайту з листів\, база 
+ під дропи
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 2.0
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5849700a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SMM-агенція після 3 місяців: продовжує
+ мо? KPI — +5 замовлень на місяць (UTM)\, брендо
+ вий пошук\, контент для реклами
+DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 2.0
+ \nПозначки: рішення\nКожен новий канал от
+ римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
+ озділ 8)\; наступний вмикаємо\, лише якщо п
+ опередні окупились. Обговорити на загал
+ ьній зустрічі.\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-02-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:У Medicom: пости SMM на лютий
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.02\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-02-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ лютий
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-03-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:У Medicom: пости SMM на березень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.03\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-03-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ березень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-04-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:У Medicom: пости SMM на квітень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.04\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-04-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ квітень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-05-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:У Medicom: пости SMM на травень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 28.04. В
+ ідправляємо раніше: японські свята в Medico
+ m\, щоб погодження прийшло до першого пос
+ ту.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-05-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ травень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-06-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:У Medicom: пости SMM на червень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.06\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-06-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ червень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-07-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:У Medicom: пости SMM на липень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.07\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-07-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ липень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-08-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:У Medicom: пости SMM на серпень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 30.07\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-08-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ серпень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-09-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:У Medicom: пости SMM на вересень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.09\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-09-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ вересень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-10-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:У Medicom: пости SMM на жовтень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.10\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-10-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ жовтень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-11-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:У Medicom: пости SMM на листопад
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.11\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-11-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ листопад
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-12-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:У Medicom: пости SMM на грудень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 01.12\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-12-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ грудень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2028-01-01m@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:У Medicom: пости SMM на січень
+DESCRIPTION:Хто: Міна\nГодини: 0.5\nПозначки: Medicom\
+ , заброньований день\nПогодження до 27.12. В
+ ідправляємо раніше: японські свята в Medico
+ m\, щоб погодження прийшло до першого пос
+ ту.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2028-01-01k@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Очікуємо погодження Medicom: пости SMM на 
+ січень
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#open
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

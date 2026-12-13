@@ -1,0 +1,2073 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Netpeak
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d9ced3d5@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Email: Gift Edition ч.2 (розігрів домену) + дедл
+ айн замовлення 20.12
+DESCRIPTION:Хто: Netpeak\, Настя\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3891f6b8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59a648ef@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ланцюжки: кошик\, checkout — без знижки
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nПозначки: о
+ рієнтовно\nНаша участь: Настя і Марія — п
+ огодження\, правки\, рішення.\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e982e9b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:SEO M1: вступна зустріч\, KPI\, ринки\, типи
+  сторінок
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nСтарт піло
+ ту — січень 2027 (припущення\, уточнити з Net
+ peak). Комісія Netpeak: $2\,200 / $1\,600 / $1\,600. Наша уч
+ асть: Настя і Марія — погодження\, правки
+ \, рішення.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53f8332d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270116
+SUMMARY:GEO M1: доступ AI-ботів\, llms.txt\, аудит відп
+ овідей AI про бренд
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23389f41@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270116
+SUMMARY:SEO M1: базові показники (трафік\, позиц
+ ії\, згадки в AI) + збір і кластеризація зап
+ итів
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac138af2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Вітальна серія з раннім доступом (бе
+ з коду)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nПозначки: о
+ рієнтовно\nНаша участь: Настя і Марія — п
+ огодження\, правки\, рішення.\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d03be584@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:Попап і футер-форма: «ранній доступ д
+ о кожного дропу»
+DESCRIPTION:Хто: Netpeak\, Розробник\, Настя\, Марія\
+ nПозначки: орієнтовно\nНаша участь: Настя
+  і Марія — погодження\, правки\, рішення.\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de76f3ec@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: структура (конкуренти\, асортиме
+ нт)\, URL у межах Shopify + план 301
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd1a9ac@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: техзавдання — пагінація\, карта 
+ сайту (перевірка)\, мета-теги\, H1\, hreflang
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec120836@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Email: Lunar New Year (APAC) / як створюється едіш
+ н (інші ринки)
+DESCRIPTION:Хто: Netpeak\, Настя\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32f9d92f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: ТЗ на аналітику — узгодити з ком
+ андою CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67b36c23@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6db32c80@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Email: 20\,000+ годин розробки (Sound & engineering)
+DESCRIPTION:Хто: Netpeak\, Настя\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:933bb6d9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:SEO M1: стратегія на 3 місяці — погодити
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12508f95@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3578fa1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Email: Валентин (US)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73176e4d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:490c7b2c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Прибрати обіцянку доставки до LNY 2027 з
+  реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 06.02\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e189dbd6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a43d7bb1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ланцюжок після покупки + NPS + запит ві
+ дгуку
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nПозначки: о
+ рієнтовно\nНаша участь: Настя і Марія — п
+ огодження\, правки\, рішення.\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2888b9b0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: ТЗ на перелінковку + ТЗ для копір
+ айтера (від 10)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:567429c6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: аналіз посилань конкурентів + 10
+ –15 доменів з цінами ($0)
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5020c37@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Email: що кажуть преса і власники (Social pro
+ of) — план Netpeak
+DESCRIPTION:Хто: Netpeak\, Настя\nПозначки: уточнит
+ и\nУ вкладці Core (Critical Path) розсилки лютого 
+ — 6\, 11\, 16.02. Узгодити з Netpeak\, який план лиш
+ аємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50b497d4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Прибрати обіцянку доставки до Дня св
+ ятого Валентина з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 14.02\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dbe0ac2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:GEO M2: моніторинг згадок бренду в AI-аси
+ стентах
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3498b7b4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEO M2: аудит E-E-A-T\, рекомендації (команд
+ а\, Rinaro\, кейси)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75b90010@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Email: наступний дроп — хто отримає пер
+ шим (тизер) — план Netpeak
+DESCRIPTION:Хто: Netpeak\, Настя\nПозначки: уточнит
+ и\nУ вкладці Core (Critical Path) розсилки лютого 
+ — 6\, 11\, 16.02. Узгодити з Netpeak\, який план лиш
+ аємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448b52ad@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c885d8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c4a6f8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d152b20@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb1dae8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: пілот посилань до $500 (3–5 погодже
+ них розміщень)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a744123@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270313
+SUMMARY:SEO для 繁中: запити HK/TW і мета-теги пере
+ кладених сторінок
+DESCRIPTION:Хто: Netpeak\nПозначки: уточнити\nУточн
+ ити з Netpeak\, чи входить у пілот\, чи окремо.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15753f50@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Basquiat
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e44c047@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Перевірити локальні способи оплати 
+ для HK і TW у Shopify Payments — передати в CRO
+DESCRIPTION:Хто: Настя\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:809ff088@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: річна SEO + GEO стратегія з бюджетом
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc02a9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Форма waitlist дропу + тег у Yespo · Basquiat
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:142b0a07@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9add58b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Правки Medicom (якщо є) + фінальне QA + пере
+ вірка hreflang
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87089f3f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa90b7c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Тест і планування листів дропу: поси
+ лання\, UTM\, мови\, сегмент waitlist · Basquiat
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08f8faaf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3389c5c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:Search Console: sitemap і індексація китайськи
+ х URL
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efe01cf7@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Тизер: пост + лист 1 (реклама на waitlist с
+ тартує з T−10) · Basquiat
+DESCRIPTION:Хто: SMM\, Netpeak\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3688aac@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aef72f3d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Basquiat
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6198ec3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Basquiat
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-ne
+ tpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59ddd481@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Ранній доступ 24 год для підписників 
+ · Basquiat
+DESCRIPTION:Хто: Netpeak\, Розробник\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825f0689@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8bbb8d65@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Останнє нагадування (лист) · Basquiat
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd1d347@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270429
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Літній колір
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06ed28bf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e9aeca@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1d09d9@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270505
+SUMMARY:Форма waitlist дропу + тег у Yespo · Літній к
+ олір
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae92eb6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Прибрати обіцянку доставки до Дня ма
+ тері з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 09.05\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de5ab8c1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e94232ac@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Тест і планування листів дропу: поси
+ лання\, UTM\, мови\, сегмент waitlist · Літній ко
+ лір
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb129ed@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Тизер: пост + лист 1 (реклама на waitlist с
+ тартує з T−10) · Літній колір
+DESCRIPTION:Хто: SMM\, Netpeak\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c14a88f3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beb2cf21@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9f3e53@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Літній колір
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d65d3a4@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Літній колір
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-ne
+ tpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87270ac3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67d898c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Ранній доступ 24 год для підписників 
+ · Літній колір
+DESCRIPTION:Хто: Netpeak\, Розробник\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edc1408d@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:Форма waitlist BB1 + тег у Yespo (листи — за ок
+ ремим планом BB1)
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a420869@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b86cd03@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Останнє нагадування (лист) · Літній к
+ олір
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9d6795@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Прибрати обіцянку доставки до Дня ба
+ тька з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 20.06\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1174a7e8@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:505c25da@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:584e1830@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:946ceb3a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab888920@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Лист під подію · Qixi
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05c380b6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1fe05@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57716b18@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f193b3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Прибрати обіцянку доставки до Qixi з р
+ еклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 08.08\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:974c8174@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8dc085b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dca20aad@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d34b97c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8777862@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7851768c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4376fb8c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Halloween
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46de8e2a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06fc2a4b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Форма waitlist дропу + тег у Yespo · Halloween
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26366a30@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed3e7b6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a733c191@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Тест і планування листів дропу: поси
+ лання\, UTM\, мови\, сегмент waitlist · Halloween
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa288a80@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Тизер: пост + лист 1 (реклама на waitlist с
+ тартує з T−10) · Halloween
+DESCRIPTION:Хто: SMM\, Netpeak\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc49eef3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a9d1b2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Halloween
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ea7a206@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Halloween
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-ne
+ tpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a59d42c3@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Прибрати обіцянку доставки до Halloween 
+ з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 31.10\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faacb378@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:627cbe8c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Ранній доступ 24 год для підписників 
+ · Halloween
+DESCRIPTION:Хто: Netpeak\, Розробник\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62baef06@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad08f0d0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271104
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · Перевипуск
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2692b55e@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9cfee1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Останнє нагадування (лист) · Halloween
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd37324@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271110
+SUMMARY:Форма waitlist дропу + тег у Yespo · Перевип
+ уск
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d61301b2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Тест і планування листів дропу: поси
+ лання\, UTM\, мови\, сегмент waitlist · Перевипу
+ ск
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f833f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Тизер адвента: пост + лист · Адвент
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e55594c1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa426b76@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37b1de3c@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Тизер: пост + лист 1 (реклама на waitlist с
+ тартує з T−10) · Перевипуск
+DESCRIPTION:Хто: SMM\, Netpeak\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8ff4cf@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7580a88@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · Перевипуск
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:992b7168@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · Перевипуск
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-ne
+ tpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f63148b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Лист «Адвент відкрито» — підписника
+ м (найдешевший трафік на сторінку)
+DESCRIPTION:Хто: Марія\, Netpeak\nДизайн листа — з д
+ изайну адвента (Джеймс і Олег)\, погоджен
+ о Medicom разом зі сторінкою. Посилання з UTM.\
+ nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cale
+ ndar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfcb16ad@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271211
+SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26b882bd@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Ранній доступ 24 год для підписників 
+ · Перевипуск
+DESCRIPTION:Хто: Netpeak\, Розробник\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:482cb7cc@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Останнє нагадування (лист) · Перевип
+ уск
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55de2562@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271223
+SUMMARY:Листи дропу: анонс → ранній доступ →
+  запуск → нагадування · CNY 2028
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nКалендар: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43599d5f@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Прибрати обіцянку доставки до Різдв
+ а з реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 25.12\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6cdeb6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97586ae1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271230
+SUMMARY:Форма waitlist дропу + тег у Yespo · CNY 2028
+DESCRIPTION:Хто: Розробник\, Netpeak\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803e8a95@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak перевіряє впровадження + звіт CRO
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202b3a8a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e962ceb@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Тест і планування листів дропу: поси
+ лання\, UTM\, мови\, сегмент waitlist · CNY 2028
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0e2a96@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Тизер: пост + лист 1 (реклама на waitlist с
+ тартує з T−10) · CNY 2028
+DESCRIPTION:Хто: SMM\, Netpeak\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f52d71@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
+ ембарго · CNY 2028
+DESCRIPTION:Хто: SMM\, Марія\, Netpeak\nКалендар: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb01303b@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:КТ T−7: реклама\, email\, аналітика\, тест
+ ове замовлення · CNY 2028
+DESCRIPTION:Хто: Влад\, Netpeak\, Розробник\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-ne
+ tpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95bbc81a@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Прибрати обіцянку доставки до CNY 2028 з
+  реклами і листів
+DESCRIPTION:Хто: Влад\, Netpeak\nПозначки: уточнити\
+ nДедлайн ≈ за тиждень до 26.01\; точну дату 
+ дасть Юля.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a47888@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Контент-план email на наступний місяць 
+ від Netpeak — погодити
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f053e1f0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Ранній доступ 24 год для підписників 
+ · CNY 2028
+DESCRIPTION:Хто: Netpeak\, Розробник\nКалендар: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:998b33c6@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
+  SEO\, email)
+DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nНаша участ
+ ь: Настя і Марія — погодження\, правки\, р
+ ішення.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28921213@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Останнє нагадування (лист) · CNY 2028
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Дизайн розсилок на лютий: Netpeak (з майс
+ тер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Email Core 1 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nПозначки: уточнит
+ и\nЗсунуто з 06.02: не поспіль з іншими лист
+ ами\, не в ±4 дні від запуску дропу. У вкла
+ дці Core (Critical Path) розсилки лютого — 6\, 11\, 16.
+ 02. Узгодити з Netpeak\, який план лишаємо.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Email Core 2 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nПозначки: уточнит
+ и\nУ вкладці Core (Critical Path) розсилки лютого 
+ — 6\, 11\, 16.02. Узгодити з Netpeak\, який план лиш
+ аємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Email Core 3 (лютий)
+DESCRIPTION:Хто: Марія\, Netpeak\nПозначки: уточнит
+ и\nУ вкладці Core (Critical Path) розсилки лютого 
+ — 6\, 11\, 16.02. Узгодити з Netpeak\, який план лиш
+ аємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Дизайн розсилок на березень: Netpeak (з м
+ айстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Email Core 1 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 06.03: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Email Core 2 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Email Core 3 (березень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Дизайн розсилок на квітень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Email Core 1 (квітень)
+DESCRIPTION:Хто: Марія\, Netpeak\nМісяць запуску: 2 л
+ исти Core замість 3 — решту несуть листи др
+ опу (ліміт частоти). \nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Email Core 2 (квітень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 11.04: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. Місяць запуску: 2 листи Core з
+ амість 3 — решту несуть листи дропу (лімі
+ т частоти). \nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Дизайн розсилок на травень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Email Core 1 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Email Core 2 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Email Core 3 (травень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 16.05: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Дизайн розсилок на червень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Email Core 1 (червень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 06.06: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. Місяць запуску: 2 листи Core з
+ амість 3 — решту несуть листи дропу (лімі
+ т частоти). \nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Email Core 2 (червень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 11.06: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. Місяць запуску: 2 листи Core з
+ амість 3 — решту несуть листи дропу (лімі
+ т частоти). \nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Дизайн розсилок на липень: Netpeak (з май
+ стер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Email Core 1 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Email Core 2 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 11.07: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Email Core 3 (липень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Дизайн розсилок на серпень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Email Core 1 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Email Core 2 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Email Core 3 (серпень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Дизайн розсилок на вересень: Netpeak (з м
+ айстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Email Core 1 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Email Core 2 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 11.09: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Email Core 3 (вересень)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Дизайн розсилок на жовтень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Email Core 1 (жовтень)
+DESCRIPTION:Хто: Марія\, Netpeak\nМісяць запуску: 2 л
+ исти Core замість 3 — решту несуть листи др
+ опу (ліміт частоти). \nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Email Core 2 (жовтень)
+DESCRIPTION:Хто: Марія\, Netpeak\nМісяць запуску: 2 л
+ исти Core замість 3 — решту несуть листи др
+ опу (ліміт частоти). \nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Дизайн розсилок на листопад: Netpeak (з м
+ айстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Email Core 1 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 06.11: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. \nКалендар: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Email Core 2 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e2@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Email Core 3 (листопад)
+DESCRIPTION:Хто: Марія\, Netpeak\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Дизайн розсилок на грудень: Netpeak (з ма
+ йстер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Email Core 1 (грудень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 06.12: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. Місяць запуску: 2 листи Core з
+ амість 3 — решту несуть листи дропу (лімі
+ т частоти). \nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Email Core 2 (грудень)
+DESCRIPTION:Хто: Марія\, Netpeak\nЗсунуто з 11.12: не п
+ оспіль з іншими листами\, не в ±4 дні від з
+ апуску дропу. Місяць запуску: 2 листи Core з
+ амість 3 — решту несуть листи дропу (лімі
+ т частоти). \nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-g@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Дизайн розсилок на січень: Netpeak (з май
+ стер-шаблону)
+DESCRIPTION:Хто: Netpeak\nПозначки: заброньований 
+ день\nNetpeak дизайнить листи з майстер-шабл
+ ону і фото з пачки SMM.\nКалендар: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e0@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Email Core 1 (січень)
+DESCRIPTION:Хто: Марія\, Netpeak\nМісяць запуску: 2 л
+ исти Core замість 3 — решту несуть листи др
+ опу (ліміт частоти). \nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e1@core-calendar
+DTSTAMP:20261213T111831Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Email Core 2 (січень)
+DESCRIPTION:Хто: Марія\, Netpeak\nМісяць запуску: 2 л
+ исти Core замість 3 — решту несуть листи др
+ опу (ліміт частоти). \nКалендар: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./v2/#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
