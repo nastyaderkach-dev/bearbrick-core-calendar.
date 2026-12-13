@@ -56,6 +56,12 @@ def write(fname, name, tasks, person=None):
          'X-WR-CALNAME:' + esc(name), 'X-WR-TIMEZONE:Europe/Kyiv', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
     for t in tasks:
         L += event(t, person, link)
+    if person and person not in ('Medicom', 'Netpeak'):
+        L += ['BEGIN:VEVENT', f'UID:friday-checkin-{SLUG[person]}@core-calendar', f'DTSTAMP:{stamp}',
+              'DTSTART;TZID=Europe/Kyiv:20261218T160000', 'DTEND;TZID=Europe/Kyiv:20261218T161000', 'RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z',
+              'SUMMARY:' + esc('Відмітити виконане за тиждень у календарі CORE (2 хв)'),
+              'DESCRIPTION:' + esc('Відкрийте свій план і поставте галочки на зробленому. Якщо не зроблено — коментар або нова дата.\n' + link),
+              'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Відмітити виконане за тиждень'), 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT']
     L.append('END:VCALENDAR')
     open(os.path.join(out, fname), 'w', encoding='utf-8', newline='').write('\r\n'.join(fold(x) for x in L) + '\r\n')
     return len(tasks)
