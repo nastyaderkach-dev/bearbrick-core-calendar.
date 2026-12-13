@@ -8,8 +8,217 @@ X-WR-TIMEZONE:Europe/Kyiv
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:619bd258@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Бюджет реклами на січень і рік 2027: ос
+ таточно затвердити з Павлом (на загальні
+ й зустрічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓». Плюс річний бюджет 2027 і ціль цін
+ и продажу ≤ $165 (по кварталах $190 → $170 → $160
+  → $150).\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10977a8a@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Бюджет реклами на лютий: остаточно з
+ атвердити з Павлом (на загальній зустріч
+ і)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:638ee68a@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Бюджет реклами на березень: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c0c5c46@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Бюджет реклами на квітень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2a6b5c@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Бюджет реклами на травень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c479113@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Бюджет реклами на червень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e76adbb4@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Бюджет реклами на липень: остаточно 
+ затвердити з Павлом (на загальній зустрі
+ чі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46438c68@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Бюджет реклами на серпень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3424973@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Бюджет реклами на вересень: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3045dd19@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Бюджет реклами на жовтень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9de635@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Бюджет реклами на листопад: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d44b2ce3@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Бюджет реклами на грудень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbfa563@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Рекламний бюджет і цілі на 2028: затвер
+ дити з Павлом (на загальній зустрічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e19ebfb@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Бюджет реклами на січень: остаточно 
+ затвердити з Павлом (на загальній зустрі
+ чі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3f0c9777@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
@@ -26,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81f17977@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:CRO після договору: продовжуємо? KPI — о
@@ -43,7 +252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76d23a1a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Email / retention після 3 місяців: продовжуєм
@@ -60,7 +269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5849700a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SMM-агенція після 3 місяців: продовжує
@@ -77,7 +286,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-pavlo@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

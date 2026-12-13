@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:22cdf54f@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Механіка пари: бандл чи сторінка з дв
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4bae3e9e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Запуск Google Ads
@@ -32,8 +32,42 @@ DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ae97aa9c@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Бюджет реклами на січень і рік 2027: по
+ годити — база Meta\, дропи\, подарункові\, Goo
+ gle (на зустрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують. Плюс річний бюдже
+ т 2027 і ціль ціни продажу ≤ $165 (по квартал
+ ах $190 → $170 → $160 → $150).\nКалендар: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:619bd258@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Бюджет реклами на січень і рік 2027: ос
+ таточно затвердити з Павлом (на загальні
+ й зустрічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓». Плюс річний бюджет 2027 і ціль цін
+ и продажу ≤ $165 (по кварталах $190 → $170 → $160
+  → $150).\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4759bc4f@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:У Medicom: PDP пари\, пости\, банер листа — 
@@ -47,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15cc31b1@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:У Medicom: Project Brief — Літній колір
@@ -59,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:949eca6b@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:У Medicom: пости SMM на тиждень +2
@@ -72,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:676ec7b0@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Останній день замовлення до Різдва
@@ -83,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:44ce1a76@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:У Medicom: пости SMM на тиждень +2
@@ -97,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c6f16f4@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:У Medicom: пости SMM на тиждень +2
@@ -110,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9aa4737@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Зразок 1 готовий · Basquiat
@@ -120,7 +154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0118d10d@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:У Medicom: зразок кольору — Basquiat
@@ -131,7 +165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfef8ffe@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:У Medicom: Product design — Літній колір
@@ -142,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:296e1bc4@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Basqui
@@ -154,7 +188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebb318c@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Medicom погодив: PDP пари\, пости\, банер ли
@@ -165,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:226ef5b0@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Medicom погодив: Project Brief — Літній колір
@@ -175,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af39502e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:PDP live + реклама + пост — Валентин
@@ -184,8 +218,23 @@ DESCRIPTION:Хто: Влад\, Марія\nГодини: 4\nКаленда
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:713d9281@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Бюджет реклами на лютий: погодити — 
+ база Meta\, дропи\, подарункові\, Google (на зус
+ трічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f749f01c@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Medicom погодив: зразок кольору — Basquiat
@@ -195,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60b91c1a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Рішення: закрити Mailchimp до продовженн
@@ -207,7 +256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9445cc57@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Medicom погодив: Product design — Літній колір
@@ -216,8 +265,23 @@ DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10977a8a@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Бюджет реклами на лютий: остаточно з
+ атвердити з Павлом (на загальній зустріч
+ і)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4aeed82f@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Medicom погодив: арт-дирекшн і прес-релі
@@ -228,7 +292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9b3690@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:У Medicom: шоуріл і рекламні нарізки
@@ -240,7 +304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82655d9a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:У Medicom: прес-реліз і прес-фото Core (евер
@@ -252,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d5584005@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Дедлайн «доставка до LNY 2027» у рекламі
@@ -265,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:225d8207@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Старт локалізації: мова фази 1 — 繁體
@@ -282,7 +346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92645824@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Levanta: старт — договір і тариф\, цілі (п
@@ -301,7 +365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:47dcd239@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Дедлайн «доставка до Дня святого Вал
@@ -314,7 +378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85e48fd9@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Medicom погодив: шоуріл і рекламні наріз
@@ -325,7 +389,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:681786a9@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Правові сторінки (умови\, конфіденці
@@ -338,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed01d46@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Medicom погодив: прес-реліз і прес-фото Co
@@ -349,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814ad428@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Зразок 1 готовий · Літній колір
@@ -359,7 +423,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ccf6b4d@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:У Medicom: гайдлайн для креаторів Levanta (я
@@ -374,7 +438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ccbafc@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:У Medicom: зразок кольору — Літній колір
@@ -384,8 +448,38 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bc9980cf@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Бюджет реклами на березень: погодити
+  — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:638ee68a@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Бюджет реклами на березень: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e7a30cbf@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Маркетингові зразки для зйомки · Basqui
@@ -398,7 +492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c13ef6a6@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Літ
@@ -410,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6dfaa41c@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Medicom погодив: гайдлайн для креаторів 
@@ -421,7 +515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d05a057@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Medicom погодив: зразок кольору — Літні
@@ -432,7 +526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b8a81ac@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
@@ -445,7 +539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5e36ac@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Levanta: запуск програми\, відправка пер
@@ -456,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd97000@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:У Medicom: переклад 繁中: PDP Core і ключові с
@@ -470,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c5960d6@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Medicom погодив: арт-дирекшн і прес-релі
@@ -481,7 +575,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37e69860@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
@@ -493,7 +587,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb754363@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Medicom погодив: переклад 繁中: PDP Core і клю
@@ -503,8 +597,23 @@ DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4931d00b@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Бюджет реклами на квітень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:138cc1e4@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Go / no-go: публікація 繁中 29.03
@@ -514,8 +623,23 @@ DESCRIPTION:Хто: Настя\, Марія\nГодини: 1.5\nПозна
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:5c0c5c46@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Бюджет реклами на квітень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:51429d2e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Маркетингові зразки для зйомки · Літ
@@ -528,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:44ced1d2@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Сайт 繁體中文 live: HK\, TW\, Macau
@@ -539,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32916e33@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Рішення: продовжувати SEO після пілот
@@ -551,7 +675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:45c67754@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
@@ -564,7 +688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80a3021a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ba
@@ -575,8 +699,38 @@ DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4c7eebaf@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Бюджет реклами на травень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2a6b5c@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Бюджет реклами на травень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a7df9860@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
@@ -588,7 +742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0475ca3@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Дедлайн «доставка до Дня матері» у р
@@ -601,7 +755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f97d7557@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:У Medicom: Project Brief — Halloween
@@ -611,8 +765,38 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:81eec9a0@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Бюджет реклами на червень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c479113@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Бюджет реклами на червень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f4f84069@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Medicom погодив: Project Brief — Halloween
@@ -622,7 +806,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:63dc5ad5@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:У Medicom: Product design — Halloween
@@ -633,7 +817,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:883fb7b3@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Levanta: рішення після 3 місяців — масшт
@@ -646,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1195ee72@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
@@ -658,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:72caeb6e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:У Medicom: PDP пари\, пости\, банер листа (EN +
@@ -670,7 +854,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:385495b5@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Концепція адвента: погодити (Настя\, 
@@ -682,7 +866,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c14e9df7@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Medicom погодив: Product design — Halloween
@@ -692,7 +876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:975d1536@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Дедлайн «доставка до Дня батька» у р
@@ -705,7 +889,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c13cf47@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Рішення по фазі 2: результати 繁中 і на
@@ -722,7 +906,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d22d4ae@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:У Medicom: Project Brief — Перевипуск
@@ -733,7 +917,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56414911@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Medicom погодив: PDP пари\, пости\, банер ли
@@ -743,8 +927,38 @@ DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d1b8a20d@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Бюджет реклами на липень: погодити —
+  база Meta\, дропи\, подарункові\, Google (на зус
+ трічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e76adbb4@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Бюджет реклами на липень: остаточно 
+ затвердити з Павлом (на загальній зустрі
+ чі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cebc59ed@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Зразок 1 готовий · Halloween
@@ -754,7 +968,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd81edda@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Medicom погодив: Project Brief — Перевипуск
@@ -764,7 +978,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b5a23d2@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:У Medicom: зразок кольору — Halloween
@@ -775,7 +989,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1742bd6d@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:У Medicom: Product design — Перевипуск
@@ -786,7 +1000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ffdfafd4@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Medicom погодив: зразок кольору — Halloween
@@ -796,7 +1010,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9cbb97d@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Medicom погодив: Product design — Перевипуск
@@ -806,7 +1020,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb8474d6@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:PDP live + реклама + пост · Qixi
@@ -816,8 +1030,38 @@ DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 4.5\nКал
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3a30aadc@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Бюджет реклами на серпень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46438c68@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Бюджет реклами на серпень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3e8a3c30@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Hallow
@@ -829,7 +1073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:924ffa24@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Дедлайн «доставка до Qixi» у рекламі і 
@@ -842,7 +1086,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:813181b0@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:У Medicom: Project Brief — CNY 2028
@@ -854,7 +1098,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04bd8e38@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Зразок 1 готовий · Перевипуск
@@ -864,7 +1108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:428ca510@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Medicom погодив: арт-дирекшн і прес-релі
@@ -875,7 +1119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:efad60c3@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:У Medicom: зразок кольору — Перевипуск
@@ -887,7 +1131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:049c9f62@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Маркетингові зразки для зйомки · Hallow
@@ -897,8 +1141,38 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:46cf7a84@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Бюджет реклами на вересень: погодити
+  — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3424973@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Бюджет реклами на вересень: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b66c9ff0@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:У Medicom: Product design — CNY 2028
@@ -909,7 +1183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20d67dd3@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270824
 SUMMARY:Medicom погодив: Project Brief — CNY 2028
@@ -919,7 +1193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dde69e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Medicom погодив: зразок кольору — Перев
@@ -930,7 +1204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:399dc7b9@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:У Medicom: дизайн сторінки\, усі 24 вікна а
@@ -942,7 +1216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d87a7bf7@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Пер
@@ -954,7 +1228,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32e3a3f5@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Medicom погодив: Product design — CNY 2028
@@ -964,7 +1238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b12ba88@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Medicom погодив: дизайн сторінки\, усі 24 
@@ -976,7 +1250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56242484@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
@@ -989,7 +1263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e7c10f2@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Medicom погодив: арт-дирекшн і прес-релі
@@ -999,8 +1273,23 @@ DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f778a604@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Бюджет реклами на жовтень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:204659fd@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Маркетингові зразки для зйомки · Пер
@@ -1010,8 +1299,23 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3045dd19@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Бюджет реклами на жовтень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:88dbc2f0@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
@@ -1023,7 +1327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fab07e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Зразок 1 готовий · CNY 2028
@@ -1033,7 +1337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7812f132@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:У Medicom: зразок кольору — CNY 2028
@@ -1044,7 +1348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5300cf86@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Medicom погодив: зразок кольору — CNY 2028
@@ -1053,8 +1357,23 @@ DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:be92d3dc@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Бюджет реклами на листопад: погодити
+  — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5cf229a3@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
@@ -1066,8 +1385,23 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nПозначки: Medicom\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3f9de635@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Бюджет реклами на листопад: остаточн
+ о затвердити з Павлом (на загальній зуст
+ річі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f99c880e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:У Medicom: арт-дирекшн і прес-реліз — CNY 20
@@ -1079,7 +1413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a910b16@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:Дедлайн «доставка до Halloween» у реклам
@@ -1092,7 +1426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb66ab6@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
@@ -1104,7 +1438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1e3ece54@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
@@ -1116,7 +1450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e780281@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Medicom погодив: арт-дирекшн і прес-релі
@@ -1127,7 +1461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:731f50e7@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Маркетингові зразки для зйомки · CNY 20
@@ -1137,8 +1471,64 @@ DESCRIPTION:Хто: Міна\nГодини: 1\nКалендар: https://na
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7ce82563@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Бюджет реклами на грудень: погодити 
+ — база Meta\, дропи\, подарункові\, Google (на з
+ устрічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae490834@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271120
+SUMMARY:Рекламний бюджет і цілі на 2028: проєкт
+  — база\, дропи\, Google\, ціль ціни продажу
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 8\nП
+ означки: рішення\nОснова — факт 2027 і кале
+ ндар дропів 2028. Остаточно затверджує Пав
+ ло 25.11.\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d44b2ce3@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Бюджет реклами на грудень: остаточно
+  затвердити з Павлом (на загальній зустр
+ ічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbfa563@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Рекламний бюджет і цілі на 2028: затвер
+ дити з Павлом (на загальній зустрічі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 3\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e967e198@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Старт адвента: вікно 1 · Адвент
@@ -1148,7 +1538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb83df2@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
@@ -1160,7 +1550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d18bca26@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
@@ -1173,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19d0fc69@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY:Дедлайн «доставка до Різдва» у рекла
@@ -1185,8 +1575,38 @@ DESCRIPTION:Позначки: дедлайн доставки\, уточн
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:89bbf113@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Бюджет реклами на січень: погодити —
+  база Meta\, дропи\, подарункові\, Google (на зус
+ трічі з Владом)
+DESCRIPTION:Хто: Настя\, Марія\, Влад\nГодини: 3\nП
+ означки: рішення\nВлад готує цифри з вкла
+ дки «Бюджет» і факт минулого місяця\; Нас
+ тя і Марія погоджують.\nКалендар: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e19ebfb@core-calendar
+DTSTAMP:20261213T163043Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Бюджет реклами на січень: остаточно 
+ затвердити з Павлом (на загальній зустрі
+ чі)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1.5
+ \nПозначки: рішення\nПісля затвердження В
+ лад виставляє бюджети за задачами «Бюдж
+ ет ↑/↓».\nКалендар: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a4ed2688@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
@@ -1198,7 +1618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:284b595f@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
 SUMMARY:Дедлайн «доставка до CNY 2028» у рекламі
@@ -1211,7 +1631,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b6a2b8@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
@@ -1223,7 +1643,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c79cd2e@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Літній колір: узгодити дроп (колір\, р
@@ -1238,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0c9777@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
@@ -1255,7 +1675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81f17977@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:CRO після договору: продовжуємо? KPI — о
@@ -1272,7 +1692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76d23a1a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Email / retention після 3 місяців: продовжуєм
@@ -1289,7 +1709,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5849700a@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SMM-агенція після 3 місяців: продовжує
@@ -1306,7 +1726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:У Medicom: пости SMM на тиждень 01.02–07.02
@@ -1318,7 +1738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Medicom погодив: пости SMM на тиждень 01.02–
@@ -1329,7 +1749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-08m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:У Medicom: пости SMM на тиждень 08.02–14.02
@@ -1341,7 +1761,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-08k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Medicom погодив: пости SMM на тиждень 08.02–
@@ -1352,7 +1772,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-15m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:У Medicom: пости SMM на тиждень 15.02–21.02
@@ -1364,7 +1784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-15k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Medicom погодив: пости SMM на тиждень 15.02–
@@ -1375,7 +1795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-22m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:У Medicom: пости SMM на тиждень 22.02–28.02
@@ -1387,7 +1807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-22k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Medicom погодив: пости SMM на тиждень 22.02–
@@ -1398,7 +1818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:У Medicom: пости SMM на тиждень 01.03–07.03
@@ -1410,7 +1830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Medicom погодив: пости SMM на тиждень 01.03–
@@ -1421,7 +1841,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-08m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:У Medicom: пости SMM на тиждень 08.03–14.03
@@ -1433,7 +1853,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-08k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Medicom погодив: пости SMM на тиждень 08.03–
@@ -1444,7 +1864,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-15m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:У Medicom: пости SMM на тиждень 15.03–21.03
@@ -1456,7 +1876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-15k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Medicom погодив: пости SMM на тиждень 15.03–
@@ -1467,7 +1887,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-22m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:У Medicom: пости SMM на тиждень 22.03–28.03
@@ -1479,7 +1899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-22k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Medicom погодив: пости SMM на тиждень 22.03–
@@ -1490,7 +1910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-29m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:У Medicom: пости SMM на тиждень 29.03–04.04
@@ -1502,7 +1922,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-29k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Medicom погодив: пости SMM на тиждень 29.03–
@@ -1513,7 +1933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-05m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:У Medicom: пости SMM на квітень
@@ -1525,7 +1945,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-05k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Medicom погодив: пости SMM на квітень
@@ -1535,7 +1955,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:У Medicom: пости SMM на травень
@@ -1549,7 +1969,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Medicom погодив: пости SMM на травень
@@ -1559,7 +1979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:У Medicom: пости SMM на червень
@@ -1571,7 +1991,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Medicom погодив: пости SMM на червень
@@ -1581,7 +2001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:У Medicom: пости SMM на липень
@@ -1593,7 +2013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Medicom погодив: пости SMM на липень
@@ -1603,7 +2023,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:У Medicom: пости SMM на серпень
@@ -1615,7 +2035,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Medicom погодив: пости SMM на серпень
@@ -1625,7 +2045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:У Medicom: пости SMM на вересень
@@ -1637,7 +2057,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Medicom погодив: пости SMM на вересень
@@ -1647,7 +2067,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:У Medicom: пости SMM на жовтень
@@ -1659,7 +2079,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Medicom погодив: пости SMM на жовтень
@@ -1669,7 +2089,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:У Medicom: пости SMM на листопад
@@ -1681,7 +2101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Medicom погодив: пости SMM на листопад
@@ -1691,7 +2111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:У Medicom: пости SMM на грудень
@@ -1703,7 +2123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Medicom погодив: пости SMM на грудень
@@ -1713,7 +2133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01m@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:У Medicom: пости SMM на січень
@@ -1727,7 +2147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01k@core-calendar
-DTSTAMP:20261213T161956Z
+DTSTAMP:20261213T163043Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
 SUMMARY:Medicom погодив: пости SMM на січень
