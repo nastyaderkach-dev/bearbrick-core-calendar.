@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:c2824aba@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Бриф Валентина: пара Black + White\, ринки\, 
@@ -20,20 +20,8 @@ DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ef1e4456@core-calendar
-DTSTAMP:20261213T092745Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261218
-SUMMARY:Project Brief «Basquiat» для Medicom — підготуват
- и і надіслати
-DESCRIPTION:Хто: Міна\, Настя\, Марія\nГодини: 1\nК
- алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
- r./#me-maria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:919b80bb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261218
 SUMMARY:Project Brief «Літній колір» для Medicom — під
@@ -46,7 +34,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba9ae36f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261217
 SUMMARY:Сайт: оновити гарантію на 3 роки — ст
@@ -59,24 +47,23 @@ DESCRIPTION:Хто: Марія\, Розробник\nГодини: 1\nТо
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d2bd6019@core-calendar
-DTSTAMP:20261213T092745Z
+UID:890bf111@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
- ідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
- дини: 1\nОдразу після зустрічі Джеймс роб
- ить апрув — так Олег і Джеймс працюють в 
- одному ритмі: Олег здає до вівторка\, апр
- ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс — ідеї\, ТЗ\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nОдразу після зустрічі Джеймс робить ап
+ рув. Олег на зустрічі не буває: здає робо
+ ту до вівторка\, правки отримує після апр
+ уву.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3fc56be7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Netpeak email: доступ Google Postmaster для bearbrick.audi
@@ -87,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd30900@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -100,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:620937ae@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -110,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a379ede@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Пост: день народження бренду (з уже п
@@ -124,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:302d6c41@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Внутрішнє погодження пакета Валенти
@@ -137,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:388b275c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Згода на підписку при оформленні зам
@@ -150,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97d1c80a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -163,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:642feb88@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -173,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3c1218ce@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -182,24 +169,23 @@ DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4adbceed@core-calendar
-DTSTAMP:20261213T092745Z
+UID:db7ce55d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
- ідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
- дини: 1\nОдразу після зустрічі Джеймс роб
- ить апрув — так Олег і Джеймс працюють в 
- одному ритмі: Олег здає до вівторка\, апр
- ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс — ідеї\, ТЗ\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nОдразу після зустрічі Джеймс робить ап
+ рув. Олег на зустрічі не буває: здає робо
+ ту до вівторка\, правки отримує після апр
+ уву.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:672c6c4e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -212,7 +198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4abd463d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -222,7 +208,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e75eb39b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -233,7 +219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1bf34d4@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -246,7 +232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88b8685b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -255,24 +241,23 @@ DESCRIPTION:Хто: Марія\nГодини: 0.5\nКалендар: https:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f5a58729@core-calendar
-DTSTAMP:20261213T092745Z
+UID:cef9496f@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег — ідеї\, ТЗ\, що в роботі\, ф
- ідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
- дини: 1\nОдразу після зустрічі Джеймс роб
- ить апрув — так Олег і Джеймс працюють в 
- одному ритмі: Олег здає до вівторка\, апр
- ув того ж дня.\nКалендар: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс — ідеї\, ТЗ\, що в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nОдразу після зустрічі Джеймс робить ап
+ рув. Олег на зустрічі не буває: здає робо
+ ту до вівторка\, правки отримує після апр
+ уву.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95504c7c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -285,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:07666915@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Відібрати пости на січень з уже пого
@@ -298,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8d197c28@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -308,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f39e93@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -321,7 +306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0026bdf9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -331,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3891f6b8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270109
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -343,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed272aba@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ідеї і референси кампанії дропу → у 
@@ -356,7 +341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:52a44065@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Basq
@@ -369,7 +354,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:59a648ef@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ланцюжки: кошик\, checkout — без знижки
@@ -382,7 +367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e982e9b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:SEO M1: вступна зустріч\, KPI\, ринки\, типи
@@ -397,7 +382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f1ee2281@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270106
 SUMMARY:Доступи для Netpeak SEO: GA4\, Search Console\, GTM\, Bin
@@ -409,7 +394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1700e859@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Механіка пари: бандл чи сторінка з дв
@@ -421,7 +406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8659b554@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Онбординг SMM: зустріч\, бриф\, доступи 
@@ -436,7 +421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ced9c90a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Пост SMM (з уже погоджених матеріалів)
@@ -446,24 +431,24 @@ DESCRIPTION:Хто: Марія\nГодини: 0.5\nПеренесено з
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f60734d6@core-calendar
-DTSTAMP:20261213T092745Z
+UID:ec8c6dff@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7d1b59@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -476,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc402065@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270107
 SUMMARY:Шоуріл Core: бриф — ідеї\, референси\, с
@@ -490,7 +475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9de10d59@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -503,7 +488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c8e0e01@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Погодити контент-план SMM на лютий
@@ -515,7 +500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac138af2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:Вітальна серія з раннім доступом (бе
@@ -529,7 +514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d03be584@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270116
 SUMMARY:Попап і футер-форма: «ранній доступ д
@@ -543,7 +528,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de76f3ec@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:SEO M1: структура (конкуренти\, асортиме
@@ -556,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd1a9ac@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:SEO M1: техзавдання — пагінація\, карта 
@@ -568,24 +553,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:80a760fb@core-calendar
-DTSTAMP:20261213T092745Z
+UID:ad3ea218@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed85e836@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Погодити гіпотези CRO місяця
@@ -596,7 +581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee338691@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -609,7 +594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af39502e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:PDP live + реклама + пост — Валентин
@@ -619,7 +604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64420e92@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -632,7 +617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f9d92f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 SUMMARY:SEO M1: ТЗ на аналітику — узгодити з ком
@@ -644,24 +629,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 0.5\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:afa7082b@core-calendar
-DTSTAMP:20261213T092745Z
+UID:98c91aba@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89bbab12@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -674,7 +659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:67b36c23@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Контент-план email на наступний місяць 
@@ -687,7 +672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60b91c1a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Рішення: закрити Mailchimp до продовженн
@@ -699,7 +684,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2667bc48@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Шоуріл: апрув (Настя\, Марія\, Джеймс) +
@@ -713,7 +698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3781d7d2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -726,7 +711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:933bb6d9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:SEO M1: стратегія на 3 місяці — погодити
@@ -737,24 +722,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:86b50253@core-calendar
-DTSTAMP:20261213T092745Z
+UID:56881c6d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:12508f95@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -766,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc5f8ceb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -779,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c4de847@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270129
 SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
@@ -792,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3578fa1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Email: Валентин (US)
@@ -803,7 +788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:593bc15f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -816,7 +801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73176e4d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -829,7 +814,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e189dbd6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -841,7 +826,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a43d7bb1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:Ланцюжок після покупки + NPS + запит ві
@@ -855,7 +840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:225d8207@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Старт локалізації: мова фази 1 — 繁體
@@ -872,7 +857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92645824@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Levanta: старт — договір і тариф\, цілі (п
@@ -891,7 +876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2888b9b0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270213
 SUMMARY:SEO M2: ТЗ на перелінковку + ТЗ для копір
@@ -903,24 +888,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:af83b59f@core-calendar
-DTSTAMP:20261213T092745Z
+UID:5dc2911a@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7a371942@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -933,7 +918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36d3595a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -946,7 +931,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7d825567@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -959,7 +944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:681786a9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Правові сторінки (умови\, конфіденці
@@ -972,7 +957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:93d58e6a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -985,7 +970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1fbe9e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: гайдлайн для креаторів (що можн
@@ -996,24 +981,24 @@ DESCRIPTION:Хто: Саймон\, Марія\nГодини: 2\nКален
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3dc00b77@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d5faf458@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:51d52222@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Погодити гіпотези CRO місяця
@@ -1024,7 +1009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c2139576@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1037,7 +1022,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a0035619@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Огляд зразка: go / no-go · Basquiat
@@ -1048,7 +1033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:783fc70f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Огляд зразка: go / no-go · Літній колір
@@ -1059,7 +1044,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:894646ea@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1072,7 +1057,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd0fe0e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -1085,7 +1070,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2641badb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Levanta: перші 20–30 креаторів US/HK/SG — мар
@@ -1096,7 +1081,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3498b7b4@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:SEO M2: аудит E-E-A-T\, рекомендації (команд
@@ -1108,24 +1093,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:10f6afa8@core-calendar
-DTSTAMP:20261213T092745Z
+UID:713a08e9@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:00ebcb1d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Звіт по Валентину
@@ -1136,7 +1121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e09c9928@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1149,7 +1134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb00e10@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270222
 SUMMARY:Ідеї і референси кампанії дропу → у 
@@ -1162,7 +1147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff0cca09@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
 SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Лі
@@ -1174,7 +1159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:22e03f1b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1187,7 +1172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:448b52ad@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Контент-план email на наступний місяць 
@@ -1199,24 +1184,24 @@ DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aaa5cb81@core-calendar
-DTSTAMP:20261213T092745Z
+UID:9b6d01b1@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4c885d8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270226
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -1228,7 +1213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8724a9ac@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1241,7 +1226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a9975cc2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -1254,7 +1239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:251450b9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1267,7 +1252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a0c4a6f8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -1280,7 +1265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d152b20@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -1292,7 +1277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5e36ac@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Levanta: запуск програми\, відправка пер
@@ -1303,7 +1288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36c1d238@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Медіа-лист і BuzzStream · Basquiat
@@ -1313,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3fb1dae8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270327
 SUMMARY:SEO M3: пілот посилань до $500 (3–5 погодже
@@ -1325,24 +1310,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d0516041@core-calendar
-DTSTAMP:20261213T092745Z
+UID:f793a6fe@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71e46cf2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1355,7 +1340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8de05bd2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1368,7 +1353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15753f50@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270312
 SUMMARY:Листи дропу: анонс → ранній доступ →
@@ -1379,24 +1364,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fd86418f@core-calendar
-DTSTAMP:20261213T092745Z
+UID:1a132bf1@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a16c300b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Погодити гіпотези CRO місяця
@@ -1407,7 +1392,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3bfab36@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1420,7 +1405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e49e27c6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1433,7 +1418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:809ff088@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270327
 SUMMARY:SEO M3: річна SEO + GEO стратегія з бюджетом
@@ -1445,7 +1430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e366b97@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
@@ -1457,24 +1442,24 @@ DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b1877197@core-calendar
-DTSTAMP:20261213T092745Z
+UID:b19b7b87@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:032a6338@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1487,7 +1472,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c01cf257@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1500,7 +1485,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:142b0a07@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Контент-план email на наступний місяць 
@@ -1513,7 +1498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21fe2057@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270324
 SUMMARY:Levanta: креатори під дроп — бриф\, посил
@@ -1523,24 +1508,24 @@ DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c4931e64@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d503c4b0@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87089f3f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270326
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -1552,7 +1537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8cca4159@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270325
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -1565,7 +1550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88ef71fa@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1578,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:138cc1e4@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Go / no-go: публікація 繁中 29.03
@@ -1589,7 +1574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34e3b419@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270328
 SUMMARY:Прес-кіт · Basquiat
@@ -1599,7 +1584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:decf64ed@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270408
 SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
@@ -1610,7 +1595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1cb0a51c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1623,7 +1608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:08f8faaf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -1636,7 +1621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8b098c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
 SUMMARY:QA 2 сайту\, тест оформлення замовленн
@@ -1648,7 +1633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b520c0bf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -1661,7 +1646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d8380610@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Квартальний перегляд: стратегія\, бю
@@ -1673,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32916e33@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Рішення: продовжувати SEO після пілот
@@ -1684,24 +1669,24 @@ DESCRIPTION:Хто: Настя\, Марія\nГодини: 1\nПознач
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a67a9d85@core-calendar
-DTSTAMP:20261213T092745Z
+UID:08c0190b@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b2ef0e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -1713,7 +1698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e18ddea1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1726,7 +1711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d14a2a8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -1739,7 +1724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92e00a62@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1752,7 +1737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:811a32a9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -1765,7 +1750,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3688aac@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270410
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -1776,24 +1761,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b90198e4@core-calendar
-DTSTAMP:20261213T092745Z
+UID:0b616d16@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d02b7e35@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1806,7 +1791,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aef72f3d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
@@ -1818,7 +1803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5926c158@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1831,7 +1816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:47377a31@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -1843,24 +1828,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7848db0d@core-calendar
-DTSTAMP:20261213T092745Z
+UID:b88f0493@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a2ec4e66@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Погодити гіпотези CRO місяця
@@ -1871,7 +1856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac3f0c7e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1884,7 +1869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80a3021a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ba
@@ -1896,7 +1881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97ae459e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1909,7 +1894,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9dfeb5ba@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Follow-up медіа · Basquiat
@@ -1919,7 +1904,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:83b0af35@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Медіа-лист і BuzzStream · Літній колір
@@ -1928,24 +1913,24 @@ DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:432948f7@core-calendar
-DTSTAMP:20261213T092745Z
+UID:aaa3af09@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825f0689@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Контент-план email на наступний місяць 
@@ -1958,7 +1943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff99927c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -1971,7 +1956,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:388c306f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270424
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -1984,7 +1969,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19c83984@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -1997,7 +1982,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9fd1d347@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270427
 SUMMARY:Листи дропу: анонс → ранній доступ →
@@ -2009,7 +1994,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9eee4ac5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -2021,24 +2006,24 @@ DESCRIPTION:Хто: Настя\, Марія\nГодини: 3\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2235b866@core-calendar
-DTSTAMP:20261213T092745Z
+UID:65989c75@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:06ed28bf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -2050,7 +2035,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a94379bd@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2063,7 +2048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c60b180@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2076,7 +2061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b848dda@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · B
@@ -2088,7 +2073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:55e9aeca@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -2101,7 +2086,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bd0772f5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270504
 SUMMARY:Project Brief «Halloween» для Medicom — підготуват
@@ -2113,7 +2098,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de5ab8c1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270508
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -2124,24 +2109,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:25f03967@core-calendar
-DTSTAMP:20261213T092745Z
+UID:0f8e7931@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1b42934@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2154,7 +2139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25c0259b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -2167,7 +2152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f35947c2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2180,7 +2165,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ec84ed8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270509
 SUMMARY:Levanta: креатори під дроп — бриф\, посил
@@ -2190,24 +2175,24 @@ DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:82311b7a@core-calendar
-DTSTAMP:20261213T092745Z
+UID:ddc35f6b@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae20e74f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Погодити гіпотези CRO місяця
@@ -2218,7 +2203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f72a61da@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:Прес-кіт · Літній колір
@@ -2228,7 +2213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5941c05c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270525
 SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
@@ -2239,7 +2224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e380143@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2252,7 +2237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0213b5ca@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:QA 2 сайту\, тест оформлення замовленн
@@ -2264,7 +2249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce80c15@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -2277,7 +2262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b867a74d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Висновки для наступного дропу · Basquiat
@@ -2288,7 +2273,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e795dfdb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2301,7 +2286,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6fae1e4c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -2312,24 +2297,24 @@ DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d30fe5e4@core-calendar
-DTSTAMP:20261213T092745Z
+UID:045aae48@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:294bca53@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2342,7 +2327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c14a88f3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Контент-план email на наступний місяць 
@@ -2355,7 +2340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1bbdb9ea@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2368,7 +2353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d3f7dd3b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Бриф PDP-сторінки події: структура\, ме
@@ -2380,7 +2365,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0cf955@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Бриф: ринки\, меседж\, KPI · Qixi
@@ -2390,24 +2375,24 @@ DESCRIPTION:Хто: Настя\, Марія\nГодини: 2\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1ccb0589@core-calendar
-DTSTAMP:20261213T092745Z
+UID:3cfa24a3@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:beb2cf21@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -2419,7 +2404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e9f3e53@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
@@ -2431,7 +2416,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfd977e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270606
 SUMMARY:Концепція адвента: ідея\, механіка 24 
@@ -2444,7 +2429,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:202116b8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Медіаплан події: бюджет\, ринки\, ауди
@@ -2456,7 +2441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96b1ee26@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2469,7 +2454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6d3159@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2482,7 +2467,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87270ac3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -2495,7 +2480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:883fb7b3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Levanta: рішення після 3 місяців — масшт
@@ -2508,7 +2493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f628a06@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Внутрішній апрув креативів події · Qi
@@ -2520,24 +2505,24 @@ DESCRIPTION:Хто: Джеймс\, Настя\, Марія\nГодини: 1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27b6e060@core-calendar
-DTSTAMP:20261213T092745Z
+UID:4a60544d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1195ee72@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
@@ -2549,7 +2534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0de66440@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2562,7 +2547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17c3c329@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -2575,7 +2560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a010814@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2588,7 +2573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:385495b5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Концепція адвента: погодити (Настя\, 
@@ -2600,7 +2585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76655cdd@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Follow-up медіа · Літній колір
@@ -2610,7 +2595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1a420869@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -2621,24 +2606,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9eb6edb9@core-calendar
-DTSTAMP:20261213T092745Z
+UID:3dceeb07@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:08b88ba8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2651,7 +2636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b8e41b1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:Project Brief «Перевипуск» для Medicom — підг
@@ -2663,7 +2648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d786ec4e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2676,7 +2661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c13cf47@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Рішення по фазі 2: результати 繁中 і на
@@ -2694,7 +2679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:74e43136@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270619
 SUMMARY:Технічне рішення: сторінка-календар 
@@ -2706,24 +2691,24 @@ DESCRIPTION:Хто: Розробник\, Настя\, Марія\nГоди
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8ab22146@core-calendar
-DTSTAMP:20261213T092745Z
+UID:3d89eb1f@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d4051806@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Погодити гіпотези CRO місяця
@@ -2734,7 +2719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:52e2904e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -2746,7 +2731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d974070a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · 
@@ -2758,7 +2743,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b784a43@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2771,7 +2756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a35f1118@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2783,24 +2768,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a56db567@core-calendar
-DTSTAMP:20261213T092745Z
+UID:aba54571@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30be7ba5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2813,7 +2798,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dbf2ec05@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2826,7 +2811,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1174a7e8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -2839,7 +2824,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:505c25da@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Контент-план email на наступний місяць 
@@ -2852,7 +2837,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:61482bea@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Квартальний перегляд: стратегія\, бю
@@ -2863,24 +2848,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b698bcaf@core-calendar
-DTSTAMP:20261213T092745Z
+UID:b143277d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:584e1830@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -2892,7 +2877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf1dada@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Огляд зразка: go / no-go · Halloween
@@ -2903,7 +2888,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1215a758@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Висновки для наступного дропу · Літн
@@ -2915,7 +2900,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a80a467@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -2928,7 +2913,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7caf9e41@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ЗАПУСК BB1 (продукт — окремий план)
@@ -2939,7 +2924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9fba5788@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -2952,7 +2937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4be028e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -2965,7 +2950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d19c4f36@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270709
 SUMMARY:План контенту 24 вікон · Адвент
@@ -2976,7 +2961,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:946ceb3a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270710
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -2987,24 +2972,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:50eeab99@core-calendar
-DTSTAMP:20261213T092745Z
+UID:90736ab7@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794e9c07@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3017,7 +3002,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:371e62dc@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3030,7 +3015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab888920@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Лист під подію · Qixi
@@ -3040,24 +3025,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8c801c74@core-calendar
-DTSTAMP:20261213T092745Z
+UID:ace047a0@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97d04b0d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Погодити гіпотези CRO місяця
@@ -3068,7 +3053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:271a9372@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3081,7 +3066,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ead14f42@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3094,7 +3079,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db2cc74c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270721
 SUMMARY:Ідеї і референси кампанії дропу → у 
@@ -3107,7 +3092,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:719c3acf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270719
 SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Hall
@@ -3119,7 +3104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb8474d6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:PDP live + реклама + пост · Qixi
@@ -3129,24 +3114,24 @@ DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 1\nКале
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7306bc5d@core-calendar
-DTSTAMP:20261213T092745Z
+UID:f03a6051@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:05c380b6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Контент-план email на наступний місяць 
@@ -3159,7 +3144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ced1f0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3172,7 +3157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1594c0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270817
 SUMMARY:Виробництво контенту 24 вікон: ідеї і 
@@ -3186,7 +3171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba2d646e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3198,24 +3183,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ab08515d@core-calendar
-DTSTAMP:20261213T092745Z
+UID:b2bc2072@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d9d1fe05@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -3227,7 +3212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b565c734@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3240,7 +3225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7d132749@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3253,7 +3238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57716b18@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -3266,7 +3251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fce3789a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270803
 SUMMARY:Project Brief «CNY 2028» для Medicom — підготуват
@@ -3278,7 +3263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:974c8174@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270807
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -3289,24 +3274,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a3d6cddb@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d85366f1@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19ff267e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3319,7 +3304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab091cca@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -3332,7 +3317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8ce14d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3345,7 +3330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e16c0a8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Огляд зразка: go / no-go · Перевипуск
@@ -3355,12 +3340,13 @@ DESCRIPTION:Хто: Міна\, Джеймс\, Настя\, Марія\nГо
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:af315014@core-calendar
-DTSTAMP:20261213T092745Z
+UID:4c99d188@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270813
 SUMMARY:Дизайн адвента: апрув на креативній 
- зустрічі + правки · Адвент
+ зустрічі (Настя\, Марія\, Джеймс) + правки 
+ Олега · Адвент
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
  дини: 1\nДжеймс — у вівторковому апруві\, 
  години окремо не рахуємо.\nКалендар: https://
@@ -3368,24 +3354,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5b73820c@core-calendar
-DTSTAMP:20261213T092745Z
+UID:59d5a046@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:72e04864@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Погодити гіпотези CRO місяця
@@ -3396,7 +3382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ddec459@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3409,7 +3395,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2b33caa2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3422,7 +3408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:12810270@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270814
 SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
@@ -3434,24 +3420,24 @@ DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8a01695f@core-calendar
-DTSTAMP:20261213T092745Z
+UID:0506752c@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f31cbe02@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3464,7 +3450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:da09995d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3477,7 +3463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8dc085b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Контент-план email на наступний місяць 
@@ -3490,7 +3476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c335c22@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270822
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -3502,24 +3488,24 @@ DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 2\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:56bf95e7@core-calendar
-DTSTAMP:20261213T092745Z
+UID:2e2b19e4@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dca20aad@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270827
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -3531,7 +3517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0206c902@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -3544,7 +3530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:669e65b0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3557,7 +3543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53703bb6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270830
 SUMMARY:Ідеї і референси кампанії дропу → у 
@@ -3570,7 +3556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4066f9f7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270828
 SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · Пе
@@ -3582,7 +3568,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:00f736a5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3595,7 +3581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d34b97c3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -3608,7 +3594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc01661@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -3620,24 +3606,24 @@ DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:807313bc@core-calendar
-DTSTAMP:20261213T092745Z
+UID:216e972f@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc3d4749@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3650,7 +3636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc54f34f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -3663,7 +3649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:181782bd@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3676,7 +3662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8777862@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270911
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -3687,24 +3673,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7c475c73@core-calendar
-DTSTAMP:20261213T092745Z
+UID:7034099d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adc4648a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3717,7 +3703,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3c499f53@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -3730,7 +3716,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fbc4aa54@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3742,24 +3728,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4121a8b1@core-calendar
-DTSTAMP:20261213T092745Z
+UID:dc85c9fa@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ba75295@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Погодити гіпотези CRO місяця
@@ -3770,7 +3756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6949bb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:Медіа-лист і BuzzStream · Halloween
@@ -3780,7 +3766,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7b3368f7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3793,7 +3779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:908c44af@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3806,7 +3792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7851768c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Контент-план email на наступний місяць 
@@ -3819,7 +3805,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c3fffbc@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270922
 SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
@@ -3831,24 +3817,24 @@ DESCRIPTION:Хто: Марія\, Настя\nГодини: 2\nКаленд
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:43915ba4@core-calendar
-DTSTAMP:20261213T092745Z
+UID:4d54bf33@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4376fb8c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270925
 SUMMARY:Листи дропу: анонс → ранній доступ →
@@ -3860,7 +3846,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:005c0fce@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3873,7 +3859,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7b9a9b52@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3886,7 +3872,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed07a282@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Огляд зразка: go / no-go · CNY 2028
@@ -3897,7 +3883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5a824a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Квартальний перегляд: стратегія\, бю
@@ -3908,24 +3894,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:df72bed9@core-calendar
-DTSTAMP:20261213T092745Z
+UID:069ba078@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:46de8e2a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271001
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -3937,7 +3923,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6bdb68@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270930
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -3950,7 +3936,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13c8dcd8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -3963,7 +3949,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53159f3a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -3976,7 +3962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26366a30@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -3989,7 +3975,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d57f4c59@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -4002,7 +3988,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ed3e7b6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271009
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -4013,24 +3999,24 @@ DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:984ba76a@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d36d63fc@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9969706a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271007
 SUMMARY:Levanta: креатори під дроп — бриф\, посил
@@ -4041,7 +4027,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6abb1abe@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4054,7 +4040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:676a7db5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -4067,7 +4053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53a6c46f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4080,7 +4066,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32c9ebc3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:Прес-кіт · Halloween
@@ -4090,7 +4076,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9369c371@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271022
 SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
@@ -4101,7 +4087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71854052@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271010
 SUMMARY:QA 2 сайту\, тест оформлення замовленн
@@ -4113,7 +4099,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6bdce999@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -4125,24 +4111,24 @@ DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cdcc13fd@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d345df9a@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ce19ab81@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Погодити гіпотези CRO місяця
@@ -4153,7 +4139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6d1df99@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4166,7 +4152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:460c00a5@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -4178,7 +4164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23735479@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271019
 SUMMARY:Ідеї і референси кампанії дропу → у 
@@ -4191,7 +4177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed0ba4e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271017
 SUMMARY:Цілі дропу\, KPI\, бюджет\, таймлайн · CNY 
@@ -4203,7 +4189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2fae0a3d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4216,7 +4202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acc832a7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -4228,24 +4214,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b76a2680@core-calendar
-DTSTAMP:20261213T092745Z
+UID:d5f6d62d@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:27a21356@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4258,7 +4244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fc49eef3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Контент-план email на наступний місяць 
@@ -4271,7 +4257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26a4e4ea@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4284,7 +4270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a9d1b2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
@@ -4296,7 +4282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed63d16@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:Медіаплан адвента: окремий бюджет на
@@ -4310,7 +4296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b937ba29@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271025
 SUMMARY:Медіа-лист і BuzzStream · Перевипуск
@@ -4319,24 +4305,24 @@ DESCRIPTION:Хто: Марія\nГодини: 6\nКалендар: https://
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:62e5758b@core-calendar
-DTSTAMP:20261213T092745Z
+UID:0c5384f0@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:faacb378@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -4348,7 +4334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:169be08c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4361,7 +4347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cfb9a9fd@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4374,7 +4360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:62baef06@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -4387,7 +4373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb66ab6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
@@ -4399,7 +4385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad08f0d0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271102
 SUMMARY:Листи дропу: анонс → ранній доступ →
@@ -4411,7 +4397,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2692b55e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271106
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -4423,7 +4409,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b93d6b7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Follow-up медіа · Halloween
@@ -4433,7 +4419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fc1f272@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271104
 SUMMARY:QA адвента\, тест на телефоні · Адвент
@@ -4443,24 +4429,24 @@ DESCRIPTION:Хто: Розробник\, Марія\nГодини: 2\nКа
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b679d658@core-calendar
-DTSTAMP:20261213T092745Z
+UID:3bc4e0b5@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7fb6e06a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4473,7 +4459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23137bd7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -4486,7 +4472,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b9fcbe0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4498,24 +4484,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:755fe91f@core-calendar
-DTSTAMP:20261213T092745Z
+UID:aa41a267@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:719f3a0d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Погодити гіпотези CRO місяця
@@ -4526,7 +4512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e36b7903@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4539,7 +4525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e438e850@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271111
 SUMMARY:Бриф PDP-сторінки дропу: структура\, кл
@@ -4552,7 +4538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ee97f7@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4565,7 +4551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc71a6c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271114
 SUMMARY:Levanta: креатори під дроп — бриф\, посил
@@ -4576,7 +4562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d10b632@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · H
@@ -4588,7 +4574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2f76e83e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271116
 SUMMARY:QA реклами адвента + апрув старту · Ад
@@ -4599,24 +4585,24 @@ DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:720291b6@core-calendar
-DTSTAMP:20261213T092745Z
+UID:dc57f924@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18d8af89@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271119
 SUMMARY:Прес-кіт · Перевипуск
@@ -4626,7 +4612,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32dede5f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271130
 SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
@@ -4637,7 +4623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a573b40@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4650,7 +4636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842e1985@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
 SUMMARY:QA 2 сайту\, тест оформлення замовленн
@@ -4662,7 +4648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0f833f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Тизер адвента: пост + лист · Адвент
@@ -4672,7 +4658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a7baa77@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:Медіаплан дропу: бюджет по етапах (wait
@@ -4685,7 +4671,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dacff5e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4698,7 +4684,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e6b8690b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -4710,7 +4696,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:16d8ad16@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:Бриф на рекламні креативи дропу: waitlis
@@ -4723,7 +4709,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e55594c1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271123
 SUMMARY:Контент-план email на наступний місяць 
@@ -4735,24 +4721,24 @@ DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f3909f08@core-calendar
-DTSTAMP:20261213T092745Z
+UID:e17758ab@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa426b76@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -4764,7 +4750,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6a51c22c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4777,7 +4763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:63eb0fd6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4790,7 +4776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc8ff4cf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -4803,7 +4789,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bf754f92@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:Висновки для наступного дропу · Hallowee
@@ -4815,7 +4801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee3f52e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -4827,24 +4813,24 @@ DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 2\nКа
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:41ff9410@core-calendar
-DTSTAMP:20261213T092745Z
+UID:08ec61f3@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7580a88@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
@@ -4856,7 +4842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:603628a9@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4869,7 +4855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e967e198@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Старт адвента: вікно 1 · Адвент
@@ -4879,7 +4865,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9f63148b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Лист «Адвент відкрито» — підписника
@@ -4893,7 +4879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:da6f0762@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -4906,7 +4892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:45723476@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4919,7 +4905,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cfcb16ad@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271211
 SUMMARY:Netpeak CRO: гіпотези місяця + дизайн
@@ -4931,7 +4917,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbf3ed46@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Внутрішній апрув рекламних креативі
@@ -4943,24 +4929,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c03bf733@core-calendar
-DTSTAMP:20261213T092745Z
+UID:8b29a197@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb83df2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
@@ -4972,7 +4958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa425b30@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -4985,7 +4971,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53ac1d44@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -4998,7 +4984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c11110b3@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:Follow-up медіа · Перевипуск
@@ -5008,7 +4994,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:72946841@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271213
 SUMMARY:Медіа-лист і BuzzStream · CNY 2028
@@ -5018,7 +5004,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5e7b5bf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Квартальний перегляд: стратегія\, бю
@@ -5029,24 +5015,24 @@ DESCRIPTION:Хто: Настя\, Марія\, Міна\nГодини: 2\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d6ee8247@core-calendar
-DTSTAMP:20261213T092745Z
+UID:41350351@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b09273bc@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Погодити гіпотези CRO місяця
@@ -5057,7 +5043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b720c5dd@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5070,7 +5056,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb93cb29@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Пост: день народження бренду
@@ -5081,7 +5067,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3cff3628@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5094,7 +5080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:55de2562@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271221
 SUMMARY:Листи дропу: анонс → ранній доступ →
@@ -5106,7 +5092,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6cdeb6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271221
 SUMMARY:Контент-план email на наступний місяць 
@@ -5118,24 +5104,24 @@ DESCRIPTION:Хто: Настя\, Netpeak\, Марія\nГодини: 1\nН
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5a896121@core-calendar
-DTSTAMP:20261213T092745Z
+UID:8192d9d0@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e950ace8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · 
@@ -5147,7 +5133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8305d476@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5160,7 +5146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e2653e99@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5172,24 +5158,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3d16892b@core-calendar
-DTSTAMP:20261213T092745Z
+UID:c4999e5e@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:803e8a95@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271231
 SUMMARY:Netpeak перевіряє впровадження + звіт CRO
@@ -5201,7 +5187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a3f38bb@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5214,7 +5200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5741432@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5227,7 +5213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:202b3a8a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -5240,7 +5226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f55fad@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280102
 SUMMARY:Levanta: креатори під дроп — бриф\, посил
@@ -5250,24 +5236,24 @@ DESCRIPTION:Хто: Марія\nГодини: 2\nКалендар: https://
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4344cc6c@core-calendar
-DTSTAMP:20261213T092745Z
+UID:5a7cef9a@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8119533b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Висновки для наступного дропу · Пере
@@ -5279,7 +5265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c90ae6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Звіт по адвенту: переходи\, ціна клік
@@ -5292,7 +5278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c857a3e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5305,7 +5291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38dbff5d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280105
 DTEND;VALUE=DATE:20280108
 SUMMARY:Прес-кіт · CNY 2028
@@ -5315,7 +5301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:67878667@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280105
 DTEND;VALUE=DATE:20280119
 SUMMARY:Сидинг: прес-кіти медіа і креаторам ·
@@ -5326,7 +5312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adbf7591@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280105
 DTEND;VALUE=DATE:20280107
 SUMMARY:QA 2 сайту\, тест оформлення замовленн
@@ -5338,7 +5324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9462b21a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280106
 DTEND;VALUE=DATE:20280107
 SUMMARY:Levanta: звіт місяця — продажі через кре
@@ -5351,7 +5337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2d0f4f@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280106
 DTEND;VALUE=DATE:20280107
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5364,7 +5350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:94c08174@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280110
 DTEND;VALUE=DATE:20280111
 SUMMARY:QA реклами дропу + апрув старту waitlist-к
@@ -5375,24 +5361,24 @@ DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 1\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:765a3283@core-calendar
-DTSTAMP:20261213T092745Z
+UID:0a456c0c@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a2f311b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5405,7 +5391,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:684d34c8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280113
 DTEND;VALUE=DATE:20280114
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5417,24 +5403,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4a5ba4be@core-calendar
-DTSTAMP:20261213T092745Z
+UID:3a567230@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280119
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d661027@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280119
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5447,7 +5433,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3f52d71@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
 SUMMARY:Reveal: пост + лист 2 + розсилка медіа під 
@@ -5459,7 +5445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a47888@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280120
 DTEND;VALUE=DATE:20280121
 SUMMARY:Контент-план email на наступний місяць 
@@ -5472,7 +5458,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e78df86d@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280120
 DTEND;VALUE=DATE:20280121
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5484,24 +5470,24 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 1\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fada3f11@core-calendar
-DTSTAMP:20261213T092745Z
+UID:e67a2422@core-calendar
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
- \, Джеймс\, Олег (SMM — за потреби) — ідеї\, Т
- З\, що в роботі\, фідбек
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\, SMM
- \nГодини: 1\nОдразу після зустрічі Джеймс 
- робить апрув — так Олег і Джеймс працюют
- ь в одному ритмі: Олег здає до вівторка\, 
- апрув того ж дня.\nКалендар: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./#me-maria
+ \, Джеймс (SMM — за потреби) — ідеї\, ТЗ\, що 
+ в роботі\, фідбек
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, SMM\nГоди
+ ни: 1\nОдразу після зустрічі Джеймс робит
+ ь апрув. Олег на зустрічі не буває: здає р
+ оботу до вівторка\, правки отримує після 
+ апруву.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7d904418@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:Зустріч Влад × Настя × Марія: реклама
@@ -5514,7 +5500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b6a2b8@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
@@ -5526,7 +5512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d78884bf@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280127
 DTEND;VALUE=DATE:20280128
 SUMMARY:Загальна маркетингова зустріч 1 год: 
@@ -5539,7 +5525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:998b33c6@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280127
 DTEND;VALUE=DATE:20280128
 SUMMARY:Зустріч з Netpeak: результати місяця (CRO\,
@@ -5552,7 +5538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb60989c@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:Follow-up медіа · CNY 2028
@@ -5562,7 +5548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c64ba80@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280209
 DTEND;VALUE=DATE:20280210
 SUMMARY:Звіт по дропу: продажі\, канали\, ROAS · C
@@ -5574,7 +5560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed0bf4e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
 SUMMARY:Висновки для наступного дропу · CNY 2028
@@ -5585,22 +5571,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c79cd2e@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Літній колір: узгодити дроп (колір\, р
  инки\, дата 01.06) — на креативній зустрічі
-DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nГо
- дини: 1\nПозначки: рішення\nРішення потріб
- не до брифу: Project Brief для Medicom — 16–17.12\, від
- правка — пт 18.12 (до закриття Medicom на Новий
-  рік).\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
- -core-calendar./#me-maria
+DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nГодини: 1
+ \nПозначки: рішення\nРішення потрібне до 
+ брифу: Project Brief для Medicom — 16–17.12\, відправк
+ а — пт 18.12 (до закриття Medicom на Новий рік).\
+ nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cale
+ ndar./#me-maria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Бриф на лютий: Core\, дропи\, SMM\, розсилк
@@ -5618,7 +5604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Апрув дизайну розсилок на лютий і пр
@@ -5632,7 +5618,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Email Core 1 (лютий)
@@ -5647,7 +5633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Email Core 2 (лютий)
@@ -5660,7 +5646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Email Core 3 (лютий)
@@ -5673,7 +5659,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Бриф на березень: Core\, дропи\, SMM\, розс
@@ -5691,7 +5677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Апрув дизайну розсилок на березень і
@@ -5705,7 +5691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Email Core 1 (березень)
@@ -5717,7 +5703,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Email Core 2 (березень)
@@ -5727,7 +5713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Email Core 3 (березень)
@@ -5737,7 +5723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Бриф на квітень: Core\, дропи\, SMM\, розси
@@ -5755,7 +5741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Апрув дизайну розсилок на квітень і 
@@ -5769,7 +5755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Email Core 1 (квітень)
@@ -5781,7 +5767,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Email Core 2 (квітень)
@@ -5795,7 +5781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Бриф на травень: Core\, дропи\, SMM\, розси
@@ -5813,7 +5799,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Апрув дизайну розсилок на травень і 
@@ -5827,7 +5813,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Email Core 1 (травень)
@@ -5837,7 +5823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Email Core 2 (травень)
@@ -5847,7 +5833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Email Core 3 (травень)
@@ -5859,7 +5845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Бриф на червень: Core\, дропи\, SMM\, розси
@@ -5877,7 +5863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Апрув дизайну розсилок на червень і 
@@ -5891,7 +5877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Email Core 1 (червень)
@@ -5905,7 +5891,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Email Core 2 (червень)
@@ -5919,7 +5905,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Бриф на липень: Core\, дропи\, SMM\, розсил
@@ -5937,7 +5923,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Апрув дизайну розсилок на липень і п
@@ -5951,7 +5937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Email Core 1 (липень)
@@ -5961,7 +5947,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:Email Core 2 (липень)
@@ -5973,7 +5959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Email Core 3 (липень)
@@ -5983,7 +5969,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Бриф на серпень: Core\, дропи\, SMM\, розси
@@ -6001,7 +5987,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Апрув дизайну розсилок на серпень і 
@@ -6015,7 +6001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Email Core 1 (серпень)
@@ -6025,7 +6011,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Email Core 2 (серпень)
@@ -6035,7 +6021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:Email Core 3 (серпень)
@@ -6045,7 +6031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Бриф на вересень: Core\, дропи\, SMM\, розс
@@ -6063,7 +6049,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Апрув дизайну розсилок на вересень і
@@ -6077,7 +6063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Email Core 1 (вересень)
@@ -6087,7 +6073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Email Core 2 (вересень)
@@ -6099,7 +6085,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Email Core 3 (вересень)
@@ -6109,7 +6095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Бриф на жовтень: Core\, дропи\, SMM\, розси
@@ -6127,7 +6113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Апрув дизайну розсилок на жовтень і 
@@ -6141,7 +6127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Email Core 1 (жовтень)
@@ -6153,7 +6139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
 SUMMARY:Email Core 2 (жовтень)
@@ -6165,7 +6151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Бриф на листопад: Core\, дропи\, SMM\, розс
@@ -6183,7 +6169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Апрув дизайну розсилок на листопад і
@@ -6197,7 +6183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:Email Core 1 (листопад)
@@ -6209,7 +6195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Email Core 2 (листопад)
@@ -6219,7 +6205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-e2@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Email Core 3 (листопад)
@@ -6229,7 +6215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Бриф на грудень: Core\, дропи\, SMM\, розси
@@ -6248,7 +6234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 SUMMARY:Апрув дизайну розсилок на грудень і 
@@ -6262,7 +6248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:Email Core 1 (грудень)
@@ -6276,7 +6262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271221
 SUMMARY:Email Core 2 (грудень)
@@ -6290,7 +6276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-b@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:Бриф на січень: Core\, дропи\, SMM\, розсил
@@ -6308,7 +6294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-ga@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Апрув дизайну розсилок на січень і п
@@ -6322,7 +6308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-e0@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280106
 DTEND;VALUE=DATE:20280107
 SUMMARY:Email Core 1 (січень)
@@ -6334,7 +6320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-e1@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
 SUMMARY:Email Core 2 (січень)
@@ -6346,7 +6332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Погодити візуали 12 постів SMM на лютий
@@ -6357,7 +6343,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Погодити візуали 12 постів SMM на берез
@@ -6369,7 +6355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Погодити візуали 12 постів SMM на квіте
@@ -6381,7 +6367,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Погодити візуали 12 постів SMM на траве
@@ -6393,7 +6379,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Погодити візуали 12 постів SMM на черве
@@ -6405,7 +6391,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Погодити візуали 12 постів SMM на липен
@@ -6417,7 +6403,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Погодити візуали 12 постів SMM на серпе
@@ -6429,7 +6415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Погодити візуали 12 постів SMM на верес
@@ -6441,7 +6427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Погодити візуали 12 постів SMM на жовте
@@ -6453,7 +6439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Погодити візуали 12 постів SMM на листо
@@ -6465,7 +6451,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Погодити візуали 12 постів SMM на груде
@@ -6477,7 +6463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01a@core-calendar
-DTSTAMP:20261213T092745Z
+DTSTAMP:20261213T093123Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Погодити візуали 12 постів SMM на січен
