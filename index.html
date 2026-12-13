@@ -261,11 +261,20 @@ function buildCycle(){
     D.tasks.push({id:'cyc-'+key+'-a',cyc:1,d:ISOd(am),e:ISOd(am+4*DAY),t:`Олег: адаптація контенту під рекламу — пачка на ${nm}`,s:'crea',o:['Олег'],h:{'Олег':32},L:'',n:amNote+'4:5 + 9:16, Core Black, без знижок і «toy». Рекламні креативи Core — без Medicom.',f:['booked'].concat(am<=at?['seq']:[]),k:'task'});
     T('o',ao,`Апрув пачки реклами на ${nm}`,'crea',['Настя','Джеймс'],{'Настя':2,'Джеймс':0},'У четвер — на креативній зустрічі, апрув Джеймса одразу після. Правки — за 1–2 дні, далі Влад завантажує до 1-го числа.',['booked'].concat(ao<=am+4*DAY?['seq']:[]));
     T('u',wkday(S-3*DAY),`Влад: завантажити пачку реклами на ${nm} і розкласти ротацію по тижнях`,'meta',['Влад'],{'Влад':3},'',['booked']);
-    em.forEach((off,i)=>{const feb=m==='2027-02-01';let d=S+off*DAY,note='';
-      const g=(new Date(d).getUTCDay()+6)%7;if(g>4){d+=(7-g)*DAY;note='Вихідний → понеділок. '}
-      const L=D.launches.find(l=>l.t0&&!l.grey&&l.type!=='sep'&&Math.abs(d-P(l.t0))<=7*DAY);
-      if(L){const nd=P(L.t0)+8*DAY;const gg=(new Date(nd).getUTCDay()+6)%7;const nd2=gg>4?nd+(7-gg)*DAY:nd;note+=`Тиждень запуску «${L.short}» — перенесено з ${fmt(d)}, щоб не більше 3 листів на тиждень. `;d=nd2}
-      T('e'+i,d,`Email Core ${i+1} (${nm})`,'email',['Марія','Netpeak'],{'Марія':0.5},note+(feb?D.cycle.febnote:''),feb?['tbd']:[])});
+    {const greyL=new Set(D.launches.filter(l=>l.grey).map(l=>l.id));const wd=x=>(new Date(x).getUTCDay()+6)%7;
+     const used=D.tasks.filter(t=>t.s==='email'&&!t.cyc&&!greyL.has(t.L)&&/Ранній доступ|нагадування \(лист\)|^Лист «|^Лист під подію/.test(t.t)).map(t=>P(t.d));
+     const LS=D.launches.filter(l=>l.t0&&!l.grey&&l.type!=='sep'&&l.type!=='adv'&&l.type!=='pdp');
+     const busyM=D.launches.some(l=>l.t0&&!l.grey&&(l.type==='full'||l.type==='adv')&&l.t0.slice(0,7)===m.slice(0,7));
+     const nxt=new Date(S);nxt.setUTCMonth(nxt.getUTCMonth()+1);const ME=nxt.getTime()-DAY;
+     const ok=x=>wd(x)<5&&x>=S&&x<=ME&&!(x>=P(m.slice(0,4)+'-12-24')&&x<=P(m.slice(0,4)+'-12-31'))&&!used.some(u=>Math.abs(u-x)<3*DAY)&&!LS.some(l=>Math.abs(x-P(l.t0))<=4*DAY);
+     let sent=0;em.forEach((off,i)=>{const feb=m==='2027-02-01';const d0=S+off*DAY;let d=null;
+      if(busyM&&sent>=2)return;
+      for(let k=0;k<=14&&d===null;k++){if(ok(d0+k*DAY))d=d0+k*DAY;else if(k&&ok(d0-k*DAY))d=d0-k*DAY}
+      if(d===null)return;
+      let note=d!==d0?`Зсунуто з ${fmt(d0)}: не поспіль з іншими листами, не в ±4 дні від запуску дропу. `:'';
+      if(busyM)note+='Місяць запуску: 2 листи Core замість 3 — решту несуть листи дропу (ліміт частоти). ';
+      used.push(d);sent++;
+      T('e'+i,d,`Email Core ${i+1} (${nm})`,'email',['Марія','Netpeak'],{'Марія':0.5},note+(feb?D.cycle.febnote:''),feb?['tbd']:[])})}
   }
 }
 
@@ -324,7 +333,8 @@ function budDays(){
     if(l.type==='full'||l.type==='sep'){const wd=Math.max(3,+BUD.waitDays||10);over.push({n:`${l.short}: збір waitlist (T−${wd}…T−1)`,k:'drop',a:t0-wd*DAY,b:t0-DAY,v:+BUD.waitlist,L:l.id});
       over.push({n:`${l.short}: запуск (T0…T+6), кампанії на кошик і ретаргет waitlist`,k:'drop',a:t0,b:t0+6*DAY,v:+BUD.launchAdd,L:l.id});
       over.push({n:`${l.short}: ретаргет дропу (T+7…T+20)`,k:'drop',a:t0+7*DAY,b:t0+20*DAY,v:+BUD.rtDrop,L:l.id})}
-    else if(l.type==='pdp'){const ev=l.ev?P(l.ev):t0+21*DAY;over.push({n:`${l.short}: кампанія до свята`,k:'drop',a:t0,b:ev-DAY,v:l.id==='qixi'?100:150,L:l.id})}
+    else if(l.type==='pdp'){const ev=l.ev?P(l.ev):t0+21*DAY;let dl=ev-7*DAY;const gw=(new Date(dl).getUTCDay()+6)%7;if(gw>4)dl-=(gw-4)*DAY;
+      over.push({n:`${l.short}: кампанія до свята (до дедлайну доставки ${fmt(dl)})`,k:'drop',a:t0,b:dl,v:l.id==='qixi'?100:150,L:l.id})}
     else if(l.type==='adv'){over.push({n:`${l.short}: трафік на сторінку адвента, 24 дні (окремий бюджет)`,k:'adv',a:t0,b:t0+23*DAY,v:+BUD.advDay,L:l.id})}}
   for(let d=S;d<=E;d+=DAY){const dt=new Date(d);const key=dt.getUTCFullYear()+'-'+String(dt.getUTCMonth()+1).padStart(2,'0');
     let base=+BUD.base[key]||0;
@@ -340,8 +350,10 @@ function buildBudget(){
   const {days,over}=budDays();
   const T=(id,d,t,n,f,L)=>{const g=(new Date(d).getUTCDay()+6)%7;if(g>4){n=`Зміна на ${fmt(d)} (${g===5?'сб':'нд'}) — запланувати в Ads Manager у п'ятницю. `+(n||'');d-=(g-4)*DAY}D.tasks.push({id:'bud-'+id,budc:1,d:ISOd(d),e:ISOd(d),t,s:'bud',o:['Влад'],h:{'Влад':0.5},L:L||'',n:n||'',f:f||['est'],k:'task'})};
   over.forEach((o,i)=>{if(o.b<P(D.start))return;const v='+'+o.v;
-    T('o'+i+'a',Math.max(o.a,P(D.start)),`Бюджет ↑ ${v} $/день: ${o.n}`,`До ${fmt(o.b)}${o.mk?' · '+o.mk:''}. Піднімати кроками до +20–30% раз на 2–3 дні, якщо покупка ≤ $${BUD.target}; якщо 7 днів дорожче $${BUD.breakeven} — урізати.`,['est','budget'],o.L);
-    T('o'+i+'b',o.b+DAY,`Бюджет ↓: завершити «${o.n}»`,'Повернути до базового, переможні креативи перенести в Core.',['est','budget'],o.L)});
+    if(!/вже йде/.test(o.n))T('o'+i+'a',Math.max(o.a,P(D.start)),`Бюджет ↑ ${v} $/день: ${o.n}`,`До ${fmt(o.b)}${o.mk?' · '+o.mk:''}. Піднімати кроками до +20–30% раз на 2–3 дні, якщо покупка ≤ $${BUD.target}; якщо 7 днів дорожче $${BUD.breakeven} — урізати.`,['est','budget'],o.L);
+    const gb=(new Date(o.b).getUTCDay()+6)%7;
+    if(gb>4)T('o'+i+'b',o.b-(gb-4)*DAY,`Бюджет ↓: запланувати завершення «${o.n}» на кінець ${fmt(o.b)}`,`Останній день — ${fmt(o.b)} (${gb===5?'сб':'нд'}): поставити розклад в Ads Manager у п'ятницю. Далі — до базового, переможні креативи перенести в Core.`,['est','budget'],o.L);
+    else T('o'+i+'b',o.b+DAY,`Бюджет ↓: завершити «${o.n}»`,'Повернути до базового, переможні креативи перенести в Core.',['est','budget'],o.L)});
   const ks=Object.keys(BUD.base).sort();for(let i=1;i<ks.length;i++){const a=+BUD.base[ks[i-1]],b=+BUD.base[ks[i]];if(Math.abs(a-b)>=20){const d=P(ks[i]+'-01');if(d>=P(D.start)&&d<=P(D.end))T('m'+ks[i],d,`Базовий бюджет Meta: $${a} → $${b}/день`,b>a?`Лише якщо за останні 7 днів покупка ≤ $${BUD.target} і ROAS ≥ 3. Інакше лишаємо $${a}.`:'Сезонне зниження.',['est','budget'])}}
   T('g0',P('2026-12-15'),`Google Ads: старт $${BUD.google}/день (пошук: бренд + Core)`,'Припущення для прогнозу — уточнити з Владом.',['est','budget','tbd']);
 }
@@ -721,8 +733,8 @@ function subBlock(me){const sl=SLUG[me];if(!sl)return '';
   return `<details class="mo2" style="margin:0 0 16px"><summary>Мої задачі в Google / Outlook / Apple Calendar</summary><p class="note" style="margin:8px 0">Підписка оновлюється сама (календарі перечитують її раз на кілька годин). Задачі — події на весь день, з описом і посиланням сюди. Якщо кнопка не відкриває календар: скопіюйте адресу і додайте «Календар за URL».</p><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}</tbody></table></div></details>`}
 
 // ---------- team communication ----------
-const CHG_V='2026-12-13a';
-const CHANGES=[['13.12.2026',['Адвент: концепція (Марія, Джеймс, Настя) з травня, дизайн (Джеймс і Олег), програмування за дизайном; окремий бюджет на трафік у вкладці «Бюджет» ($80/день, можна змінити).']],['12.12.2026',['Угорі — цілі 2027 зі шкалою прогресу (пропозиція з прогнозу, затвердити).','Ринки дропів: US, HK, TH; SG — під питанням.','Перевипуск — 07.12, щоб встигнути з доставкою до Різдва.','У «Мій план» — підписка на свої задачі в Google, Outlook і Apple Calendar.','Статуси і коментарі до задач для всієї команди — у версії на GitHub, після підключення спільної таблиці.','Настя і Марія — у задачах Netpeak, де потрібні погодження і правки (CRO, SEO, email, щомісячна зустріч).','Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
+const CHG_V='2026-12-13b';
+const CHANGES=[['13.12.2026',['Адвент: концепція (Марія, Джеймс, Настя) з травня, дизайн (Джеймс і Олег), програмування за дизайном; окремий бюджет на трафік у вкладці «Бюджет» ($80/день, можна змінити).','Адвент: лист «Адвент відкрито» 01.12; вікно 7 — перевипуск (того ж дня); звіт по адвенту — 04.01.2028.','Цілі вгорі рахуються з вкладки «Бюджет» автоматично; біля ціни покупки і ROAS — прогноз.','Бюджет Валентина і Qixi закінчується в день дедлайну доставки, а не перед святом.','Розсилки Core: не поспіль із листами дропу, у місяці запуску — 2 замість 3.','Різдво 2026: вимкнення «до Різдва» в рекламі налаштовуємо в п’ятницю 18.12 на кінець неділі 20.12.']],['12.12.2026',['Угорі — цілі 2027 зі шкалою прогресу (пропозиція з прогнозу, затвердити).','Ринки дропів: US, HK, TH; SG — під питанням.','Перевипуск — 07.12, щоб встигнути з доставкою до Різдва.','У «Мій план» — підписка на свої задачі в Google, Outlook і Apple Calendar.','Статуси і коментарі до задач для всієї команди — у версії на GitHub, після підключення спільної таблиці.','Настя і Марія — у задачах Netpeak, де потрібні погодження і правки (CRO, SEO, email, щомісячна зустріч).','Локалізація 繁中 — з лютого, сайт китайською з 29.03.','Джеймс: арт-дирекшн брифу раз на місяць, дизайн дропів разом з Олегом, апрув 2 год щочетверга.','Щовівторка — зустріч Влад × Настя × Марія; щочетверга — креативна зустріч (Настя, Марія, Джеймс, Олег, SMM за потреби).','Олег лише адаптує за ТЗ: щотижня до січня, з лютого — місячна пачка.','Пости дропів: прогрів, під час і після; шоуріл у січні, реклама на engagement з 08.02.','Дедлайни «доставка до свята» в рекламі — ≈ за тиждень до свята (уточнити з Юлею).','Levanta — з лютого; завантаження в Excel; вкладка «Потребує уточнення».']]];
 // ---------- goals 2027 ----------
 // fact: update weekly from Shopify / Meta (Claude does it on request); plan: monthly forecast from the budget tab
 const GOALS_UPD='';  // date of the last fact update, e.g. '18.01.2027'
@@ -736,7 +748,12 @@ const GOALS=[
  {n:'Виручка магазину, усі канали',t:null,f:0,u:'$',k:'sum',st:'уточнити'},
  {n:'Waitlist на дроп',t:null,f:null,u:'',k:'min',st:'уточнити'},
  {n:'Конверсія waitlist → покупка',t:null,f:null,u:'%',k:'min',st:'уточнити'}];
-function renderGoals(){const el=$('#goals');if(!el)return;
+function budMonthly(){const {days}=budDays();const M={};for(const x of days){const m=M[x.key]=M[x.key]||{base:0,drop:0,gift:0,adv:0,g:0};m.base+=x.base;m.drop+=x.drop;m.gift+=x.gift;m.adv+=x.adv;m.g+=x.g}
+  return Object.entries(M).map(([k,m])=>{const ob=m.base/CPAm(k,BUD.cpaBase),od=m.drop/CPAm(k,BUD.cpaDrop),og=m.gift/CPAm(k,BUD.cpaGift),oG=m.g/BUD.cpaG;return {k,tot:m.base+m.drop+m.gift+m.adv+m.g,ord:ob+od+og+oG,rev:(ob+og+oG)*BUD.aov+od*BUD.aovDrop}})}
+function syncGoals(){try{const r=budMonthly().filter(x=>x.k.startsWith('2027-'));if(r.length!==12)return;
+  const rev=r.map(x=>Math.round(x.rev)),pur=r.map(x=>Math.round(x.ord));const tot=r.reduce((a,x)=>a+x.tot,0),R=rev.reduce((a,b)=>a+b,0),N=pur.reduce((a,b)=>a+b,0);
+  GOALS[0].plan=rev;GOALS[0].t=Math.round(R/1000)*1000;GOALS[1].plan=pur;GOALS[1].t=N;GOALS[2].fc=tot/N;GOALS[3].fc=R/tot}catch(e){}}
+function renderGoals(){const el=$('#goals');if(!el)return;syncGoals();
   const now=new Date(),y0=Date.UTC(2027,0,1),y1=Date.UTC(2028,0,1);const tl=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
   const frac=Math.min(1,Math.max(0,(tl-y0)/(y1-y0)));const mi=Math.floor(frac*12);
   const money=v=>(v>=1000?'$'+Math.round(v/1000)+'k':'$'+Math.round(v));
@@ -745,12 +762,12 @@ function renderGoals(){const el=$('#goals');if(!el)return;
     if(g.t==null)body=`<p class="note" style="margin:6px 0 0">Ціль не задана — уточнити.</p>`;
     else if(g.k==='sum'){const pct=Math.min(100,g.f/g.t*100);let pl=null;if(g.plan){pl=g.plan.slice(0,mi).reduce((a,b)=>a+b,0)+(g.plan[mi]||0)*((frac*12)%1)}const pp=pl==null?frac*100:Math.min(100,pl/g.t*100);
       body=`<div style="position:relative;height:12px;background:color-mix(in srgb,currentColor 12%,transparent);margin:8px 0 4px" role="img" aria-label="${pct.toFixed(0)}% цілі"><div style="height:100%;width:${pct}%;background:#e4002b"></div><div title="план на сьогодні" style="position:absolute;top:-3px;bottom:-3px;left:${pp}%;width:2px;background:currentColor"></div></div><p class="note" style="margin:0">${val(g,g.f)} з ${val(g,g.t)} · ${pct.toFixed(0)}% · план на сьогодні ${pl==null?'—':val(g,pl)}</p>`}
-    else{const ok=g.f==null?null:g.k==='max'?g.f<=g.t:g.f>=g.t;body=`<p style="margin:8px 0 0;font-size:22px;font-weight:700">${val(g,g.f)}</p><p class="note" style="margin:0">ціль ${g.k==='max'?'≤':'≥'} ${val(g,g.t)}${ok==null?'':ok?' · у межах цілі':' · поза ціллю'}</p>`}
+    else{const ok=g.f==null?null:g.k==='max'?g.f<=g.t:g.f>=g.t;body=`<p style="margin:8px 0 0;font-size:22px;font-weight:700">${val(g,g.f)}</p><p class="note" style="margin:0">ціль ${g.k==='max'?'≤':'≥'} ${val(g,g.t)}${ok==null?'':ok?' · у межах цілі':' · поза ціллю'}${g.fc!=null?` · прогноз ${g.u==='$'?'$'+Math.round(g.fc):g.fc.toFixed(1).replace('.',',')}${(()=>{const f=g.u==='$'?Math.round(g.fc):Math.round(g.fc*10)/10;return g.k==='max'?f>g.t:f<g.t})()?' — <b>гірше за ціль</b>':''}`:''}</p>`}
     return `<div style="border:1px solid color-mix(in srgb,currentColor 25%,transparent);padding:10px 12px;min-width:0"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 6px;align-items:baseline"><b style="font-size:14px;min-width:0">${g.n}</b><span class="bd ${g.st==='уточнити'?'r':'g'}" style="flex:none">${g.st}</span></div>${body}</div>`};
   let gs='';try{gs=localStorage.getItem('corecal-goals')||''}catch(e){}const op=gs?gs==='open':window.innerWidth>=700;
   el.innerHTML=`<div style="max-width:1240px;margin:0 auto;padding:0 16px"><details id="gd" ${op?'open':''}><summary style="cursor:pointer"><b style="font-size:20px">Цілі 2027</b> <span class="note">· факт ${GOALS_UPD?'на '+GOALS_UPD:'з 01.01.2027'} · вертикальна риска — де маємо бути за прогнозом</span></summary>
    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin:10px 0 6px">${GOALS.map(card).join('')}</div>
-   <p class="note" style="margin:0 0 6px">Цілі з прогнозу бюджету — пропозиція, затвердити. Факт оновлюємо щопонеділка зі звіту (Shopify і Meta).</p></details></div>`;
+   <p class="note" style="margin:0 0 6px">Виручка і покупки рахуються з вкладки «Бюджет» автоматично: змінили припущення — змінилися й цілі. Пропозиція, затвердити. Факт оновлюємо щопонеділка зі звіту (Shopify і Meta).</p></details></div>`;
   $('#gd').ontoggle=e=>{try{localStorage.setItem('corecal-goals',e.target.open?'open':'closed')}catch(x){}}}
 
 function renderChg(){const el=$('#chg');if(!el)return;let seen='';try{seen=localStorage.getItem('corecal-seen')||''}catch(e){}
@@ -781,6 +798,7 @@ function vSearch(){
 }
 const OPENQ=[
  ['Дропи','Basquiat і Fortnite — сірим, поки не підтверджено; ліцензії Basquiat, Fortnite і Keith Haring.'],
+ ['Дропи','<b>Basquiat (15.04): рішення потрібне цього тижня.</b> Project Brief для Medicom за планом — пн 14.12, концепт дизайну (Джеймс і Олег) — 18.12. Це вже стиснутий графік: за Critical Path бриф іде за 180 днів, а тут — за 122. Якщо до 18.12 рішення немає — реалістична дата запуску не раніше травня.'],
  ['Дропи','Fortnite (04.11) — лише 6 днів після Halloween (пт 29.10). Якщо підтвердять — зсунути Fortnite на 2–3 тижні.'],
  ['Дропи','Halloween: запуск перенесено з неділі 31.10 на п’ятницю 29.10 — підтвердити.'],
  ['Дропи','BB1: «початок липня» — у календарі 01.07, точну дату уточнити. Продукт — окремий план; реклама і бюджет тут — оцінка, як для дропу.'],
@@ -795,14 +813,15 @@ const OPENQ=[
  ['Локалізація','Друга мова (14.06): 简体中文, 한국어, ไทย чи Español — за даними після 繁中.'],
  ['SEO','SEO для 繁中 — входить у пілот Netpeak чи окремо.'],
  ['SEO','Хто пише SEO-тексти за ТЗ Netpeak (від 10 на місяць у M2–M3) — у плані стоїть Саймон.'],
- ['Email','Розсилки лютого: у вкладці Core — 6, 11, 16.02, у плані Netpeak — 4 і 18.02. Який план лишаємо?'],
+ ['Email','Розсилки лютого: у вкладці Core — 5, 11, 16.02, у плані Netpeak — 4 і 18.02. Який план лишаємо?'],
+ ['Email','Ліміт частоти: у місяці запуску дропу або адвента — 2 листи Core замість 3, листи Core не ближче ніж за 3 дні до листів дропу і не в ±4 дні від запуску. Погодити з Netpeak.'],
  ['CRO','CRO 15–24.12.2027 — пік продажів до Різдва, зміни на сайті ризиковані; договір CRO поки лише на місяці 2–4.'],
- ['Бюджет','Припущення прогнозу: Google $50/день, база грудня 2027 — $500/день, waitlist — $500/день, бюджет BB1.'],
- ['Бюджет','Надбавки на Валентина, Qixi і адвент — лишаємо чи ведемо в межах бази Core?'],
+ ['Бюджет','Припущення прогнозу: Google $50/день, база грудня 2027 — $500/день, waitlist — $500/день, бюджет BB1, трафік адвента — $80/день × 24 дні.'],
+ ['Бюджет','Надбавки на Валентина (+$150/день) і Qixi (+$100/день) — лишаємо чи ведемо в межах бази Core? Тепер вони закінчуються в день дедлайну доставки (05.02 і 30.07), а не перед самим святом.'],
  ['Бюджет','Поза рекламою не пораховано: SMM-агенція, CRO ($1 600/міс.), перекладач, Levanta (комісія), зразки і сидинг.'],
  ['Levanta','Тариф і комісія креаторам; чи є в Levanta креатори в HK і SG і чи можна їм платити.'],
  ['Команда','Години в задачах — оцінки. Кожному перевірити свій «Мій план».'],
- ['Команда','Олег, тиждень 11.10 — 38 год (креативи перевипуску + пачка): відео для креативів дропу — на SMM?'],
+ ['Команда','Олег: чотири тижні по 33 год при нормі 32 (18.01, 15.02, 18.10, 15.11) — норм чи частину адаптації на SMM?'],
  ['Команда','SMM: тиждень 11.01 — 40 год (шоуріл + пости на лютий), 16.08 і 11.10 — по 35 год. Погодити з агенцією склад команди на ці тижні.'],
  ['Команда','Час щотижневих зустрічей з урахуванням Гонконгу (+6 год до Києва).'],
  ['Свята','Немає свят Тайваню і Канади (TW — у локалізації, Канада — ринок №3).'],
@@ -813,7 +832,7 @@ const OPENQ=[
  ['CMO','Без дропів лютий–травень (якщо Basquiat не підтвердять) і серпень–вересень: чим тримаємо інтерес — колаборації з креаторами Levanta, PR, контент?'],
  ['CMO','Black Friday (26.11): позиція без знижок — що пропонуємо замість (ранній доступ, подарункове пакування, доставка до Різдва)?'],
  ['CMO','Атрибуція: Meta недораховує покупки (11.12 — 4 замовлення, у Meta 0). Додати опитування «Як дізналися про нас» після покупки і джерела з Shopify у тижневий звіт.'],
- ['CMO','Цілі 2027 (угорі сторінки): затвердити пропозицію з прогнозу — виручка з реклами $644k, 954 покупки, ціна покупки ≤ $220, ROAS ≥ 3; задати виручку магазину, waitlist на дроп і конверсію waitlist → покупка.']];
+ ['CMO','Цілі 2027 (угорі сторінки) тепер рахуються з вкладки «Бюджет»: виручка з реклами ≈$631k і 937 покупок за 2027. Ціль «ціна покупки ≤ $220» жорсткіша за прогноз ($226, бо листопад дорогий і трафік адвента без покупок), ROAS у прогнозі 3,0. Варіанти: ціль ≤ $230, або урізати базу листопада. Ще задати виручку магазину, waitlist на дроп і конверсію waitlist → покупка.']];
 function vOpen(){
   const today=P(D.today);const sts={val:'Заплановано',jun:'Дата з календаря дропів',qixi:'Дата з календаря дропів',adv:'Дата з календаря дропів',optB:'Ваше рішення: перевипуск замість різдвяного видання',cny:'Дата з календаря дропів'};
   const why={val:'Дедлайн «доставка до Валентина» у рекламі ≈05.02 — уточнити з Юлею',bas:'Немає даних, ліцензія не підтверджена',fort:'Не підтверджено; 6 днів після Halloween',hal:'Перенесено з неділі 31.10 — підтвердити',bb1:'«Початок липня» — точна дата?',har:'Опція без дати'};
