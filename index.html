@@ -406,9 +406,9 @@ function vBudget(){
   $('#bdr').onclick=()=>{BUD=JSON.parse(JSON.stringify(BUD_DEF));try{localStorage.removeItem('corecal-bud')}catch(e){};buildBudget();render()};
 }
 
-function load(){ // hours per person per week, spread over weekdays of the span
+function load(st){ // hours per person per week, spread over weekdays of the span; st = only this stream
   const L={};D.people.forEach(p=>L[p]=new Array(NW).fill(0));
-  for(const t of D.tasks){
+  for(const t of D.tasks){if(st&&t.s!==st)continue;
     if(state.o==='A'&&t.L==='optB')continue;if(state.o==='B'&&t.L==='optA')continue;if(GR(t.L))continue;
     const a=P(t.d),b=P(t.e);const days=[];for(let x=a;x<=b;x+=DAY){const g=(new Date(x).getUTCDay()+6)%7;if(g<5||a===b)days.push(x)}
     if(!days.length)days.push(a);
@@ -496,12 +496,14 @@ function vYear(){
 }
 
 function vLoad(){
-  const L=load();const ppl=D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak'&&(!state.p||p===state.p));
-  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень</h2><p class="note">Орієнтовні години з задач календаря. Червоне — понад 32 год. Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div><div class="tbl"><table class="heat"><thead><tr><th></th>`;
+  const SN=k=>(D.streams.find(x=>x[0]===k)||[])[1]||k;
+  const LA=load(),L=state.s?load(state.s):LA;const ppl=D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak'&&(!state.p||p===state.p)&&(!state.s||L[p].some(v=>v>=0.5)));
+  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень${state.s?' · '+esc(SN(state.s)):''}</h2><p class="note">${state.s?`Години лише за напрямом «${esc(SN(state.s))}». Червоне — у цей тиждень загальне навантаження людини понад 32 год (з усіма напрямами).`:'Орієнтовні години з задач календаря. Червоне — понад 32 год.'} Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div>${state.s&&!ppl.length?'<p>За цим напрямом немає задач з годинами.</p>':''}<div class="tbl"><table class="heat"><thead><tr><th></th>`;
   for(let w=0;w<NW;w++){h+=`<th class="w">${fmt(S0+w*7*DAY)}</th>`}h+='</tr></thead><tbody>';
-  for(const p of ppl){h+=`<tr><td class="p">${p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const c=v>32?'var(--red)':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
-    h+=`<td data-w="${w}" data-p="${p}" style="background:${c};color:${v>18?'var(--bg)':'var(--ink)'}">${v>=0.5?Math.round(v):''}</td>`}h+='</tr>'}
+  for(const p of ppl){h+=`<tr><td class="p">${p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const c=(state.s?LA[p][w]>32&&v>=0.5:v>32)?'var(--red)':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
+    h+=`<td data-w="${w}" data-p="${p}" style="background:${c};color:${v>18||c==='var(--red)'?'var(--bg)':'var(--ink)'}"${state.s&&v>=0.5?` title="усього за тиждень: ${Math.round(LA[p][w])} год"`:''}>${v>=0.5?Math.round(v):''}</td>`}h+='</tr>'}
   h+='</tbody></table></div>';
+  if(!ppl.length){$('#main').innerHTML=h.slice(0,h.indexOf('<div class="tbl">'));return}
   $('#main').innerHTML=h;
   $('#main').querySelector('tbody').onclick=e=>{const td=e.target.closest('td[data-w]');if(!td)return;state.w=+td.dataset.w;state.p=td.dataset.p;$('#fp').value=state.p;save();location.hash='week'};
 }
