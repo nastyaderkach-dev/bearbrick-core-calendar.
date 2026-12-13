@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:3f0c9777@core-calendar
-DTSTAMP:20261213T094909Z
+DTSTAMP:20261213T100525Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81f17977@core-calendar
-DTSTAMP:20261213T094909Z
+DTSTAMP:20261213T100525Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:CRO після договору: продовжуємо? KPI — о
@@ -43,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76d23a1a@core-calendar
-DTSTAMP:20261213T094909Z
+DTSTAMP:20261213T100525Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Email / retention після 3 місяців: продовжуєм
@@ -59,14 +59,13 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fdacf5b6@core-calendar
-DTSTAMP:20261213T094909Z
+UID:5849700a@core-calendar
+DTSTAMP:20261213T100525Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SMM-агенція після 3 місяців: продовжує
- мо? KPI — +5 замовлень на місяць (UTM + «звідк
- и дізналися»)\, брендовий пошук\, контент 
- для реклами
+ мо? KPI — +5 замовлень на місяць (UTM)\, брендо
+ вий пошук\, контент для реклами
 DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
  \nПозначки: рішення\nКожен новий канал от
  римує 3 місяці і KPI (фінаналіз «Аналіз»\, р
