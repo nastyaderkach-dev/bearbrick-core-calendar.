@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:144dd850@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -22,22 +22,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c31c5b0b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Апрув креативів Core для таргетингу (а
  даптовані минулого тижня) — на креативн
  ій зустрічі
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d2bd6019@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -53,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae91ac2@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Netpeak email: бренд-ассети — лого\, шрифти\
@@ -64,49 +63,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:892918a0@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Підготовка постів на тиждень +2: текс
  ти і візуали
-DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у щот
- ижневому апруві (2 год) або в арт-дирекшн 
- місячного брифу\, окремо не рахуємо.\nКал
- ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
- me-james
+DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у вів
+ торковому апруві\, години окремо не раху
+ ємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:302d6c41@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Внутрішнє погодження пакета Валенти
  н
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3a3a130@core-calendar
+DTSTAMP:20261213T092745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Майстер-шаблон листа від Netpeak — пого
+ дити
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
  мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
  e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b3a3a130@core-calendar
-DTSTAMP:20261213T091413Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Майстер-шаблон листа від Netpeak — пого
- дити
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:535a22d3@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261226
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
@@ -118,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57770bae@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261226
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
@@ -130,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e0d920f4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -143,22 +139,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bca915af@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Апрув креативів Core для таргетингу (а
  даптовані минулого тижня) — на креативн
  ій зустрічі
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4adbceed@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -174,21 +169,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d4920da1@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Підготовка постів на тиждень +2: текс
  ти і візуали
-DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у щот
- ижневому апруві (2 год) або в арт-дирекшн 
- місячного брифу\, окремо не рахуємо.\nКал
- ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
- me-james
+DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у вів
+ торковому апруві\, години окремо не раху
+ ємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2066a7e9@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -201,22 +195,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4257ccbb@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Апрув креативів Core для таргетингу (а
  даптовані минулого тижня) — на креативн
  ій зустрічі
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f5a58729@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -232,35 +225,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:07666915@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Відібрати пости на січень з уже пого
  джених матеріалів (≈13) і передати SMM
-DESCRIPTION:Хто: Марія\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Марія\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c9da78b4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Підготовка постів на тиждень +2: текс
  ти і візуали
-DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у щот
- ижневому апруві (2 год) або в арт-дирекшн 
- місячного брифу\, окремо не рахуємо.\nКал
- ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
- me-james
+DESCRIPTION:Хто: Саймон\, Джеймс\nДжеймс — у вів
+ торковому апруві\, години окремо не раху
+ ємо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a634fd39@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -272,7 +263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c632e346@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -284,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:229c3156@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -297,22 +288,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:75599d94@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Апрув креативів Core для таргетингу (а
  даптовані минулого тижня) — на креативн
  ій зустрічі
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f60734d6@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -328,21 +318,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5477f63a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:Евергрін прес-кіт Core: факти\, Rinaro\, цит
  ати\, фото
 DESCRIPTION:Хто: Настя\, Саймон\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c03fae4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -355,22 +344,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:083e80eb@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Апрув креативів Core для таргетингу (а
  даптовані минулого тижня) — на креативн
  ій зустрічі
-DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у щоти
- жневому апруві (2 год) або в арт-дирекшн м
- ісячного брифу\, окремо не рахуємо.\nКале
- ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
- -james
+DESCRIPTION:Хто: Настя\, Джеймс\nДжеймс — у вівт
+ орковому апруві\, години окремо не рахує
+ мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80a760fb@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -386,7 +374,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff5e121b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -399,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:afa7082b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -415,22 +403,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2667bc48@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Шоуріл: апрув (Настя\, Марія\, Джеймс) +
   правки
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві. Джеймс — у щотиж
- невому апруві (2 год) або в арт-дирекшн мі
- сячного брифу\, окремо не рахуємо.\nКален
- дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-j
- ames
+ — у щотижневому апруві. Джеймс — у вівто
+ рковому апруві\, години окремо не рахуєм
+ о.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ecd4dd2@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -443,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86b50253@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -459,7 +446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e69550ee@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -472,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af83b59f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -488,7 +475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a937d1f5@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -501,7 +488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3dc00b77@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -517,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a0035619@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Огляд зразка: go / no-go · Basquiat
@@ -528,7 +515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:783fc70f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Огляд зразка: go / no-go · Літній колір
@@ -539,7 +526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d17c94a2@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -552,7 +539,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10f6afa8@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -568,21 +555,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa09119@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270224
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Basquiat
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:458a5cbf@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -595,7 +581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaa5cb81@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -611,21 +597,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a9975cc2@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · Basquiat
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1502cfad@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -638,7 +623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0516041@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -654,7 +639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d10c37a4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -667,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fd86418f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -683,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7780c5fd@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -696,7 +681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b1877197@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -712,7 +697,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70de7cad@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -725,7 +710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c4931e64@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -741,7 +726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7005901@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -754,7 +739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a67a9d85@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -770,7 +755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1f2d7519@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -783,7 +768,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b90198e4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -799,35 +784,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:364fcc76@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270412
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Літній колір
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:47377a31@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · Літній колір
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c1f7384d@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -840,7 +823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7848db0d@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -856,7 +839,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9281e4ed@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -869,7 +852,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:432948f7@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -885,7 +868,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6aa86f00@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -898,7 +881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2235b866@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -914,7 +897,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f33d41@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -927,7 +910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25f03967@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -943,7 +926,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25703823@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270515
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
@@ -955,7 +938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ae5535@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -968,7 +951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82311b7a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -984,21 +967,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ce80c15@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · BB1
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:356d4dd6@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1011,7 +993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d30fe5e4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1027,7 +1009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:483c112e@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -1039,7 +1021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:28dbc957@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1052,7 +1034,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ccb0589@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1068,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfd977e@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270606
 SUMMARY:Концепція адвента: ідея\, механіка 24 
@@ -1081,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30fbf213@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1094,21 +1076,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f628a06@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Внутрішній апрув креативів події · Qi
  xi
 DESCRIPTION:Хто: Джеймс\, Настя\, Марія\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:27b6e060@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1124,7 +1105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a9a9481@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1137,7 +1118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb6edb9@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1153,7 +1134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7a8311af@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1166,7 +1147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ab22146@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1182,7 +1163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6757d4d3@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270624
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
@@ -1194,7 +1175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3f2a62@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1207,7 +1188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a56db567@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1223,7 +1204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95a6fa86@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1236,7 +1217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b698bcaf@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1252,7 +1233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2de9e130@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -1264,7 +1245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf1dada@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Огляд зразка: go / no-go · Halloween
@@ -1275,7 +1256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:744a01de@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1288,7 +1269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:50eeab99@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1304,7 +1285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:29da6a37@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1317,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c801c74@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1333,7 +1314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a9fc26@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1346,7 +1327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7306bc5d@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1362,7 +1343,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40936596@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270810
 SUMMARY:Дизайн адвента: сторінка-календар\, 24
@@ -1375,7 +1356,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3ce6854@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1388,7 +1369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab08515d@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1404,7 +1385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:47b50ba0@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1417,7 +1398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3d6cddb@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1433,7 +1414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdf93ad@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270813
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
@@ -1445,7 +1426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e16c0a8@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Огляд зразка: go / no-go · Перевипуск
@@ -1456,7 +1437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fffb7819@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1469,21 +1450,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af315014@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270813
 SUMMARY:Дизайн адвента: апрув на креативній 
  зустрічі + правки · Адвент
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\, Олег\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5b73820c@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1499,7 +1479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c8572941@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1512,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a01695f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1528,7 +1508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e2bcaf@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270820
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -1540,7 +1520,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f860265d@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1553,7 +1533,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56bf95e7@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1569,7 +1549,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bc7339e@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1582,7 +1562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:807313bc@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1598,21 +1578,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0674d5de@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Halloween
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdce74b8@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1625,7 +1604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c475c73@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1641,21 +1620,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3c499f53@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · Halloween
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30523aaa@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1668,7 +1646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4121a8b1@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1684,7 +1662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57e859fd@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1697,7 +1675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43915ba4@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1713,7 +1691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed07a282@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Огляд зразка: go / no-go · CNY 2028
@@ -1724,7 +1702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e8f5fc2@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1737,7 +1715,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df72bed9@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1753,7 +1731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d9490c12@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1766,7 +1744,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:984ba76a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1782,7 +1760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b2335eb1@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1795,7 +1773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cdcc13fd@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1811,35 +1789,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea051fbe@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271018
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Перевипуск
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acc832a7@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · Перевипуск
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:262d0e8f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1852,7 +1828,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b76a2680@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1868,7 +1844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0483c8fe@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1881,7 +1857,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:62e5758b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1897,7 +1873,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82479694@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1910,7 +1886,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b679d658@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1926,7 +1902,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f1417ee0@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1939,7 +1915,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:755fe91f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1955,7 +1931,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b57c810c@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1968,7 +1944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:720291b6@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -1984,7 +1960,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:666c258b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -1997,7 +1973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3909f08@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2013,7 +1989,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e217f37f@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2026,7 +2002,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:41ff9410@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2042,21 +2018,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38767366@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271207
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · CNY 2028
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nДж
- еймс — у щотижневому апруві (2 год) або в 
- арт-дирекшн місячного брифу\, окремо не р
- ахуємо.\nКалендар: https://nastyaderkach-dev.github.io/bearb
- rick-core-calendar./#me-james
+ еймс — у вівторковому апруві\, години ок
+ ремо не рахуємо.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c88054f0@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2069,21 +2044,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbf3ed46@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Внутрішній апрув рекламних креативі
  в дропу (до Medicom) · CNY 2028
 DESCRIPTION:Хто: Настя\, Марія\, Джеймс\nДжеймс 
- — у щотижневому апруві (2 год) або в арт-д
- ирекшн місячного брифу\, окремо не рахує
- мо.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-james
+ — у вівторковому апруві\, години окремо 
+ не рахуємо.\nКалендар: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./#me-james
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c03bf733@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2099,7 +2073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80dcf759@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2112,7 +2086,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ee8247@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2128,7 +2102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d06c351@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2141,7 +2115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5a896121@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2157,7 +2131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:65be91f1@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2170,7 +2144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d16892b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2186,7 +2160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:42b7d848@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2199,7 +2173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4344cc6c@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280104
 DTEND;VALUE=DATE:20280105
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2215,7 +2189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4efd1f17@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2228,7 +2202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:765a3283@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280111
 DTEND;VALUE=DATE:20280112
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2244,7 +2218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2961f244@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280119
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2257,7 +2231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5ba4be@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280118
 DTEND;VALUE=DATE:20280119
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2273,7 +2247,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b52fe323@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:Апрув Джеймса (2 год\, після креативно
@@ -2286,7 +2260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fada3f11@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:Креативна зустріч 1 год: Настя\, Марія
@@ -2302,7 +2276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c79cd2e@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Літній колір: узгодити дроп (колір\, р
@@ -2317,7 +2291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Бриф на лютий: Core\, дропи\, SMM\, розсилк
@@ -2335,7 +2309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Апрув пачки реклами на лютий
@@ -2349,7 +2323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Бриф на березень: Core\, дропи\, SMM\, розс
@@ -2367,7 +2341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Апрув пачки реклами на березень
@@ -2381,7 +2355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Бриф на квітень: Core\, дропи\, SMM\, розси
@@ -2399,7 +2373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Апрув пачки реклами на квітень
@@ -2413,7 +2387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Бриф на травень: Core\, дропи\, SMM\, розси
@@ -2431,7 +2405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Апрув пачки реклами на травень
@@ -2445,7 +2419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Бриф на червень: Core\, дропи\, SMM\, розси
@@ -2463,7 +2437,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Апрув пачки реклами на червень
@@ -2477,7 +2451,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Бриф на липень: Core\, дропи\, SMM\, розсил
@@ -2495,7 +2469,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Апрув пачки реклами на липень
@@ -2509,7 +2483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Бриф на серпень: Core\, дропи\, SMM\, розси
@@ -2527,7 +2501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Апрув пачки реклами на серпень
@@ -2541,7 +2515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Бриф на вересень: Core\, дропи\, SMM\, розс
@@ -2559,7 +2533,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Апрув пачки реклами на вересень
@@ -2573,7 +2547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Бриф на жовтень: Core\, дропи\, SMM\, розси
@@ -2591,7 +2565,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Апрув пачки реклами на жовтень
@@ -2605,7 +2579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Бриф на листопад: Core\, дропи\, SMM\, розс
@@ -2623,7 +2597,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Апрув пачки реклами на листопад
@@ -2637,7 +2611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Бриф на грудень: Core\, дропи\, SMM\, розси
@@ -2656,7 +2630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Апрув пачки реклами на грудень
@@ -2670,7 +2644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-b@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:Бриф на січень: Core\, дропи\, SMM\, розсил
@@ -2688,7 +2662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-o@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Апрув пачки реклами на січень
@@ -2702,7 +2676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Погодити візуали 12 постів SMM на лютий
@@ -2713,7 +2687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Погодити візуали 12 постів SMM на берез
@@ -2725,7 +2699,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Погодити візуали 12 постів SMM на квіте
@@ -2737,7 +2711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Погодити візуали 12 постів SMM на траве
@@ -2749,7 +2723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Погодити візуали 12 постів SMM на черве
@@ -2761,7 +2735,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Погодити візуали 12 постів SMM на липен
@@ -2773,7 +2747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Погодити візуали 12 постів SMM на серпе
@@ -2785,7 +2759,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Погодити візуали 12 постів SMM на верес
@@ -2797,7 +2771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Погодити візуали 12 постів SMM на жовте
@@ -2809,7 +2783,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:Погодити візуали 12 постів SMM на листо
@@ -2821,7 +2795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01a@core-calendar
-DTSTAMP:20261213T091413Z
+DTSTAMP:20261213T092745Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Погодити візуали 12 постів SMM на груде
@@ -2833,9 +2807,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01a@core-calendar
-DTSTAMP:20261213T091413Z
-DTSTART;VALUE=DATE:20271215
-DTEND;VALUE=DATE:20271216
+DTSTAMP:20261213T092745Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:Погодити візуали 12 постів SMM на січен
  ь
 DESCRIPTION:Хто: Марія\, Джеймс\nПозначки: забро
