@@ -889,6 +889,30 @@ for t in tasks:
         t['o'].append('Павло'); t['h']['Павло'] = 0.5
         t['n'] = ((t['n'] + ' ') if t['n'] else '') + 'Підрядник і бюджет — остаточно затверджує Павло (загальна зустріч у четвер).'
 
+# Юля: delivery terms before holidays and for drops; monthly margin table
+def _prev_work(d):
+    while d.weekday() > 4:
+        d -= dt.timedelta(1)
+    return d
+import re as _re
+for t in [t for t in tasks if 'cutoff' in t['f'] and t['d'] > '2026-12-31']:
+    m_ = _re.search(r'доставка до ([^»]+)»', t['t'])
+    hol = m_.group(1) if m_ else 'свята'
+    early = t['d'] < '2027-03-01'
+    d = dt.date(2026, 12, 16) if early else _prev_work(dt.date.fromisoformat(t['d']) - dt.timedelta(21))
+    add(d.isoformat(), f'Терміни доставки до {hol}: останній день замовлення по кожному ринку', 'prod', ['Юля'], {'Юля': 1},
+        n=('До пакета Валентина в Medicom 18.12: дата доставки є в текстах реклами і листів. ' if early else '') +
+          f'Передати Насті й Марії: дата йде в рекламу, листи і пости. Зараз у календарі орієнтовно {dt.date.fromisoformat(t["d"]).strftime("%d.%m")}.')
+for t in [t for t in tasks if t['t'] == 'Відвантаження на склад HK' and t['L']]:
+    d = _prev_work(dt.date.fromisoformat(t['d']) - dt.timedelta(7))
+    sh = next((l['short'] for l in LAUNCHES if l['id'] == t['L']), '')
+    add(d.isoformat(), f'Терміни доставки дропу {sh}: склад HK → покупець по ринках, що писати на сторінці товару і в листах', 'prod', ['Юля'], {'Юля': 1},
+        L=t['L'], n='Строки доставки по ринках і дата, з якої відправляємо замовлення. Передати Насті й Марії до текстів сторінки і листів.')
+for y, mth in MONTHS:
+    d = _prev_work(first_weekday(y, mth, 1) - dt.timedelta(1))
+    add(d.isoformat(), 'Оновити таблицю маржі: ціни, собівартість, роялті, доставка, комісії', 'prod', ['Юля'], {'Юля': 2},
+        n='До місячного звіту (наступного дня). Також оновити, коли з’являються ціни нового дропу.')
+
 out = dict(smm_start=SMM_START, cycle=CYCLE, start=ISO(START), end=ISO(END), today='2026-12-13', launches=LAUNCHES, tasks=tasks, closures=closures,
            streams=[
                ['drop', 'Дропи'], ['mt', 'Medicom'], ['crea', 'Креативи'], ['meta', 'Meta'], ['gads', 'Google Ads'],
