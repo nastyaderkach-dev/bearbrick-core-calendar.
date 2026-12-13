@@ -804,6 +804,20 @@ tasks.append(dict(d='2026-12-15', e='2026-12-15', t='Літній колір: у
                   o=['Настя', 'Марія', 'Джеймс'], h={'Настя': 1, 'Марія': 1, 'Джеймс': 0}, L='jun',
                   n='Рішення потрібне до брифу: Project Brief для Medicom — 16–17.12, відправка — пт 18.12 (до закриття Medicom на Новий рік).',
                   f=['decision'], k='task', off=None, id=''))
+# 13.12.2026: Nastya asked to remove these tasks from her plan (week 14–18.12); others keep them, sole-owner tasks are dropped
+NASTYA_OFF = [('2026-12-14', 'Бриф Валентина'), ('2026-12-14', 'Google Ads: фінальна перевірка'), ('2026-12-14', 'Гайди до Валентина і LNY'),
+              ('2026-12-15', 'Літній колір: узгодити дроп'), ('2026-12-16', 'Project Brief «Літній колір»'), ('2026-12-17', 'Внутрішнє погодження пакета Валентин'),
+              ('2026-12-17', 'Email: Gift Edition ч.2'), ('2026-12-17', 'Згода на підписку при оформленні'), ('2026-12-18', 'Календар дропів на 3–6 місяців'),
+              ('2026-12-18', 'Майстер-шаблон листа від Netpeak')]
+_keep = []
+for t in tasks:
+    if 'Настя' in t['o'] and any(t['d'] == d and t['t'].startswith(pre) for d, pre in NASTYA_OFF):
+        t['o'] = [o for o in t['o'] if o != 'Настя']
+        if isinstance(t['h'], dict): t['h'].pop('Настя', None)
+        if not t['o']:
+            continue
+    _keep.append(t)
+tasks[:] = _keep
 BAS_DONE = ('Project Brief «Basquiat»', 'У Medicom: Project Brief — Basquiat', 'Medicom погодив: Project Brief — Basquiat',
             'Дизайн дропу: концепт (Джеймс і Олег) — Basquiat', 'Дизайн дропу: фінальний файл (Джеймс і Олег) — Basquiat',
             'У Medicom: Product design — Basquiat', 'Medicom погодив: Product design — Basquiat')
