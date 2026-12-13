@@ -1,0 +1,72 @@
+"""Build calendar-subscription feeds (.ics) from the full calendar export.
+Usage: python3 gen_ics.py full_data.json out_dir"""
+import json, sys, os, datetime as dt
+
+BASE = 'https://nastyaderkach-dev.github.io/bearbrick-core-calendar./v2/'
+SLUG = {'Настя': 'nastya', 'Влад': 'vlad', 'Олег': 'oleh', 'Джеймс': 'james', 'Саймон': 'simon', 'Марія': 'maria', 'Міна': 'mina',
+        'SMM': 'smm', 'Юля': 'yulia', 'Розробник': 'dev', 'Перекладач': 'translator', 'Netpeak': 'netpeak', 'Павло': 'pavlo'}
+FL = {'mt': 'Medicom', 'closure': 'японські свята', 'late': 'запізнення', 'risk': 'ризик', 'conflict': 'конфлікт з фризом', 'est': 'орієнтовно',
+      'tbd': 'уточнити', 'decision': 'рішення', 'budget': 'бюджет', 'booked': 'заброньований день', 'cond': 'якщо потрібно', 'freeze': 'код-фриз',
+      'cutoff': 'дедлайн доставки'}
+
+src, out = sys.argv[1], sys.argv[2]
+D = json.load(open(src))
+os.makedirs(out, exist_ok=True)
+grey = {l['id'] for l in D['launches'] if l.get('grey')}
+lname = {l['id']: l['short'] for l in D['launches']}
+stamp = dt.datetime.utcnow().strftime('%Y%m%dT%H%M%SZ')
+
+
+def esc(s):
+    return s.replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
+
+
+def fold(line):
+    b = line.encode('utf-8')
+    if len(b) <= 75:
+        return line
+    parts, cur = [], b''
+    for ch in line:
+        c = ch.encode('utf-8')
+        if len(cur) + len(c) > (75 if not parts else 74):
+            parts.append(cur.decode('utf-8')); cur = b''
+        cur += c
+    parts.append(cur.decode('utf-8'))
+    return '\r\n '.join(parts)
+
+
+def event(t, person, link):
+    d0 = dt.date.fromisoformat(t['d']); d1 = dt.date.fromisoformat(t['e']) + dt.timedelta(1)
+    title = t['t'] + (f" · {lname.get(t['L'], '')}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
+    hrs = t['h'].get(person) if person else sum(t['h'].values())
+    desc = [f"Хто: {', '.join(t['o'])}" if t['o'] else ''] + ([f'Години: {round(hrs, 1)}'] if hrs else [])
+    fl = [FL[f] for f in t['f'] if f in FL]
+    if fl: desc.append('Позначки: ' + ', '.join(fl))
+    if t.get('n'): desc.append(t['n'])
+    desc.append('Календар: ' + link)
+    lines = ['BEGIN:VEVENT', f"UID:{t['id']}@core-calendar", f'DTSTAMP:{stamp}', f"DTSTART;VALUE=DATE:{d0.strftime('%Y%m%d')}",
+             f"DTEND;VALUE=DATE:{d1.strftime('%Y%m%d')}", 'SUMMARY:' + esc(title), 'DESCRIPTION:' + esc('\n'.join(x for x in desc if x)),
+             'TRANSP:TRANSPARENT', 'END:VEVENT']
+    return lines
+
+
+def write(fname, name, tasks, person=None):
+    link = BASE + (f'#me-{SLUG[person]}' if person else '#open')
+    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CORE calendar//UA', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+         'X-WR-CALNAME:' + esc(name), 'X-WR-TIMEZONE:Europe/Kyiv', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
+    for t in tasks:
+        L += event(t, person, link)
+    L.append('END:VCALENDAR')
+    open(os.path.join(out, fname), 'w', encoding='utf-8', newline='').write('\r\n'.join(fold(x) for x in L) + '\r\n')
+    return len(tasks)
+
+
+T = [t for t in D['tasks'] if t['L'] not in grey]
+n = {}
+for p, sl in SLUG.items():
+    mine = [t for t in T if p in t['o'] and t['k'] != 'hol' and not t['t'].startswith('Публікація посту')]
+    n[sl] = write(f'{sl}.ics', f'CORE — {p}', mine, p)
+    write(f'{sl}-key.ics', f'CORE — {p} (без щотижневих)', [t for t in mine if 'weekly' not in t['f']], p)
+key = [t for t in T if ('launch' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
+n['team'] = write('team-key.ics', 'CORE — запуски, Medicom, дедлайни, рішення', key)
+print(n)
