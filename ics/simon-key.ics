@@ -9,591 +9,591 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:f8ed2fe7@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:Тексти: PDP пари\, пости\, реклама · Вал
  ентин
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a379ede@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Пост: день народження бренду (з уже п
  огоджених фото)
-DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1\nНові з
- ображення не встигнуть пройти Medicom (2 тиж
- ні). Перший дроп — грудень 2023. Без знижок.
- \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
- endar./#me-simon
+DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1.5\nНові 
+ зображення не встигнуть пройти Medicom (2 ти
+ жні). Перший дроп — грудень 2023. Без знижо
+ к.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf300bb@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270108
 SUMMARY:Прес-реліз і історія продукту · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5477f63a@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:Евергрін прес-кіт Core: факти\, Rinaro\, цит
  ати\, фото
 DESCRIPTION:Хто: Настя\, Саймон\, Джеймс\nГодини:
-  4\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
  alendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe5d428@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:Доставка і повернення: одна головна 
  сторінка на тему\, решта — 301
-DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 2\nК
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 3\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aebb775f@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
 SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
  и · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 10\nКалендар: https
+DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
  ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1fbe9e@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: гайдлайн для креаторів (що можн
  а і не можна\, фото\, меседжі) + бриф
-DESCRIPTION:Хто: Саймон\, Марія\nГодини: 3\nКален
- дар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-s
- imon
+DESCRIPTION:Хто: Саймон\, Марія\nГодини: 4.5\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
+ -simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e5c3a25d@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270227
 SUMMARY:SEO-тексти за ТЗ Netpeak (M2)
-DESCRIPTION:Хто: Саймон\nГодини: 12\nПозначки: ут
+DESCRIPTION:Хто: Саймон\nГодини: 18\nПозначки: ут
  очнити\nКалендар: https://nastyaderkach-dev.github.io/bearbr
  ick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827d0480@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
  ретаргет · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8bd0fe0e@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270215
-SUMMARY:План SMM дропу: прогрів → під час дроп
- у → після (пости\, сторіз\, рілс\, дати) · Bas
- quiat
-DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 3\nКа
- лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
- /#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:260cd49a@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270223
-SUMMARY:Виробництво постів дропу: прогрів\, з
- апуск\, після — з фото і відео пост-прода
- кшну · Basquiat
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 3\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:92262710@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270223
-SUMMARY:Прес-реліз і історія продукту · Літн
- ій колір
 DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8bd0fe0e@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · Bas
+ quiat
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 4.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:260cd49a@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270223
+SUMMARY:Виробництво постів дропу: прогрів\, з
+ апуск\, після — з фото і відео пост-прода
+ кшну · Basquiat
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92262710@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:Прес-реліз і історія продукту · Літн
+ ій колір
+DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8aa09119@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270224
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Basquiat
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 2\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
  ck-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0891a593@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEO-тексти за ТЗ Netpeak (M3)
-DESCRIPTION:Хто: Саймон\nГодини: 10\nПозначки: ут
+DESCRIPTION:Хто: Саймон\nГодини: 15\nПозначки: ут
  очнити\nКалендар: https://nastyaderkach-dev.github.io/bearbr
  ick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a60ad58@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270306
 SUMMARY:Лист для медіа + follow-up · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:442ad048@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270324
 SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
  и · Літній колір
-DESCRIPTION:Хто: Саймон\nГодини: 10\nКалендар: https
+DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
  ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:00a204d2@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270401
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
  ретаргет · Літній колір
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d38380a0@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270404
 SUMMARY:Блог / редакційна стаття про дроп: іс
  торія колаборації (SEO\, посилання для мед
  іа) · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:811a32a9@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:План SMM дропу: прогрів → під час дроп
  у → після (пости\, сторіз\, рілс\, дати) · Л
  ітній колір
-DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 3\nКа
- лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
- /#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 4.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dab52deb@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270411
 SUMMARY:Виробництво постів дропу: прогрів\, з
  апуск\, після — з фото і відео пост-прода
  кшну · Літній колір
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 3\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:364fcc76@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270412
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Літній колір
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 2\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
  ck-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:29068df7@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270422
 SUMMARY:Лист для медіа + follow-up · Літній колір
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adda9fb5@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:Блог / редакційна стаття про дроп: іс
  торія колаборації (SEO\, посилання для мед
  іа) · Літній колір
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1aff0735@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270529
 SUMMARY:Тексти: PDP\, пости\, реклама · Qixi
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d98ae61@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270530
 SUMMARY:Пости події: тизер\, запуск\, подаруно
  к до свята\, після — план і виробництво · 
  Qixi
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 1\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 1.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d19c4f36@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270709
 SUMMARY:План контенту 24 вікон · Адвент
-DESCRIPTION:Хто: Саймон\, Настя\, Марія\nГодини: 8
- \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
- endar./#me-simon
+DESCRIPTION:Хто: Саймон\, Настя\, Марія\nГодини: 1
+ 2\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a908dacc@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270724
 SUMMARY:Прес-реліз і історія продукту · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:632805f3@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270822
 SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
  и · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 10\nКалендар: https
+DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
  ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8337cbf2@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270829
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
  ретаргет · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d97e564@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270831
 SUMMARY:Прес-реліз і історія продукту · Пере
  випуск
-DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc01661@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 SUMMARY:План SMM дропу: прогрів → під час дроп
  у → після (пости\, сторіз\, рілс\, дати) · Hal
  loween
-DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 3\nКа
- лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
- /#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 4.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e97ad9bf@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270908
 SUMMARY:Виробництво постів дропу: прогрів\, з
  апуск\, після — з фото і відео пост-прода
  кшну · Halloween
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 3\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0674d5de@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · Halloween
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 2\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
  ck-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f40f79ed@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270919
 SUMMARY:Лист для медіа + follow-up · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be8459f6@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270929
 SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
  и · Перевипуск
-DESCRIPTION:Хто: Саймон\nГодини: 10\nКалендар: https
+DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
  ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fca11b1@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271007
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
  ретаргет · Перевипуск
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6bdce999@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271011
-SUMMARY:План SMM дропу: прогрів → під час дроп
- у → після (пости\, сторіз\, рілс\, дати) · П
- еревипуск
-DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 3\nКа
- лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
- /#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6d3aa544@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271017
-SUMMARY:Виробництво постів дропу: прогрів\, з
- апуск\, після — з фото і відео пост-прода
- кшну · Перевипуск
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 3\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ea051fbe@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271013
-DTEND;VALUE=DATE:20271018
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · Перевипуск
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 2\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b5259278@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271018
-SUMMARY:Блог / редакційна стаття про дроп: іс
- торія колаборації (SEO\, посилання для мед
- іа) · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d6344769@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271019
-SUMMARY:Прес-реліз і історія продукту · CNY 2028
 DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7c7dd8df@core-calendar
-DTSTAMP:20261214T165027Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271028
-SUMMARY:Лист для медіа + follow-up · Перевипуск
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
+UID:6bdce999@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:План SMM дропу: прогрів → під час дроп
+ у → після (пости\, сторіз\, рілс\, дати) · П
+ еревипуск
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 4.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d3aa544@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271017
+SUMMARY:Виробництво постів дропу: прогрів\, з
+ апуск\, після — з фото і відео пост-прода
+ кшну · Перевипуск
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea051fbe@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Перевипуск
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5259278@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Блог / редакційна стаття про дроп: іс
+ торія колаборації (SEO\, посилання для мед
+ іа) · Halloween
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6344769@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271019
+SUMMARY:Прес-реліз і історія продукту · CNY 2028
+DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7c7dd8df@core-calendar
+DTSTAMP:20261214T165921Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Лист для медіа + follow-up · Перевипуск
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f8af75d2@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271117
 SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
  и · CNY 2028
-DESCRIPTION:Хто: Саймон\nГодини: 10\nКалендар: https
+DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
  ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9abd031f@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
  ретаргет · CNY 2028
-DESCRIPTION:Хто: Саймон\nГодини: 4\nКалендар: https:
+DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
  //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de808bca@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Блог / редакційна стаття про дроп: іс
  торія колаборації (SEO\, посилання для мед
  іа) · Перевипуск
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee3f52e2@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
 SUMMARY:План SMM дропу: прогрів → під час дроп
  у → після (пости\, сторіз\, рілс\, дати) · CNY
   2028
-DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 3\nКа
- лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
- /#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\, Марія\nГодини: 4.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:66ddb8ef@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271206
 SUMMARY:Виробництво постів дропу: прогрів\, з
  апуск\, після — з фото і відео пост-прода
  кшну · CNY 2028
-DESCRIPTION:Хто: SMM\, Саймон\nГодини: 3\nКалендар: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38767366@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271207
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
  еймс — лише апрув) · CNY 2028
 DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 2\nКалендар: https://nastyaderkach-dev.github.io/bearbri
+ дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
  ck-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfb41ee0@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271217
 SUMMARY:Лист для медіа + follow-up · CNY 2028
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb93cb29@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Пост: день народження бренду
-DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1\nПакет 
- у Medicom — до 1.12.\nКалендар: https://nastyaderkach-dev.git
- hub.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1.5\nПаке
+ т у Medicom — до 1.12.\nКалендар: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:551eaaac@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280115
 SUMMARY:Блог / редакційна стаття про дроп: іс
  торія колаборації (SEO\, посилання для мед
  іа) · CNY 2028
-DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Копірайтинг на лютий: розсилки + текс
@@ -607,7 +607,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Копірайтинг на березень: розсилки + т
@@ -621,7 +621,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Копірайтинг на квітень: розсилки + те
@@ -635,7 +635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Копірайтинг на травень: розсилки + те
@@ -649,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Копірайтинг на червень: розсилки + те
@@ -663,7 +663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Копірайтинг на липень: розсилки + тек
@@ -677,7 +677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Копірайтинг на серпень: розсилки + те
@@ -691,7 +691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:Копірайтинг на вересень: розсилки + т
@@ -705,7 +705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Копірайтинг на жовтень: розсилки + те
@@ -719,7 +719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Копірайтинг на листопад: розсилки + т
@@ -733,7 +733,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Копірайтинг на грудень: розсилки + те
@@ -747,7 +747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-c@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Копірайтинг на січень: розсилки + тек
@@ -761,7 +761,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-simon@core-calendar
-DTSTAMP:20261214T165027Z
+DTSTAMP:20261214T165921Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

@@ -412,6 +412,15 @@ function vBudget(){
   $('#bdr').onclick=()=>{BUD=JSON.parse(JSON.stringify(BUD_DEF));try{localStorage.removeItem('corecal-bud')}catch(e){};buildBudget();render()};
 }
 
+// ---------- estimates as in IT: ideal hours × rework/QA buffer + weekly operational load ----------
+const EST_F={'Олег':1.5,'Джеймс':1.5,'Саймон':1.5,'SMM':1.5,'Розробник':1.4,'Перекладач':1.4,'Влад':1.25,'Настя':1.25,'Марія':1.25,'Міна':1.25,'Юля':1.25};
+const EST_WHY={'1.5':'дизайн, тексти, контент: 1–2 кола правок після фідбеку','1.4':'розробка і переклад: QA, виправлення, повторна перевірка','1.25':'аналітика, медіабаїнг, управління: перевірки даних, погодження, комунікація навколо задачі'};
+const BAU={'Настя':5,'Марія':3,'Влад':2.5,'SMM':3.5,'Олег':1,'Саймон':1};
+const BAU_WHY={'Настя':'координація команди, пошта і месенджери, відповіді, контроль статусів — ≈1 год на день','Марія':'комунікація з Medicom і командою, дрібні питання по сайту','Влад':'щоденний моніторинг кабінетів Meta і Google — 30 хв на день','SMM':'ком’юніті-менеджмент: коментарі й директ — 30 хв на день (з початку роботи SMM)','Олег':'експорт файлів, дрібні правки, комунікація','Саймон':'дрібні правки текстів, комунікація'};
+const estFixed=t=>t.k==='ms'||t.k==='hol'||t.f.includes('booked')||/зустріч|\d+(?:[.,]\d+)?\s*год/i.test(t.t);
+function applyEst(){for(const t of D.tasks){if(t.user)continue;if(t.h0){delete t.h0;delete t.hu;t.f=t.f.filter(f=>f!=='hu')}
+  if(!t.hb)t.hb=t.h;const fx=estFixed(t);const h={};
+  for(const [p,v] of Object.entries(t.hb)){if(!v||fx){h[p]=v;continue}h[p]=Math.max(0.5,Math.round(v*(EST_F[p]||1)*2)/2)}t.h=h}}
 function load(st){ // hours per person per week, spread over weekdays of the span; st = only this stream
   const L={};D.people.forEach(p=>L[p]=new Array(NW).fill(0));
   for(const t of D.tasks){if(st&&t.s!==st)continue;
@@ -420,6 +429,7 @@ function load(st){ // hours per person per week, spread over weekdays of the spa
     if(!days.length)days.push(a);
     for(const [p,h] of Object.entries(t.h)){if(!L[p])continue;for(const x of days){const w=wi(x);if(w>=0&&w<NW)L[p][w]+=h/days.length}}
   }
+  if(!st){const ws=Math.max(0,wi(P(D.smm_start)));for(const [p,v] of Object.entries(BAU)){if(!L[p])continue;for(let w=p==='SMM'?ws:0;w<NW;w++)L[p][w]+=v}}
   return L}
 
 function kpis(){
@@ -504,7 +514,7 @@ function vYear(){
 function vLoad(){
   const SN=k=>(D.streams.find(x=>x[0]===k)||[])[1]||k;
   const LA=load(),L=state.s?load(state.s):LA;const ppl=D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak'&&(!state.p||p===state.p)&&(!state.s||L[p].some(v=>v>=0.5)));
-  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень${state.s?' · '+esc(SN(state.s)):''}</h2><p class="note">${state.s?`Години лише за напрямом «${esc(SN(state.s))}». Червоне — у цей тиждень загальне навантаження людини понад 32 год (з усіма напрямами).`:'Орієнтовні години з задач календаря. Червоне — понад 32 год.'} Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div>${state.s&&!ppl.length?'<p>За цим напрямом немає задач з годинами.</p>':''}<div class="tbl"><table class="heat"><thead><tr><th></th>`;
+  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень${state.s?' · '+esc(SN(state.s)):''}</h2><p class="note">${state.s?`Години лише за напрямом «${esc(SN(state.s))}». Червоне — у цей тиждень загальне навантаження людини понад 32 год (з усіма напрямами).`:'Години — оцінка як в IT: чиста робота × запас на правки й перевірки + щотижнева операційна робота (див. «Ритм і правила» → «Як рахуємо години»). Червоне — понад 32 год: це 80% від 40-годинного тижня, 20% лишаємо на непередбачене.'} Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div>${state.s&&!ppl.length?'<p>За цим напрямом немає задач з годинами.</p>':''}<div class="tbl"><table class="heat"><thead><tr><th></th>`;
   for(let w=0;w<NW;w++){h+=`<th class="w">${fmt(S0+w*7*DAY)}</th>`}h+='</tr></thead><tbody>';
   for(const p of ppl){h+=`<tr><td class="p">${p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const c=(state.s?LA[p][w]>32&&v>=0.5:v>32)?'var(--red)':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
     h+=`<td data-w="${w}" data-p="${p}" style="background:${c};color:${v>18||c==='var(--red)'?'var(--bg)':'var(--ink)'}"${state.s&&v>=0.5?` title="усього за тиждень: ${Math.round(LA[p][w])} год"`:''}>${v>=0.5?Math.round(v):''}</td>`}h+='</tr>'}
@@ -612,6 +622,10 @@ function vRules(){
   const fp=D.tasks.find(t=>t.smmc&&t.t.startsWith('Публікація')&&!t.t.includes('(з уже'));
   const sw=D.tasks.filter(t=>t.smmc&&t.f.includes('mtlate')).length;
   $('#main').innerHTML=`<div class="vh"><div><h2>Ритм і правила</h2><p class="note">Що відбувається щотижня і хто коли зайнятий. Налаштування планування — внизу сторінки.</p></div></div>
+  <h3 style="font-size:18px;margin:0 0 6px">Як рахуємо години (як в IT)</h3>
+  <p class="note" style="margin:0 0 8px">Оцінка задачі = чиста робота × запас на правки і перевірки. Зустрічі, вехи, заброньовані дні і задачі з годинами в назві — без запасу. Мінімум — 0,5 год. До задач додаємо щотижневу операційну роботу, якої немає в задачах. Ліміт — 32 год на тиждень: 80% від 40 год, 20% — на непередбачене (терміновий запит, баг, хвороба колеги). Свої години кожен може виправити в «Статус і коментар» → «Години на цю задачу».</p>
+  <div class="tbl" style="margin-bottom:10px"><table><thead><tr><th>Хто</th><th>Запас</th><th>Чому</th></tr></thead><tbody>${Object.entries(EST_WHY).map(([k,w])=>`<tr><td>${Object.keys(EST_F).filter(p=>String(EST_F[p])===k).join(', ')}</td><td>×${k.replace('.',',')}</td><td>${w}</td></tr>`).join('')}<tr><td>Павло, Medicom, Netpeak</td><td>×1</td><td>лише погодження і зовнішні роботи</td></tr></tbody></table></div>
+  <div class="tbl" style="margin-bottom:22px"><table><thead><tr><th>Операційна робота</th><th>Год на тиждень</th><th>Що це</th></tr></thead><tbody>${Object.entries(BAU).map(([p,v])=>`<tr><td>${p}</td><td>${String(v).replace('.',',')}</td><td>${BAU_WHY[p]}</td></tr>`).join('')}</tbody></table></div>
   <h3 style="font-size:18px;margin:0 0 6px">Хто що затверджує</h3>
   <div class="tbl" style="margin-bottom:24px"><table class="stack"><thead><tr><th>Що</th><th>Погоджують</th><th>Остаточно</th></tr></thead><tbody>
   ${[['<b>Великі зміни:</b> дата запуску, новий або скасований дроп чи подія, ринки, ціни, зміна місячного бюджету понад 10%, ціль ціни продажу, підрядники (SMM-агенція, Netpeak)','Настя, Марія','<b>Павло</b> — на загальній зустрічі в четвер'],
@@ -998,7 +1012,7 @@ function render(){
   document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+state.view));
   {const sec=['year','load','streams','budget','rules','open'].includes(state.view);const ts=$('#tsec'),tm=$('#tmore');if(ts&&tm){if(sec)ts.hidden=false;else if(!tm.dataset.u)ts.hidden=true;tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
   const ov=state.view==='ov'&&!(state.q&&state.q.trim().length>=2);$('#dash').hidden=!ov;const fl=document.querySelector('.flt');if(fl)fl.classList.toggle('min',['me','ov','budget','rules','open'].includes(state.view));
-  applyUser();if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
+  applyEst();applyUser();if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
 
 {const tm=$('#tmore');if(tm)tm.onclick=()=>{const ts=$('#tsec');ts.hidden=!ts.hidden;tm.dataset.u=ts.hidden?'':'1';tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
 fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
