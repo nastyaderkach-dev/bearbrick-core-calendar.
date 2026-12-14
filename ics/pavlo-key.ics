@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:619bd258@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Бюджет реклами на січень і рік 2027: ос
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10977a8a@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Бюджет реклами на лютий: остаточно з
@@ -40,8 +40,48 @@ DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:225d8207@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Старт локалізації: мова фази 1 — 繁體
+ 中文 для HK\, TW\, Macau\; обсяг сторінок\, бюджет
+ \, підрядник
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 0.5
+ \nПозначки: рішення\nДані Shopify\, червень–г
+ рудень 2026: HK $41\,9k + TW $18\,7k (≈17% продажів)\, HK 
+ — ринок №2 після US. Англійська лишається
+  для US\, CA\, SG\, UK\, AU\, MY. Translate & Adapt уже встано
+ влено\, мова поки лише англійська. Підряд
+ ник і бюджет — остаточно затверджує Пав
+ ло (загальна зустріч у четвер).\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92645824@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Levanta: старт — договір і тариф\, цілі (п
+ родажі через креаторів\, частка в оборот
+ і)\, ринки US/HK/SG
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 0.5
+ \nПозначки: рішення\nLevanta — платформа афі
+ ліатів і креаторів (є застосунок для Shopify
+ ): маркетплейс креаторів\, семплінг\, трек
+ інг продажів\, виплати. Модель на їхньому
+  лендінгу для Shopify: платформа + 4% від прод
+ ажів\, які привели їхні афіліати — уточн
+ ити умови. Підрядник і бюджет — остаточн
+ о затверджує Павло (загальна зустріч у ч
+ етвер).\nКалендар: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:638ee68a@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Бюджет реклами на березень: остаточн
@@ -56,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5c0c5c46@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Бюджет реклами на квітень: остаточно
@@ -70,8 +110,22 @@ DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:32916e33@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Рішення: продовжувати SEO після пілот
+ у? KPI vs baseline
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 0.5
+ \nПозначки: рішення\nПідрядник і бюджет —
+  остаточно затверджує Павло (загальна зу
+ стріч у четвер).\nКалендар: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5e2a6b5c@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Бюджет реклами на травень: остаточно
@@ -86,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c479113@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Бюджет реклами на червень: остаточно
@@ -100,8 +154,43 @@ DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:883fb7b3@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Levanta: рішення після 3 місяців — масшт
+ абувати чи ні (продажі\, ціна продажу чер
+ ез креатора vs Meta)
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 0.5
+ \nПозначки: рішення\nПідрядник і бюджет —
+  остаточно затверджує Павло (загальна зу
+ стріч у четвер).\nКалендар: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c13cf47@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Рішення по фазі 2: результати 繁中 і на
+ ступна мова — 简体中文 (MY\, SG\, CN)\, 한국어\, ไท
+ ย чи Español (MX)
+DESCRIPTION:Хто: Настя\, Марія\, Павло\nГодини: 0.5
+ \nПозначки: рішення\nКритерії: конверсія H
+ K/TW на 繁中 вища\, ніж на EN\; частка сесій 繁
+ 中 ≥30% у HK/TW. Фаза 2 ≈ 8 тижнів\, go-live не в ко
+ д-фриз 1 червня (25.05–08.06) — реалістично се
+ рпень. Там же — чи робимо листи Yespo на 繁中
+ . Підрядник і бюджет — остаточно затверд
+ жує Павло (загальна зустріч у четвер).\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e76adbb4@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Бюджет реклами на липень: остаточно 
@@ -116,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:46438c68@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Бюджет реклами на серпень: остаточно
@@ -131,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3424973@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Бюджет реклами на вересень: остаточн
@@ -146,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3045dd19@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Бюджет реклами на жовтень: остаточно
@@ -161,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f9de635@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Бюджет реклами на листопад: остаточн
@@ -176,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d44b2ce3@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Бюджет реклами на грудень: остаточно
@@ -191,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fcbfa563@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Рекламний бюджет і цілі на 2028: затвер
@@ -203,7 +292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e19ebfb@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Бюджет реклами на січень: остаточно 
@@ -218,7 +307,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0c9777@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Google Ads після 3 місяців: продовжуємо? KPI
@@ -235,7 +324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81f17977@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:CRO після договору: продовжуємо? KPI — о
@@ -252,7 +341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76d23a1a@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Email / retention після 3 місяців: продовжуєм
@@ -269,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5849700a@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SMM-агенція після 3 місяців: продовжує
@@ -285,8 +374,177 @@ DESCRIPTION:Хто: Павло\, Марія\, Настя\nГодини: 0.5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02b8bd17@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Затвердити з Павлом дроп Basquiat: дата з
+ апуску\, ринки\, ціна\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер. Після цього дата\, ринки\, ціна
+  і бюджет дропу змінюються лише з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a68c62e@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Затвердити з Павлом дроп Літній колі
+ р: дата запуску\, ринки\, ціна\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер. Після цього дата\, ринки\, ціна
+  і бюджет дропу змінюються лише з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d12dac3b@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Затвердити з Павлом дроп Halloween: дата 
+ запуску\, ринки\, ціна\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер. Після цього дата\, ринки\, ціна
+  і бюджет дропу змінюються лише з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b282822@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Затвердити з Павлом дроп Перевипуск:
+  дата запуску\, ринки\, ціна\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер. Після цього дата\, ринки\, ціна
+  і бюджет дропу змінюються лише з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4703e5@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Затвердити з Павлом дроп CNY 2028: дата з
+ апуску\, ринки\, ціна\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер. Після цього дата\, ринки\, ціна
+  і бюджет дропу змінюються лише з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1bbe3b02@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Затвердити з Павлом: Валентин (пара\, 
+ ринки\, дата 13.01) і Літній колір (дата 01.06\, 
+ колір\, ринки)
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nНа загальній зустріч
+ і в четвер — перед відправкою пакета Вал
+ ентина в Medicom 18.12.\nКалендар: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e2c2772@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Затвердити з Павлом: адвент-календар
+  — концепція\, бюджет на трафік\, ринки · 
+ Адвент
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПісля «Концепція адв
+ ента: погодити» 04.06.\nКалендар: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3326b55@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Затвердити з Павлом: Qixi — пара\, ринк
+ и HK/SG/MY/TW\, бюджет
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 0.5
+ \nПозначки: рішення\nПеред медіапланом по
+ дії 25.05.\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e690ec2@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Квартальний перегляд: затвердити з П
+ авлом — календар дропів\, ринки\, бюджет 
+ на квартал
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9301990@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Квартальний перегляд: затвердити з П
+ авлом — календар дропів\, ринки\, бюджет 
+ на квартал
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5ad113@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Квартальний перегляд: затвердити з П
+ авлом — календар дропів\, ринки\, бюджет 
+ на квартал
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb2323f@core-calendar
+DTSTAMP:20261214T100951Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Квартальний перегляд: затвердити з П
+ авлом — календар дропів\, ринки\, бюджет 
+ на квартал
+DESCRIPTION:Хто: Павло\, Настя\, Марія\nГодини: 1\n
+ Позначки: рішення\nКалендар: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:friday-checkin-pavlo@core-calendar
-DTSTAMP:20261213T163317Z
+DTSTAMP:20261214T100951Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

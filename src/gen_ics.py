@@ -44,7 +44,7 @@ def event(t, person, link):
     if fl: desc.append('Позначки: ' + ', '.join(fl))
     if t.get('n'): desc.append(t['n'])
     desc.append('Календар: ' + link)
-    lines = ['BEGIN:VEVENT', f"UID:{t['id']}@core-calendar", f'DTSTAMP:{stamp}', f"DTSTART;VALUE=DATE:{d0.strftime('%Y%m%d')}",
+    lines = ['BEGIN:VEVENT', f"UID:{t.get('id') or __import__('hashlib').md5((t['d']+t['t']).encode()).hexdigest()[:8]}@core-calendar", f'DTSTAMP:{stamp}', f"DTSTART;VALUE=DATE:{d0.strftime('%Y%m%d')}",
              f"DTEND;VALUE=DATE:{d1.strftime('%Y%m%d')}", 'SUMMARY:' + esc(title), 'DESCRIPTION:' + esc('\n'.join(x for x in desc if x)),
              'TRANSP:TRANSPARENT', 'END:VEVENT']
     return lines
@@ -72,7 +72,8 @@ T = [t for t in D['tasks'] if t['L'] not in grey]
 HIDE = {'Настя': [('2026-12-14', 'Бриф Валентина'), ('2026-12-14', 'Google Ads: фінальна перевірка'), ('2026-12-14', 'Гайди до Валентина і LNY'),
                   ('2026-12-15', 'Літній колір: узгодити дроп'), ('2026-12-16', 'Project Brief «Літній колір»'), ('2026-12-17', 'Внутрішнє погодження пакета Валентин'),
                   ('2026-12-17', 'Email: Gift Edition ч.2'), ('2026-12-17', 'Згода на підписку при оформленні'), ('2026-12-18', 'Календар дропів на 3–6 місяців'),
-                  ('2026-12-18', 'Майстер-шаблон листа від Netpeak')]}
+                  ('2026-12-18', 'Майстер-шаблон листа від Netpeak'),
+                  ('2026-12-14', 'Механіка пари'), ('2026-12-15', 'Бюджет реклами на січень'), ('2026-12-17', 'Бюджет реклами на січень')]}
 hidden = lambda p, t: any(t['d'] == d and t['t'].startswith(pre) for d, pre in HIDE.get(p, []))
 n = {}
 for p, sl in SLUG.items():
