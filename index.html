@@ -337,7 +337,7 @@ function buildSMM(){
 
 // ---------------- Budget forecast (media buyer model) ----------------
 const BUD_DEF={base:{'2026-12':396,'2027-01':400,'2027-02':400,'2027-03':420,'2027-04':420,'2027-05':400,'2027-06':400,'2027-07':420,'2027-08':400,'2027-09':450,'2027-10':450,'2027-11':380,'2027-12':500,'2028-01':400},
-  cpaBase:230,cpaDrop:230,cpaGift:240,cpaG:180,aov:660,aovDrop:740,google:50,waitlist:500,waitDays:10,launchAdd:300,rtDrop:80,giftXmas:375,advDay:80,target:165,breakeven:283};
+  cpaBase:230,cpaDrop:230,cpaGift:240,cpaG:180,aov:660,aovDrop:740,google:50,waitlist:700,waitDays:7,launchAdd:300,rtDrop:80,giftXmas:375,advDay:80,target:165,breakeven:283};
 // CPA seasonality from the account, Dec 2025 – Dec 2026 (monthly CPA vs the average): Sep best, Nov worst
 const SEAS={1:.9,2:1,3:1,4:1,5:1.1,6:1.1,7:.95,8:1.05,9:.8,10:.95,11:1.35,12:.95};
 const CPAm=(key,cpa)=>cpa*(SEAS[+key.slice(5)]||1);
@@ -514,9 +514,9 @@ function vYear(){
 function vLoad(){
   const SN=k=>(D.streams.find(x=>x[0]===k)||[])[1]||k;
   const LA=load(),L=state.s?load(state.s):LA;const ppl=D.people.filter(p=>p!=='Medicom'&&p!=='Netpeak'&&(!state.p||p===state.p)&&(!state.s||L[p].some(v=>v>=0.5)));
-  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень${state.s?' · '+esc(SN(state.s)):''}</h2><p class="note">${state.s?`Години лише за напрямом «${esc(SN(state.s))}». Жовте — у цей тиждень загальне навантаження людини 33–36 год, червоне — понад 36 год (з усіма напрямами).`:'Години — оцінка як в IT: чиста робота × запас на правки й перевірки + щотижнева операційна робота (див. «Ритм і правила» → «Як рахуємо години»). Норма — до 32 год (80% від 40-годинного тижня, 20% — на непередбачене). Жовте — 33–36 год: піковий тиждень, допустимо зрідка. Червоне — понад 36 год: переносимо задачі.'} Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div>${state.s&&!ppl.length?'<p>За цим напрямом немає задач з годинами.</p>':''}<div class="tbl"><table class="heat"><thead><tr><th></th>`;
+  let h=`<div class="vh"><div><h2>Навантаження по людях, год на тиждень${state.s?' · '+esc(SN(state.s)):''}</h2><p class="note">${state.s?`Години лише за напрямом «${esc(SN(state.s))}». Жовте — у цей тиждень загальне навантаження людини 33–36 год, червоне — понад 36 год (з усіма напрямами).`:'Години — оцінка як в IT: чиста робота × запас на правки й перевірки + щотижнева операційна робота (див. «Ритм і правила» → «Як рахуємо години»). Норма — до 32 год (80% від 40-годинного тижня, 20% — на непередбачене). Жовте — 33–36 год: піковий тиждень, допустимо зрідка. Червоне — понад 36 год: переносимо задачі. SMM — агенція з 04.01.2027: її години без кольорів, це обсяг для договору.'} Натисніть клітинку, щоб побачити задачі цієї людини за тиждень. Netpeak і Medicom не рахуємо.</p></div></div>${state.s&&!ppl.length?'<p>За цим напрямом немає задач з годинами.</p>':''}<div class="tbl"><table class="heat"><thead><tr><th></th>`;
   for(let w=0;w<NW;w++){h+=`<th class="w">${fmt(S0+w*7*DAY)}</th>`}h+='</tr></thead><tbody>';
-  for(const p of ppl){h+=`<tr><td class="p">${p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const tot=state.s?LA[p][w]:v;const c=(state.s&&v<0.5)?`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`:tot>36?'var(--red)':tot>32?'#e0a100':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
+  for(const p of ppl){h+=`<tr><td class="p">${p==='SMM'?'SMM<br><span class="note" style="font-weight:400">агенція, обсяг для договору</span>':p}</td>`;for(let w=0;w<NW;w++){const v=L[p][w];const tot=state.s?LA[p][w]:v;const c=(state.s&&v<0.5)||p==='SMM'?`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`:tot>36?'var(--red)':tot>32?'#e0a100':`color-mix(in srgb,var(--ink) ${Math.min(80,v*2.4)}%,var(--bg))`;
     h+=`<td data-w="${w}" data-p="${p}" style="background:${c};color:${v>18||c==='var(--red)'?'var(--bg)':'var(--ink)'}"${state.s&&v>=0.5?` title="усього за тиждень: ${Math.round(LA[p][w])} год"`:''}>${v>=0.5?Math.round(v):''}</td>`}h+='</tr>'}
   h+='</tbody></table></div>';
   if(!ppl.length){$('#main').innerHTML=h.slice(0,h.indexOf('<div class="tbl">'));return}
@@ -876,7 +876,7 @@ function renderOv(){const el=$('#ovw');if(!el)return;
   const ls=D.launches.filter(l=>l.t0&&l.type!=='opt'&&P(l.t0)>=today-21*DAY).sort((a,b)=>P(a.t0)-P(b.t0));
   const st=l=>{if(l.grey)return '⚪';const c=launchChecks(l);return c.some(x=>x[0]==='🔴')?'🔴':c.length?'🟠':'🟢'};
   const nx=ls.find(l=>!l.grey&&P(l.t0)>=today);
-  const over=D.people.filter(p=>!['Medicom','Netpeak'].includes(p)).map(p=>{let mx=0,mw=w0;for(let w=w0;w<Math.min(NW,w0+4);w++)if(L[p][w]>mx){mx=L[p][w];mw=w}return [p,mx,mw]}).filter(x=>x[1]>36).sort((a,b)=>b[1]-a[1]);
+  const over=D.people.filter(p=>!['Medicom','Netpeak','SMM'].includes(p)).map(p=>{let mx=0,mw=w0;for(let w=w0;w<Math.min(NW,w0+4);w++)if(L[p][w]>mx){mx=L[p][w];mw=w}return [p,mx,mw]}).filter(x=>x[1]>36).sort((a,b)=>b[1]-a[1]);
   const dec=D.tasks.filter(t=>P(t.d)>=today&&P(t.d)<=today+30*DAY&&!GR(t.L)&&t.f.includes('decision')&&t.o.includes('Настя')).sort((a,b)=>P(a.d)-P(b.d));
   const nred=ls.filter(l=>st(l)==='🔴').length,nor=ls.filter(l=>st(l)==='🟠').length;
   const od=overdue();
