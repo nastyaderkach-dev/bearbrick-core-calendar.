@@ -196,7 +196,7 @@ const fmt=(ms,o)=>{const d=new Date(ms);return String(d.getUTCDate()).padStart(2
 const DN=['пн','вт','ср','чт','пт','сб','нд'];
 const MN=['січ','лют','бер','кві','тра','чер','лип','сер','вер','жов','лис','гру'];
 const COL={drop:'#e4002b',mt:'#b00020',crea:'#7a4dd8',meta:'#1d6fe0',gads:'#0f9d58',smm:'#d4378c',email:'#e07a00',cro:'#00897b',seo:'#5b6c00',pr:'#8d5a2b',site:'#455a64',loc:'#0277bd',prod:'#6d4c41',rep:'#212121',core:'#c2185b',bud:'#0b6e4f',hol:'#9e9e9e'};
-const FL={mt:['Medicom','r'],closure:['японські свята','r'],late:['запізнення','r'],risk:['ризик','r'],conflict:['конфлікт з фризом','r'],est:['орієнтовно','g'],tbd:['уточнити','g'],decision:['рішення','r'],budget:['бюджет','g'],booked:['заброньований день','g'],seq:['порядок кроків','r'],mtlate:['відповідь після 1-го','r'],cond:['якщо потрібно','g'],freeze:['код-фриз','g'],cutoff:['дедлайн доставки','r']};
+const FL={mt:['Medicom','r'],closure:['японські свята','r'],late:['запізнення','r'],risk:['ризик','r'],conflict:['конфлікт з фризом','r'],est:['орієнтовно','g'],tbd:['уточнити','g'],decision:['рішення','r'],budget:['бюджет','g'],booked:['заброньований день','g'],seq:['порядок кроків','r'],mtlate:['відповідь після 1-го','r'],cond:['якщо потрібно','g'],freeze:['код-фриз','g'],cutoff:['дедлайн доставки','r'],user:['додано вручну','g'],hu:['години змінено','g']};
 let D,S0,NW,state={view:'week',w:0,p:'',s:'',o:'AB',q:'',nw:false,L:'val'},done={};
 try{done=JSON.parse(localStorage.getItem('corecal-done')||'{}')}catch(e){}
 try{const f=JSON.parse(localStorage.getItem('corecal-f')||'{}');if(f.L)state.L=f.L}catch(e){}
@@ -461,7 +461,7 @@ function ribbon(){
   const sel=g.querySelector('.sel');if(sel){const rs=$('#rs');const x=sel.offsetLeft-rs.clientWidth/2;if(Math.abs(rs.scrollLeft-x)>rs.clientWidth/2)rs.scrollLeft=x}
 }
 
-function card(t,pp){const k=t.id;const h=hlab(t,typeof pp==='string'?pp:state.p);const dn=isDone(k);const st=syncOn?(SY.st[k]||{}).s:'';const nc=syncOn?(SY.cm[k]||[]).length:0;
+function card(t,pp){const k=t.id;const h=hlab(t,typeof pp==='string'?pp:state.p);const dn=isDone(k);const st=syncOn?(SY.st[k]||{}).s:'';const nc=syncOn?(SY.cm[k]||[]).filter(c=>!sysCm(c)).length:0;
   return `<div class="t${dn?' done':''}${GR(t.L)?' gr':''}${t.k==='ms'?' ms':''}"><input type="checkbox" data-id="${k}" ${dn?'checked':''} aria-label="Виконано">
   <div class="tt"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</div>
   <div class="tm">${(()=>{const pp2=typeof pp==='string'?pp:state.p;const hv=t.o.map(n=>t.h[n]||0);if(!pp2&&t.o.length>1&&t.o.length<=5&&hv.some(v=>v>0)&&!hv.every(v=>v===hv[0]))return esc(t.o.map(n=>t.h[n]?n+' '+(+t.h[n].toFixed(1))+' год':n).join(', '));return esc(own(t))+(h?' · '+h:'')})()}${t.L?' · '+esc(LN(t.L)):''}${t.e!==t.d?' · до '+fmt(P(t.e)):''}</div>
@@ -685,7 +685,7 @@ function vMe(){
   const mx=Math.max(30,...L);const next4=L.slice(w0,w0+4).reduce((a,b)=>a+b,0);
   const bk=BOOK.filter(r=>r[0].replace(/\s*\(.*?\)/g,'').split(/,\s*/).includes(me));
   const mtMine=mine.filter(t=>t.f.includes('mt')&&P(t.d)>=today).slice(0,1)[0];
-  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Як працювати: щоп’ятниці 2 хвилини — поставте галочку біля зробленого. Питання чи блокер — «Статус і коментар» під задачею. Збережіть цю сторінку в закладки: вона завжди відкриває ваш план.</p></div><div class="btns"><button class="btn" id="mel">Копіювати моє посилання</button><button class="btn" id="mcw">Копіювати мій тиждень</button><button class="btn" id="mex">Завантажити в Excel</button></div></div><p class="note" id="mexs" role="status" style="margin:-6px 0 10px"></p><details style="margin:0 0 12px"><summary style="cursor:pointer">Не ви? Обрати іншу людину</summary><div style="margin-top:8px">${pick}</div></details>${subBlock(me)}${SYNC_URL&&!syncOn?`<p class="note">Спільні статуси і коментарі працюють у версії на GitHub: <a href="https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-${SLUG[me]}">відкрити</a>.</p>`:''}
+  let h=`<div class="vh"><div><h2>${esc(me)}: мій план</h2><p class="note">Як працювати: щоп’ятниці 2 хвилини — поставте галочку біля зробленого. Питання чи блокер — «Статус і коментар» під задачею. Своя задача — «+ Додати свою задачу»; інші години — «Статус і коментар» → «Години на цю задачу». Збережіть цю сторінку в закладки: вона завжди відкриває ваш план.</p></div><div class="btns">${syncOn?'<button class="btn k" id="madd">+ Додати свою задачу</button>':''}<button class="btn" id="mel">Копіювати моє посилання</button><button class="btn" id="mcw">Копіювати мій тиждень</button><button class="btn" id="mex">Завантажити в Excel</button></div></div><p class="note" id="mexs" role="status" style="margin:-6px 0 10px"></p><details style="margin:0 0 12px"><summary style="cursor:pointer">Не ви? Обрати іншу людину</summary><div style="margin-top:8px">${pick}</div></details>${subBlock(me)}${SYNC_URL&&!syncOn?`<p class="note">Спільні статуси і коментарі працюють у версії на GitHub: <a href="https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-${SLUG[me]}">відкрити</a>.</p>`:''}
   ${(()=>{const od=overdue(me);return od.length?`<div class="risk" style="margin:0 0 14px"><b>${od.length} ${od.length===1?'задача':od.length<5?'задачі':'задач'} з минулим терміном без позначки «виконано».</b> Якщо зроблено — поставте галочку, якщо ні — напишіть коментар або нову дату. Щоп’ятниці 2 хвилини.<div style="margin-top:8px">${od.slice(0,8).map(t=>card(t,me)).join('')}</div>${od.length>8?`<p class="note">…і ще ${od.length-8} — у «Огляді» → «Прострочено».</p>`:''}</div>`:''})()}
   <div class="lgrid" style="margin-bottom:18px"><div class="lc"><b>${Math.round(L[w0]||0)} год</b><span>цей тиждень</span></div><div class="lc"><b>${Math.round(next4)} год</b><span>наступні 4 тижні</span></div><div class="lc"><b>${wk(w0).length}</b><span>задач цього тижня</span></div><div class="lc"><b>${mtMine?fmt(P(mtMine.d)):overdue(me).length}</b><span>${mtMine?'наступна відправка в Medicom':'не відмічено з минулих тижнів'}</span></div></div>
   <h3 style="font-size:16px;margin:0 0 2px">Навантаження по тижнях</h3><p class="note" style="margin:0 0 6px">Стовпчик — тиждень року; чорний — цей тиждень, червоний — понад 32 год. Натисніть стовпчик, щоб відкрити тиждень.</p><div class="rs" style="margin-bottom:20px"><div style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(22px,1fr);align-items:end;height:90px;gap:2px;min-width:max-content">${L.map((v,i)=>`<button data-w="${i}" title="${fmt(S0+i*7*DAY)}: ${Math.round(v)} год" style="border:0;padding:0;cursor:pointer;height:${Math.max(2,v/mx*86)}px;background:${v>32?'var(--red)':i===w0?'var(--ink)':'color-mix(in srgb,var(--ink) 45%,var(--bg))'}"></button>`).join('')}</div></div>`;
@@ -695,7 +695,7 @@ function vMe(){
   const rest={};for(let w=w0+4;w<NW;w++){const a=S0+w*7*DAY;const k=new Date(a).toISOString().slice(0,7);(rest[k]=rest[k]||[]).push(w)}
   if(Object.keys(rest).length)h+=`<h3 style="font-size:20px;margin:26px 0 8px">Далі — весь рік по місяцях</h3><p class="note" style="margin:0 0 10px">Натисніть на місяць, щоб розгорнути тижні.</p>`+Object.entries(rest).map(([k,ws])=>{const hrs=ws.reduce((x,w)=>x+(L[w]||0),0);const n=ws.reduce((x,w)=>x+wk(w).filter(t=>{const a=S0+w*7*DAY;return P(t.d)>=a}).length,0);if(!n&&!hrs)return '';return `<details class="mo2"><summary>${MNOM[+k.slice(5)-1]} ${k.slice(0,4)} <span class="sm">${n} ${n%10===1&&n%100!==11?'задача':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'задачі':'задач'} · ≈${Math.round(hrs)} год</span></summary>${ws.map(w=>wkHtml(w,'Тиждень')).join('')}</details>`}).join('');
   $('#main').innerHTML=h;
-  $('#mex').onclick=()=>exportXlsx(me,false,$('#mexs'));
+  $('#mex').onclick=()=>exportXlsx(me,false,$('#mexs'));{const ma=$('#madd');if(ma)ma.onclick=()=>openAdd(me)}
   {const sd=$('#subd');if(sd)sd.addEventListener('toggle',()=>{if(!sd.open)try{localStorage.setItem('corecal-subseen','1')}catch(e){}});if(sd)sd.addEventListener('click',e=>{if(e.target.closest('a,[data-cp]'))try{localStorage.setItem('corecal-subseen','1')}catch(x){}})}
   $('#main').querySelectorAll('[data-cp]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.cp).then(()=>{b.textContent='Скопійовано'},()=>{b.textContent=b.dataset.cp}));
   $('#mcw').onclick=e=>{const a=S0+w0*7*DAY;navigator.clipboard.writeText(digest(a,a+6*DAY,me)).then(()=>{e.target.textContent='Скопійовано'},()=>{e.target.textContent='Не вдалося'})};
@@ -760,17 +760,64 @@ function openTP(id){const t=D.tasks.find(x=>x.id===id);if(!t)return;let ov=$('#t
   ov.innerHTML=`<div role="dialog" aria-modal="true" aria-label="Задача" style="background:var(--bg,#fff);color:var(--ink,#111);max-width:640px;width:100%;padding:20px;border:2px solid currentColor">
    <div style="display:flex;justify-content:space-between;gap:10px"><h3 style="margin:0;font-size:19px">${esc(t.t)}</h3><button class="btn" id="tpx" aria-label="Закрити" style="align-self:flex-start;white-space:nowrap">✕</button></div>
    <p class="note" style="margin:6px 0 12px">${fmt(P(t.d),1)}${t.e!==t.d?' – '+fmt(P(t.e),1):''} · ${esc(t.o.join(', '))}${t.L?' · '+esc(LN(t.L)):''}</p>${t.n?`<p style="margin:0 0 12px">${esc(t.n)}</p>`:''}
-   <label style="display:flex;gap:8px;align-items:center;margin:0 0 14px"><b>Статус</b><select id="tps">${Object.entries(STL).map(([k,v])=>`<option value="${k}" ${k===cur?'selected':''}>${v}</option>`).join('')}</select>${SY.st[id]?`<span class="note">змінив(ла) ${esc(SY.st[id].by||'')}</span>`:''}</label><p class="note" style="margin:-8px 0 14px">Галочка біля задачі = «Готово».</p>
-   <h4 style="margin:0 0 6px">Коментарі</h4><div id="tpc">${cms.length?cms.map(c=>`<p style="margin:0 0 8px"><b>${esc(c.by||'')}</b> <span class="note">${c.at?esc(String(c.at).slice(8,10)+'.'+String(c.at).slice(5,7)):''}</span><br>${esc(c.text)}</p>`).join(''):'<p class="note">Поки немає.</p>'}</div>
+   <label style="display:flex;gap:8px;align-items:center;margin:0 0 14px"><b>Статус</b><select id="tps">${Object.entries(STL).map(([k,v])=>`<option value="${k}" ${k===cur?'selected':''}>${v}</option>`).join('')}</select>${SY.st[id]?`<span class="note">змінив(ла) ${esc(SY.st[id].by||'')}</span>`:''}</label><p class="note" style="margin:-8px 0 14px">Галочка біля задачі = «Готово».</p>${(()=>{const ow=t.o.filter(p=>p!=='Medicom');if(!ow.length)return '';const sel=ow.includes(me)?me:ow[0];return `<div style="margin:0 0 14px;padding:10px;border:1px dashed currentColor"><b>Години на цю задачу</b> <span class="note">зараз: ${esc(ow.map(p=>p+' '+(+(t.h[p]||0).toFixed(1))+' год').join(', '))}${t.hu?' · змінено вручну':''}</span><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px"><select id="tphp" aria-label="Чиї години">${ow.map(p=>`<option ${p===sel?'selected':''}>${esc(p)}</option>`).join('')}</select><input id="tphv" type="number" min="0" max="200" step="0.5" inputmode="decimal" style="width:90px;font:inherit;font-size:16px" value="${+(t.h[sel]||0).toFixed(1)}" aria-label="Годин"> год <button class="btn" id="tphs">Зберегти години</button></div><p class="note" style="margin:6px 0 0">Якщо задача забирає більше чи менше часу — змініть: навантаження перерахується для всіх.</p></div>`})()}${t.user?`<div class="btns" style="margin:0 0 14px"><button class="btn" id="tpue">Змінити мою задачу</button><button class="btn" id="tpud">Видалити мою задачу</button></div>`:''}
+   <h4 style="margin:0 0 6px">Коментарі</h4><div id="tpc">${cms.length?cms.map(c=>{const dt=c.at?esc(String(c.at).slice(8,10)+'.'+String(c.at).slice(5,7)):'';return sysCm(c)?`<p class="note" style="margin:0 0 8px">${esc(c.by||'')} · ${dt} · ${esc(sysTxt(c))}</p>`:`<p style="margin:0 0 8px"><b>${esc(c.by||'')}</b> <span class="note">${dt}</span><br>${esc(c.text)}</p>`}).join(''):'<p class="note">Поки немає.</p>'}</div>
    <label style="display:block;margin:10px 0 4px">Хто пише <select id="tpw">${D.people.filter(p=>p!=='Medicom').map(p=>`<option ${p===me?'selected':''}>${p}</option>`).join('')}</select></label>
    <textarea id="tpt" rows="3" style="width:100%;font:inherit;font-size:16px" placeholder="Питання, блокер, посилання на файл…"></textarea>
    <div style="display:flex;gap:8px;margin-top:8px"><button class="btn k" id="tpsend">Надіслати коментар</button><span class="note" id="tpm" role="status"></span></div></div>`;
   const close=()=>{ov.remove()};$('#tpx').onclick=close;ov.onclick=e=>{if(e.target===ov)close()};
+  {const hp=$('#tphp'),hv=$('#tphv'),hs=$('#tphs');if(hp){hp.onchange=()=>{hv.value=+(t.h[hp.value]||0).toFixed(1)};hs.onclick=async()=>{const v=Math.round(Math.max(0,Math.min(200,+String(hv.value).replace(',','.')||0))*2)/2;const who=hp.value;hs.disabled=true;
+    const by=$('#tpw').value,tx=`#h ${who}=${v}\nГодини: ${who} — ${v} год (було ${+(t.h[who]||0).toFixed(1)})`;const ok=await syncPost({a:'comment',id,by,text:tx,title:t.t});hs.disabled=false;
+    if(!ok){$('#tpm').textContent='Не вдалося зберегти. Перевірте інтернет.';return}(SY.cm[id]=SY.cm[id]||[]).push({by,text:tx,at:new Date().toISOString()});close();render();toast('Години збережено ✓ Навантаження оновлено')}}}
+  {const ue=$('#tpue'),ud=$('#tpud');if(ue)ue.onclick=()=>{close();openAdd(t.o[0],t)};if(ud)ud.onclick=async()=>{if(ud.dataset.c!=='1'){ud.dataset.c='1';ud.textContent='Точно видалити? Натисніть ще раз';return}const by=$('#tpw').value,tx='#del\nЗадачу видалено: '+t.t;const ok=await syncPost({a:'comment',id,by,text:tx,title:t.t});if(!ok){$('#tpm').textContent='Не вдалося. Перевірте інтернет.';return}(SY.cm[id]=SY.cm[id]||[]).push({by,text:tx,at:new Date().toISOString()});close();render();toast('Задачу видалено')}}
   $('#tps').onchange=async e=>{const s=e.target.value;SY.st[id]={s,by:$('#tpw').value,at:new Date().toISOString()};const ok=await syncPost({a:'status',id,s,by:$('#tpw').value,title:t.t});$('#tpm').textContent=ok?'Статус збережено ✓':'Не вдалося зберегти. Перевірте інтернет.';render()};
   $('#tpsend').onclick=async()=>{const b=$('#tpsend'),tx=$('#tpt').value.trim();if(!tx){$('#tpm').textContent='Напишіть коментар';return}const by=$('#tpw').value;b.disabled=true;b.textContent='Надсилаю…';$('#tpm').textContent='';
     const ok=await syncPost({a:'comment',id,by,text:tx,title:t.t});
     if(!ok){b.disabled=false;b.textContent='Надіслати коментар';$('#tpm').textContent='Не вдалося надіслати. Перевірте інтернет і спробуйте ще раз.';return}
     (SY.cm[id]=SY.cm[id]||[]).push({by,text:tx,at:new Date().toISOString()});const o=$('#tp');if(o)o.remove();render();toast('Коментар надіслано ✓')};
+}
+// ---------- own tasks and hours (temporary: stored as comments in the status table, no changes to the table or script) ----------
+const UPRE='u:';
+const sysCm=c=>/^#(task|h|del)\b/.test(String(c&&c.text||''));
+const sysTxt=c=>{const s=String(c.text||'');const l=s.split('\n');return l[1]||(s.startsWith('#del')?'задачу видалено':s.startsWith('#h')?'години змінено':'задачу змінено')};
+function applyUser(){
+  D.tasks=D.tasks.filter(t=>!t.user);
+  for(const t of D.tasks){if(t.h0){t.h=t.h0;delete t.h0;delete t.hu;t.f=t.f.filter(f=>f!=='hu')}}
+  if(!syncOn)return;
+  const byId=new Map(D.tasks.map(t=>[t.id,t]));
+  for(const [id,cms] of Object.entries(SY.cm)){
+    if(id.startsWith(UPRE)){let last=null,who='';
+      for(const c of cms){const s=String(c.text||'');if(s.startsWith('#del'))last=null;else if(s.startsWith('#task')){try{last=JSON.parse(s.slice(5).split('\n')[0])}catch(e){}}}
+      if(!last||!last.t||!/^\d{4}-\d\d-\d\d$/.test(last.d||'')||!D.people.includes(last.o))continue;
+      const e=/^\d{4}-\d\d-\d\d$/.test(last.e||'')&&last.e>=last.d?last.e:last.d;
+      D.tasks.push({id,user:1,d:last.d,e,t:String(last.t).slice(0,200),s:COL[last.s]?last.s:'drop',o:[last.o],h:{[last.o]:Math.max(0,Math.min(200,+last.h||0))},L:'',n:String(last.n||'').slice(0,500),f:['user'],k:'task'});
+      continue}
+    const t=byId.get(id);if(!t)continue;const ov={};
+    for(const c of cms){const m=String(c.text||'').match(/^#h (.+?)=([\d.]+)/);if(m&&t.o.includes(m[1]))ov[m[1]]=Math.max(0,Math.min(200,+m[2]))}
+    if(Object.keys(ov).length){t.h0=t.h;t.h=Object.assign({},t.h,ov);t.hu=ov;if(!t.f.includes('hu'))t.f=t.f.concat('hu')}
+  }
+}
+function openAdd(me,t){let ov=$('#tp');if(!ov){ov=document.createElement('div');ov.id='tp';document.body.appendChild(ov)}
+  const ed=!!t;const today=D.today;const v=t||{t:'',d:today,e:today,s:'drop',n:'',h:{}};const who=ed?t.o[0]:me;
+  ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-start;justify-content:center;z-index:50;padding:5vh 12px;overflow:auto';
+  const L=(lab,inner)=>`<label style="display:block;margin:0 0 10px"><b style="display:block;margin-bottom:4px">${lab}</b>${inner}</label>`;const I='style="width:100%;font:inherit;font-size:16px;padding:6px"';
+  ov.innerHTML=`<div role="dialog" aria-modal="true" aria-label="${ed?'Змінити задачу':'Нова задача'}" style="background:var(--bg,#fff);color:var(--ink,#111);max-width:560px;width:100%;padding:20px;border:2px solid currentColor">
+   <div style="display:flex;justify-content:space-between;gap:10px"><h3 style="margin:0 0 4px;font-size:19px">${ed?'Змінити мою задачу':'Додати свою задачу'}</h3><button class="btn" id="tpx" aria-label="Закрити" style="align-self:flex-start">✕</button></div>
+   <p class="note" style="margin:0 0 14px">Задачу побачать усі в календарі, а години одразу підуть у навантаження. Тимчасово: у підписку Google Календаря ці задачі не потрапляють.</p>
+   ${L('Хто',`<select id="ua-o" ${I}>${D.people.filter(p=>p!=='Medicom').map(p=>`<option ${p===who?'selected':''}>${esc(p)}</option>`).join('')}</select>`)}
+   ${L('Що зробити',`<input id="ua-t" maxlength="200" ${I} value="${esc(v.t)}" placeholder="Напр.: Звіт для Павла по Q4">`)}
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${L('Початок',`<input id="ua-d" type="date" ${I} value="${esc(v.d)}" min="${D.start}" max="${D.end}">`)}${L('Кінець (якщо кілька днів)',`<input id="ua-e" type="date" ${I} value="${esc(v.e)}" min="${D.start}" max="${D.end}">`)}</div>
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${L('Годин усього',`<input id="ua-h" type="number" min="0" max="200" step="0.5" inputmode="decimal" ${I} value="${ed?+(t.h[who]||0):1}">`)}${L('Напрям',`<select id="ua-s" ${I}>${D.streams.filter(([k])=>k!=='hol').map(([k,n])=>`<option value="${k}" ${k===v.s?'selected':''}>${esc(n)}</option>`).join('')}</select>`)}</div>
+   ${L('Примітка (необов’язково)',`<textarea id="ua-n" rows="2" maxlength="500" ${I}>${esc(v.n)}</textarea>`)}
+   <div style="display:flex;gap:8px;align-items:center"><button class="btn k" id="ua-go">${ed?'Зберегти зміни':'Додати задачу'}</button><span class="note" id="ua-m" role="status"></span></div></div>`;
+  const close=()=>ov.remove();$('#tpx').onclick=close;ov.onclick=e=>{if(e.target===ov)close()};
+  $('#ua-go').onclick=async()=>{const o=$('#ua-o').value,tt=$('#ua-t').value.trim(),d=$('#ua-d').value,e0=$('#ua-e').value,h=Math.round(Math.max(0,Math.min(200,+String($('#ua-h').value).replace(',','.')||0))*2)/2,st=$('#ua-s').value,n=$('#ua-n').value.trim();
+    if(!tt){$('#ua-m').textContent='Напишіть, що зробити';return}if(!/^\d{4}-\d\d-\d\d$/.test(d)){$('#ua-m').textContent='Вкажіть дату початку';return}
+    const e=e0&&e0>=d?e0:d;const id=ed?t.id:UPRE+Math.random().toString(36).slice(2,10);const rec={t:tt,d,e,o,h,s:st,n};
+    const tx='#task '+JSON.stringify(rec)+'\n'+(ed?'Задачу змінено: ':'Нова задача: ')+o+', '+fmt(P(d))+(e!==d?'–'+fmt(P(e)):'')+', '+h+' год — '+tt;
+    const b=$('#ua-go');b.disabled=true;b.textContent='Зберігаю…';const ok=await syncPost({a:'comment',id,by:o,text:tx,title:tt});
+    if(!ok){b.disabled=false;b.textContent=ed?'Зберегти зміни':'Додати задачу';$('#ua-m').textContent='Не вдалося зберегти. Перевірте інтернет.';return}
+    (SY.cm[id]=SY.cm[id]||[]).push({by:o,text:tx,at:new Date().toISOString()});close();render();toast(ed?'Задачу змінено ✓':'Задачу додано ✓ Вона вже в календарі і навантаженні')};
 }
 // ---------- calendar subscription ----------
 const PUB='https://nastyaderkach-dev.github.io/bearbrick-core-calendar./';const ICS_BASE=PUB+'ics/';
@@ -951,7 +998,7 @@ function render(){
   document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+state.view));
   {const sec=['year','load','streams','budget','rules','open'].includes(state.view);const ts=$('#tsec'),tm=$('#tmore');if(ts&&tm){if(sec)ts.hidden=false;else if(!tm.dataset.u)ts.hidden=true;tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
   const ov=state.view==='ov'&&!(state.q&&state.q.trim().length>=2);$('#dash').hidden=!ov;const fl=document.querySelector('.flt');if(fl)fl.classList.toggle('min',['me','ov','budget','rules','open'].includes(state.view));
-  if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
+  applyUser();if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
 
 {const tm=$('#tmore');if(tm)tm.onclick=()=>{const ts=$('#tsec');ts.hidden=!ts.hidden;tm.dataset.u=ts.hidden?'':'1';tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
 fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
