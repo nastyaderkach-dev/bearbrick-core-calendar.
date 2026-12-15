@@ -1,0 +1,505 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Pavlo (no weekly tasks)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:619bd258@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Ad budget for January and the year 2027: final approval with Pavlo 
+ (at the general meeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks. 
+ Plus the annual budget 2027 and the cost-per-sale goal ≤ $165 (by quarte
+ r $190 → $170 → $160 → $150).\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10977a8a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Ad budget for February: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:225d8207@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Localisation start: phase 1 language — 繁體中文 for HK\, TW\,
+  Macau\; page volume\, budget\, contractor
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 0.5\nFlags: decision\nShopi
+ fy data\, June–December 2026: HK $41.9k + TW $18.7k (≈17% of sales)\, 
+ HK is market №2 after the US. English stays for US\, CA\, SG\, UK\, AU\,
+  MY. Translate & Adapt is already installed\, the only language so far is 
+ English. Contractor and budget — final approval by Pavlo (general meetin
+ g on Thursday).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92645824@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Levanta: start — contract and plan\, goals (sales via creators\, 
+ share of turnover)\, markets US/HK/SG
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 0.5\nFlags: decision\nLevan
+ ta — an affiliate and creator platform (has a Shopify app): creator mark
+ etplace\, sampling\, sales tracking\, payouts. Model on their Shopify land
+ ing page: platform + 4% of the sales their affiliates bring — confirm th
+ e terms. Contractor and budget — final approval by Pavlo (general meetin
+ g on Thursday). Moved 14.12.2026 to balance the workload.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:638ee68a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Ad budget for March: final approval with Pavlo (at the general meet
+ ing)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c0c5c46@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Ad budget for April: final approval with Pavlo (at the general meet
+ ing)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32916e33@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Decision: continue SEO after the pilot? KPI vs baseline
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 0.5\nFlags: decision\nContr
+ actor and budget — final approval by Pavlo (general meeting on Thursday)
+ .\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2a6b5c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ad budget for May: final approval with Pavlo (at the general meetin
+ g)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c479113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ad budget for June: final approval with Pavlo (at the general meeti
+ ng)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:883fb7b3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Levanta: decision after 3 months — scale or not (sales\, cost per
+  sale via a creator vs Meta)
+DESCRIPTION:Who: Nastya\, Maria\, Nora\, Pavlo\nHours: 0.5\nFlags: decision
+ \nContractor and budget — final approval by Pavlo (general meeting on Th
+ ursday).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c13cf47@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Phase 2 decision: 繁中 results and the next language — 简体
+ 中文 (MY\, SG\, CN)\, 한국어\, ไทย or Español (MX)
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 0.5\nFlags: decision\nCrite
+ ria: HK/TW conversion on 繁中 is higher than on EN\; 繁中 share of ses
+ sions ≥30% in HK/TW. Phase 2 ≈ 8 weeks\, go-live not in the code freez
+ e 1 June (25.05–08.06) — realistically August. Also — whether we do 
+ Yespo emails in 繁中. Contractor and budget — final approval by Pavlo 
+ (general meeting on Thursday).\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e76adbb4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Ad budget for July: final approval with Pavlo (at the general meeti
+ ng)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46438c68@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Ad budget for August: final approval with Pavlo (at the general mee
+ ting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3424973@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Ad budget for September: final approval with Pavlo (at the general 
+ meeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3045dd19@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ad budget for October: final approval with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9de635@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Ad budget for November: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d44b2ce3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Ad budget for December: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbfa563@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ad budget and goals for 2028: approve with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e19ebfb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Ad budget for January: final approval with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads after 3 months: continue? KPI — +7…15 orders a month
+ \, sale ≈ $120–250
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\, Vlad\nHours: 0.5\nFlags: decision
+ \nEach new channel gets 3 months and KPIs (financial analysis “Analysis
+ ”\, section 8)\; we switch on the next one only if the previous ones pai
+ d back. Discuss at the general meeting.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81f17977@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:CRO after the contract: continue? KPI — payment from ≈21% to 23
+ –28% of those who started checkout
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 0.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76d23a1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Email / retention after 3 months: continue? KPI — 5–8% of site 
+ sales from email\, a base for drops
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 0.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5849700a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SMM agency after 3 months: continue? KPI — +5 orders a month (UTM
+ )\, brand search\, content for ads
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 0.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02b8bd17@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Approve the Basquiat drop with Pavlo: launch date\, markets\, price
+ \, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209916cc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Approve the Summer colour drop with Pavlo: launch date\, markets\, 
+ price\, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d12dac3b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Approve the Halloween drop with Pavlo: launch date\, markets\, pric
+ e\, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b282822@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Approve the Reissue drop with Pavlo: launch date\, markets\, price\
+ , budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4703e5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Approve the CNY 2028 drop with Pavlo: launch date\, markets\, price
+ \, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2928d89c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Approve with Pavlo: Valentine’s (pair\, markets\, date 13.01) and
+  Summer colour (date 01.06\, colour\, markets)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nMoved
+  from 17.12 (decision 15.12). At the general meeting on Thursday — befor
+ e sending the Valentine’s package and the Summer colour Project Brief to
+  Medicom 24.12.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e2c2772@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Approve with Pavlo: advent calendar — concept\, traffic budget\, 
+ markets · Advent
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  “Advent concept: approve” 04.06.\nCalendar: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3326b55@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Approve with Pavlo: Qixi — the pair\, markets HK/SG/MY/TW\, budge
+ t
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nBefor
+ e the event media plan 25.05.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e690ec2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9301990@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5ad113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb2323f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6df7fa@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:SMM agency: volume and contract — agree with Pavlo (≈110 h a mo
+ nth\, peaks 140–150 h in February\, August and November — drop shoots)
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 0.5\nFlags: decision\nPer t
+ he calendar with IT-style estimates: January ≈125\, February ≈145\, Ma
+ rch ≈120\, April ≈95\, May ≈65\, June ≈55\, July ≈75\, August 
+ ≈150\, September ≈125\, October ≈110\, November ≈140\, December 
+ ≈100 h (with 30 min a day for comments and DMs). The contract should cov
+ er the team for peak months (drop shoots) and the price of extra hours. St
+ art — 04.01.2027.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#me-pavlo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-checkin-pavlo@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;TZID=Europe/Kyiv:20261218T160000
+DTEND;TZID=Europe/Kyiv:20261218T161000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
+SUMMARY:Mark this week’s done tasks in the CORE calendar (2 min)
+DESCRIPTION:Open your plan and tick what’s done. If not done — a commen
+ t or a new date.\nhttps://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-pavlo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mark this week’s done tasks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

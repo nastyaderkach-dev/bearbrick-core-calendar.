@@ -1,5 +1,5 @@
 """Build calendar-subscription feeds (.ics) from the full calendar export.
-Usage: python3 gen_ics.py full_data.json out_dir"""
+Usage: python3 gen_ics.py full_data.json out_dir [en]   (en: English feeds via i18n/en.json, for ics/en/)"""
 import json, sys, os, datetime as dt
 
 BASE = 'https://nastyaderkach-dev.github.io/bearbrick-core-calendar./'
@@ -10,6 +10,14 @@ FL = {'mt': 'Medicom', 'closure': 'японські свята', 'late': 'зап
       'cutoff': 'дедлайн доставки'}
 
 src, out = sys.argv[1], sys.argv[2]
+EN = len(sys.argv) > 3 and sys.argv[3] == 'en'
+if EN:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
+    from i18n_tr import Tr
+    TR = Tr()
+else:
+    TR = lambda x: x
+W = (lambda ua, en: en if EN else ua)
 D = json.load(open(src))
 os.makedirs(out, exist_ok=True)
 grey = {l['id'] for l in D['launches'] if l.get('grey')}
@@ -37,13 +45,13 @@ def fold(line):
 
 def event(t, person, link):
     d0 = dt.date.fromisoformat(t['d']); d1 = dt.date.fromisoformat(t['e']) + dt.timedelta(1)
-    title = t['t'] + (f" · {lname.get(t['L'], '')}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
+    title = TR(t['t']) + (f" · {TR(lname.get(t['L'], ''))}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
     hrs = t['h'].get(person) if person else sum(t['h'].values())
-    desc = [f"Хто: {', '.join(t['o'])}" if t['o'] else ''] + ([f'Години: {round(hrs, 1)}'] if hrs else [])
-    fl = [FL[f] for f in t['f'] if f in FL]
-    if fl: desc.append('Позначки: ' + ', '.join(fl))
-    if t.get('n'): desc.append(t['n'])
-    desc.append('Календар: ' + link)
+    desc = [W('Хто: ', 'Who: ') + ', '.join(TR(o) for o in t['o']) if t['o'] else ''] + ([W('Години: ', 'Hours: ') + str(round(hrs, 1))] if hrs else [])
+    fl = [TR(FL[f]) for f in t['f'] if f in FL]
+    if fl: desc.append(W('Позначки: ', 'Flags: ') + ', '.join(fl))
+    if t.get('n'): desc.append(TR(t['n']))
+    desc.append(W('Календар: ', 'Calendar: ') + link)
     lines = ['BEGIN:VEVENT', f"UID:{t.get('id') or __import__('hashlib').md5((t['d']+t['t']).encode()).hexdigest()[:8]}@core-calendar", f'DTSTAMP:{stamp}', f"DTSTART;VALUE=DATE:{d0.strftime('%Y%m%d')}",
              f"DTEND;VALUE=DATE:{d1.strftime('%Y%m%d')}", 'SUMMARY:' + esc(title), 'DESCRIPTION:' + esc('\n'.join(x for x in desc if x)),
              'TRANSP:TRANSPARENT', 'END:VEVENT']
@@ -51,17 +59,17 @@ def event(t, person, link):
 
 
 def write(fname, name, tasks, person=None):
-    link = BASE + (f'#me-{SLUG[person]}' if person else '#open')
-    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CORE calendar//UA', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    link = BASE + ('?lang=en' if EN else '') + (f'#me-{SLUG[person]}' if person else '#open')
+    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CORE calendar//' + W('UA', 'EN'), 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
          'X-WR-CALNAME:' + esc(name), 'X-WR-TIMEZONE:Europe/Kyiv', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
     for t in tasks:
         L += event(t, person, link)
     if person and person not in ('Medicom', 'Netpeak'):
         L += ['BEGIN:VEVENT', f'UID:friday-checkin-{SLUG[person]}@core-calendar', f'DTSTAMP:{stamp}',
               'DTSTART;TZID=Europe/Kyiv:20261218T160000', 'DTEND;TZID=Europe/Kyiv:20261218T161000', 'RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z',
-              'SUMMARY:' + esc('Відмітити виконане за тиждень у календарі CORE (2 хв)'),
-              'DESCRIPTION:' + esc('Відкрийте свій план і поставте галочки на зробленому. Якщо не зроблено — коментар або нова дата.\n' + link),
-              'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc('Відмітити виконане за тиждень'), 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT']
+              'SUMMARY:' + esc(W('Відмітити виконане за тиждень у календарі CORE (2 хв)', 'Mark this week’s done tasks in the CORE calendar (2 min)')),
+              'DESCRIPTION:' + esc(W('Відкрийте свій план і поставте галочки на зробленому. Якщо не зроблено — коментар або нова дата.\n', 'Open your plan and tick what’s done. If not done — a comment or a new date.\n') + link),
+              'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(W('Відмітити виконане за тиждень', 'Mark this week’s done tasks')), 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT']
     L.append('END:VCALENDAR')
     open(os.path.join(out, fname), 'w', encoding='utf-8', newline='').write('\r\n'.join(fold(x) for x in L) + '\r\n')
     return len(tasks)
@@ -78,8 +86,9 @@ hidden = lambda p, t: any(t['d'] == d and t['t'].startswith(pre) for d, pre in H
 n = {}
 for p, sl in SLUG.items():
     mine = [t for t in T if p in t['o'] and t['k'] != 'hol' and not t['t'].startswith('Публікація посту') and not hidden(p, t)]
-    n[sl] = write(f'{sl}.ics', f'CORE — {p}', mine, p)
-    write(f'{sl}-key.ics', f'CORE — {p} (без щотижневих)', [t for t in mine if 'weekly' not in t['f']], p)
+    n[sl] = write(f'{sl}.ics', f'CORE — {TR(p)}', mine, p)
+    write(f'{sl}-key.ics', f'CORE — {TR(p)} ' + W('(без щотижневих)', '(no weekly tasks)'), [t for t in mine if 'weekly' not in t['f']], p)
 key = [t for t in T if ('launch' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
-n['team'] = write('team-key.ics', 'CORE — запуски, Medicom, дедлайни, рішення', key)
+n['team'] = write('team-key.ics', W('CORE — запуски, Medicom, дедлайни, рішення', 'CORE — launches, Medicom, deadlines, decisions'), key)
+if EN and TR.miss: print('untranslated', len(TR.miss), sorted(TR.miss)[:10])
 print(n)

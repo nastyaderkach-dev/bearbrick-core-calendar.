@@ -1,0 +1,713 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Simon
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:be4cab6a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Copy for Core creatives
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a379ede@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Post: brand birthday (from already-approved photos)
+DESCRIPTION:Who: Maria\, Simon\nHours: 1.5\nNew images won’t make it thro
+ ugh Medicom in time (2 weeks). First drop — December 2023. No discounts.
+ \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
+ lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:892918a0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Preparing posts for week +2: copy and visuals
+DESCRIPTION:Who: Simon\, James\nHours: 3\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f8ed2fe7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+SUMMARY:Copy: pair PDP\, posts\, ads · Valentine’s
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf300bb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:Press release and product story · Basquiat
+DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5477f63a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Evergreen Core press kit: facts\, Rinaro\, quotes\, photos
+DESCRIPTION:Who: Nastya\, Simon\, James\nHours: 6\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbe5d428@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Shipping and returns: one main page per topic\, the rest — 301
+DESCRIPTION:Who: Developer\, Simon\nHours: 3\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aebb775f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Copy: PDP\, social\, ads\, emails · Basquiat
+DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1fbe9e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Levanta: guideline for creators (dos and don’ts\, photos\, messag
+ es) + brief
+DESCRIPTION:Who: Simon\, Maria\, Nora\nHours: 4.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5c3a25d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270227
+SUMMARY:SEO copy to the Netpeak spec (M2)
+DESCRIPTION:Who: Simon\nHours: 18\nFlags: to confirm\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827d0480@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Basquiat
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8bd0fe0e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
+ es\, reels\, dates) · Basquiat
+DESCRIPTION:Who: SMM\, Simon\, Maria\nHours: 4.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:260cd49a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270225
+SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
+ video from post-production · Basquiat
+DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92262710@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270224
+SUMMARY:Press release and product story · Summer colour
+DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa09119@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270226
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Basquiat
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0891a593@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270320
+SUMMARY:SEO copy to the Netpeak spec (M3)
+DESCRIPTION:Who: Simon\nHours: 15\nFlags: to confirm\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:092095ec@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270306
+SUMMARY:Media email: pitch copy (Nora sends it) · Basquiat
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:442ad048@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270325
+SUMMARY:Copy: PDP\, social\, ads\, emails · Summer colour
+DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00a204d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270401
+SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Summer colour
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d38380a0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270406
+SUMMARY:Blog / editorial article about the drop: the collaboration story (S
+ EO\, links for media) · Basquiat
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811a32a9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270407
+SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
+ es\, reels\, dates) · Summer colour
+DESCRIPTION:Who: SMM\, Simon\, Maria\nHours: 4.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dab52deb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270413
+SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
+ video from post-production · Summer colour
+DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:364fcc76@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270414
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Summer colour
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdbdc7d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Media email: pitch copy (Nora sends it) · Summer colour
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adda9fb5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Blog / editorial article about the drop: the collaboration story (S
+ EO\, links for media) · Summer colour
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1aff0735@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270529
+SUMMARY:Copy: PDP\, posts\, ads · Qixi
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d98ae61@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270601
+SUMMARY:Event posts: teaser\, launch\, holiday gift\, after — plan and pr
+ oduction · Qixi
+DESCRIPTION:Who: SMM\, Simon\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d19c4f36@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270709
+SUMMARY:Content plan for 24 windows · Advent
+DESCRIPTION:Who: Simon\, Nastya\, Maria\nHours: 12\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a908dacc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270724
+SUMMARY:Press release and product story · Halloween
+DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:632805f3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270824
+SUMMARY:Copy: PDP\, social\, ads\, emails · Halloween
+DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8337cbf2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270831
+SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Halloween
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d97e564@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270901
+SUMMARY:Press release and product story · Reissue
+DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc01661@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270902
+SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
+ es\, reels\, dates) · Halloween
+DESCRIPTION:Who: SMM\, Simon\, Maria\nHours: 4.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e97ad9bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270910
+SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
+ video from post-production · Halloween
+DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0674d5de@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270909
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Halloween
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd693b70@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270921
+SUMMARY:Media email: pitch copy (Nora sends it) · Halloween
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be8459f6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270930
+SUMMARY:Copy: PDP\, social\, ads\, emails · Reissue
+DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fca11b1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Reissue
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bdce999@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271013
+SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
+ es\, reels\, dates) · Reissue
+DESCRIPTION:Who: SMM\, Simon\, Maria\nHours: 4.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d3aa544@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271019
+SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
+ video from post-production · Reissue
+DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea051fbe@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271020
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Reissue
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5259278@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271020
+SUMMARY:Blog / editorial article about the drop: the collaboration story (S
+ EO\, links for media) · Halloween
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6344769@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271019
+SUMMARY:Press release and product story · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95d215f9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:Media email: pitch copy (Nora sends it) · Reissue
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f8af75d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271117
+SUMMARY:Copy: PDP\, social\, ads\, emails · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9abd031f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de808bca@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Blog / editorial article about the drop: the collaboration story (S
+ EO\, links for media) · Reissue
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee3f52e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271130
+SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
+ es\, reels\, dates) · CNY 2028
+DESCRIPTION:Who: SMM\, Simon\, Maria\nHours: 4.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66ddb8ef@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271208
+SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
+ video from post-production · CNY 2028
+DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38767366@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271209
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · CNY 2028
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd21e192@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271217
+SUMMARY:Media email: pitch copy (Nora sends it) · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb93cb29@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Post: brand birthday
+DESCRIPTION:Who: Maria\, Simon\nHours: 1.5\nPackage to Medicom — by 1.12.
+ \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
+ lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:551eaaac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280115
+SUMMARY:Blog / editorial article about the drop: the collaboration story (S
+ EO\, links for media) · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Copywriting for February: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Copywriting for March: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Copywriting for April: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Copywriting for May: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Copywriting for June: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Copywriting for July: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Copywriting for August: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Copywriting for September: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Copywriting for October: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Copywriting for November: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Copywriting for December: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Copywriting for January: emails + ad copy
+DESCRIPTION:Who: Simon\nHours: 10\nFlags: booked day\nCopy for the whole mo
+ nthly ad batch (24–32 creatives) and 3 emails.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-checkin-simon@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;TZID=Europe/Kyiv:20261218T160000
+DTEND;TZID=Europe/Kyiv:20261218T161000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
+SUMMARY:Mark this week’s done tasks in the CORE calendar (2 min)
+DESCRIPTION:Open your plan and tick what’s done. If not done — a commen
+ t or a new date.\nhttps://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-simon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mark this week’s done tasks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

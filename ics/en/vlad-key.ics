@@ -1,0 +1,2018 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Vlad (no weekly tasks)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5aa77d33@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Google Ads with images (PMax / Demand Gen) — only Medicom-approve
+ d
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: if needed\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e44fc208@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Google Ads: final copy check (warranty as on the site\, no discount
+ s\, no “toy”\, no artist names)
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 1.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8285fa22@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Meta: explain or remove “Arrives before Christmas*”
+DESCRIPTION:Who: Vlad\nHours: 1.5\nFlags: risk\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4bae3e9e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Google Ads launch
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae97aa9c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Ad budget for January and the year 2027: agree — Meta base\, drop
+ s\, gifting\, Google (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree. Plus the annual budget 2027 and the cost-per-sale g
+ oal ≤ $165 (by quarter $190 → $170 → $160 → $150).\nCalendar: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9191ef9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261219
+SUMMARY:Daily Google Ads launch monitoring: conversions\, queries
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d11b3cbb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Schedule for the end of Sun 20.12: turn off “before Christmas” 
+ in ads\, turn on Core always-on / New Year gift
+DESCRIPTION:Who: Vlad\nHours: 2.5\n20.12 — Sunday\, last day to order for
+  Christmas. Set the schedule on Friday so that by Mon 21.12 “before Chri
+ stmas” is no longer running anywhere\; on Monday just check.\nCalendar: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-v
+ lad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7efbe8f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Monthly marketing report for December: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a5c27dc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270109
+SUMMARY:Valentine’s campaigns: Meta + Google\, US/HK (+ TH\, SG — per t
+ he brief decision 18.12)
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:PDP live + ads + post — Valentine’s
+DESCRIPTION:Who: Vlad\, Maria\nHours: 3\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:713d9281@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ad budget for February: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:490c7b2c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Remove the delivery promise for LNY 2027 from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 06.02\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04481eb3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Monthly marketing report for January: sales\, channels\, ad cost pe
+ r sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36d3595a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Basquiat
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4\nMoved 14.12.2026 to balan
+ ce the workload.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50b497d4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Remove the delivery promise for Valentine’s Day from ads and emai
+ ls
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 14.02\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7632e303@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Engagement campaign: media plan — share of the Core base\, market
+ s\, audiences\, KPI (ThruPlay\, cost per view\, ER)
+DESCRIPTION:Who: Vlad\, Nastya\nHours: 2.5\nGoal — warm audiences before 
+ spring and the 1 June drop: 50/75% views → Core retargeting and waitlist
+ .\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba218fdd@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Engagement campaign: upload the showreel and cut-downs (drafts)\, U
+ TM
+DESCRIPTION:Who: Vlad\nHours: 2.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc70647@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Launch engagement ads: showreel and cut-downs (after Medicom approv
+ al)
+DESCRIPTION:Who: Vlad\nHours: 2.5\nBudget — from the Core base\, no separ
+ ate increase.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9980cf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ad budget for March: agree — Meta base\, drops\, gifting\, Google
+  (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00ebcb1d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Valentine’s report
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32aedd43@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Engagement: 50/75% viewer audiences → into Core retargeting and t
+ he future Summer colour waitlist
+DESCRIPTION:Who: Vlad\nHours: 1.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cbc3e7d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Monthly marketing report for February: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4c9415@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
+ ts\, UTM — check · Basquiat
+DESCRIPTION:Who: Vlad\, Developer\nHours: 2.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e03d1a62@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270323
+SUMMARY:Meta: audiences\, events\, catalogue\, drop campaigns · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 7.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4433e0f9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:Google Ads for the drop: brand queries\, copy · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4931d00b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Ad budget for April: agree — Meta base\, drops\, gifting\, Google
+  (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cca4159@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Summer colour
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6770018b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Upload drop ads to Meta and Google (drafts): UTM\, links\, markets\
+ , languages · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36be7998@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:HK/TW ads: 繁中 copy\, EN vs 繁中 test\, landing pages on the C
+ hinese version\; Google Ads — 繁中 keywords
+DESCRIPTION:Who: Vlad\, Translator\nHours: 5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52bc9dd3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Basquiat
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b6e25b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Teaser ads: start promoting the teaser post to the Instagram profil
+ e (T−14…T−8)\, then sign-up ads from T−7 · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab72c1ac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Monthly marketing report for March: sales\, channels\, ad cost per 
+ sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:LAUNCH: site\, email\, post\, ads · Basquiat
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 3\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c7eebaf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ad budget for May: agree — Meta base\, drops\, gifting\, Google (
+ at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3893bbd6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
+ ts\, UTM — check · Summer colour
+DESCRIPTION:Who: Vlad\, Developer\nHours: 2.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b848dda@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Drop report: sales\, channels\, ROAS · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae92eb6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Remove the delivery promise for Mother’s Day from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 09.05\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0bc45b0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Meta: audiences\, events\, catalogue\, drop campaigns · Summer col
+ our
+DESCRIPTION:Who: Vlad\nHours: 7.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a21830@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Monthly marketing report for April: sales\, channels\, ad cost per 
+ sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c422a458@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:Google Ads for the drop: brand queries\, copy · Summer colour
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8de5a494@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Upload drop ads to Meta and Google (drafts): UTM\, links\, markets\
+ , languages · Summer colour
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0b846e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Summer colour
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81eec9a0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Ad budget for June: agree — Meta base\, drops\, gifting\, Google 
+ (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bec89069@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Teaser ads: start promoting the teaser post to the Instagram profil
+ e (T−14…T−8)\, then sign-up ads from T−7 · Summer colour
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202116b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Event media plan: budget\, markets\, audiences · Qixi
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:LAUNCH: site\, email\, post\, ads · Summer colour
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 3\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f19679@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Monthly marketing report for May: sales\, channels\, ad cost per sa
+ le (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9d6795@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Remove the delivery promise for Father’s Day from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 20.06\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d974070a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Drop report: sales\, channels\, ROAS · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b8a20d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Ad budget for July: agree — Meta base\, drops\, gifting\, Google 
+ (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e840733@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Upload event ads (drafts) + QA · Qixi
+DESCRIPTION:Who: Vlad\nHours: 2.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de3b2e94@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270708
+SUMMARY:Event campaigns: Meta + Google\, market audiences · Qixi
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a96f9d81@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Monthly marketing report for June: sales\, channels\, ad cost per s
+ ale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + ads + post · Qixi
+DESCRIPTION:Who: Vlad\, SMM\, Maria\nHours: 3\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a30aadc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Ad budget for August: agree — Meta base\, drops\, gifting\, Googl
+ e (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f193b3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Remove the delivery promise for Qixi from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 08.08\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb198d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Monthly marketing report for July: sales\, channels\, ad cost per s
+ ale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46cf7a84@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Ad budget for September: agree — Meta base\, drops\, gifting\, Go
+ ogle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c335c22@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270824
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Halloween
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b273156d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Monthly marketing report for August: sales\, channels\, ad cost per
+  sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0498c5c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
+ ts\, UTM — check · Halloween
+DESCRIPTION:Who: Vlad\, Developer\nHours: 2.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f778a604@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Ad budget for October: agree — Meta base\, drops\, gifting\, Goog
+ le (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb6bdb68@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270930
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Reissue
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2980bcc1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271003
+SUMMARY:Google Ads for the drop: brand queries\, copy · Halloween
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd63204c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271006
+SUMMARY:Meta: audiences\, events\, catalogue\, drop campaigns · Halloween
+DESCRIPTION:Who: Vlad\nHours: 7.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8c7929@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Monthly marketing report for September: sales\, channels\, ad cost 
+ per sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47e2d934@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:Upload drop ads to Meta and Google (drafts): UTM\, links\, markets\
+ , languages · Halloween
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01900c94@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Halloween
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95de7fa3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Teaser ads: start promoting the teaser post to the Instagram profil
+ e (T−14…T−8)\, then sign-up ads from T−7 · Halloween
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be92d3dc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Ad budget for November: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed63d16@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Advent media plan: separate traffic budget (“Budget” tab)\, mar
+ kets\, audiences\, KPI — cost per click and page visits · Advent
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a59d42c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Remove the delivery promise for Halloween from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 31.10\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ceb11be@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
+ ts\, UTM — check · Reissue
+DESCRIPTION:Who: Vlad\, Developer\nHours: 2.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:LAUNCH: site\, email\, post\, ads · Halloween
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 3\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab693b5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Monthly marketing report for October: sales\, channels\, ad cost pe
+ r sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff00dcc3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271112
+SUMMARY:Meta: audiences\, events\, catalogue\, drop campaigns · Reissue
+DESCRIPTION:Who: Vlad\nHours: 7.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce9ad56@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271113
+SUMMARY:Google Ads for the drop: brand queries\, copy · Reissue
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1eab5fcf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:Upload advent ads (drafts): UTM\, link to the page · Advent
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d10b632@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Drop report: sales\, channels\, ROAS · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Advent ads QA + go-live sign-off · Advent
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nMoved 15.12.2026: with 
+ Maria’s operational work (site\, Shopify\, emails\, SMM) this week was o
+ ver 36 h.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce82563@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Ad budget for December: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae490834@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ad budget and goals for 2028: draft — base\, drops\, Google\, cos
+ t-per-sale goal
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nFlags: decision\nBased 
+ on actuals 2027 and the drop calendar 2028. Final approval by Pavlo 25.11.
+  Moved 15.12.2026: with Maria’s operational work (site\, Shopify\, email
+ s\, SMM) this week was over 36 h.\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7baa77@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · CNY 2028
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd08157e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:Upload drop ads to Meta and Google (drafts): UTM\, links\, markets\
+ , languages · Reissue
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ec2985@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Reissue
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2838a455@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Teaser ads: start promoting the teaser post to the Instagram profil
+ e (T−14…T−8)\, then sign-up ads from T−7 · Reissue
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Advent start: window 1 · Advent
+DESCRIPTION:Who: Maria\, Vlad\nHours: 2\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:LAUNCH: site\, email\, post\, ads · Reissue
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 3\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85a98ad3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Monthly marketing report for November: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7368169f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271218
+SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
+ ts\, UTM — check · CNY 2028
+DESCRIPTION:Who: Vlad\, Developer\nHours: 2.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43599d5f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Remove the delivery promise for Christmas from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 25.12\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89bbf113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Ad budget for January: agree — Meta base\, drops\, gifting\, Goog
+ le (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e950ace8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Drop report: sales\, channels\, ROAS · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54b3c962@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20280101
+SUMMARY:Meta: audiences\, events\, catalogue\, drop campaigns · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 7.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e7a9053@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280104
+SUMMARY:Google Ads for the drop: brand queries\, copy · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c90ae6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Advent report: clicks\, cost per click\, sign-ups\, sales with adve
+ nt UTM · Advent
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5aeb3d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Monthly marketing report for December: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 2.5\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3582b39@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280111
+SUMMARY:Upload drop ads to Meta and Google (drafts): UTM\, links\, markets\
+ , languages · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e78bc4e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · CNY 2028
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ab271e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Teaser ads: start promoting the teaser post to the Instagram profil
+ e (T−14…T−8)\, then sign-up ads from T−7 · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95bbc81a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Remove the delivery promise for CNY 2028 from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nHours: 1.5\nFlags: to confirm\nDeadline 
+ ≈ a week before 26.01\; Yulia will give the exact date.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:LAUNCH: site\, email\, post\, ads · CNY 2028
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 3\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c64ba80@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Drop report: sales\, channels\, ROAS · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads after 3 months: continue? KPI — +7…15 orders a month
+ \, sale ≈ $120–250
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\, Vlad\nHours: 1.5\nFlags: decision
+ \nEach new channel gets 3 months and KPIs (financial analysis “Analysis
+ ”\, section 8)\; we switch on the next one only if the previous ones pai
+ d back. Discuss at the general meeting.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Vlad: upload the ad batch for February and spread the rotation by w
+ eek
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Vlad: upload the ad batch for March and spread the rotation by week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Vlad: upload the ad batch for April and spread the rotation by week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Vlad: upload the ad batch for May and spread the rotation by week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Vlad: upload the ad batch for June and spread the rotation by week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Vlad: upload the ad batch for July and spread the rotation by week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Vlad: upload the ad batch for August and spread the rotation by wee
+ k
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Vlad: upload the ad batch for September and spread the rotation by 
+ week
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Vlad: upload the ad batch for October and spread the rotation by we
+ ek
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Vlad: upload the ad batch for November and spread the rotation by w
+ eek
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Vlad: upload the ad batch for December and spread the rotation by w
+ eek
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-u@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Vlad: upload the ad batch for January and spread the rotation by we
+ ek
+DESCRIPTION:Who: Vlad\nHours: 3\nFlags: booked day\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o0b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Budget ↓: schedule the end of “Christmas 2026: Core gift campai
+ gn (already running)” for the end of 20.12
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nLast day — 20
+ .12 (Sun): set the schedule in Ads Manager on Friday. Then — back to bas
+ e\, move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Budget ↑ +150 $/day: Valentine’s: campaign before the holiday (
+ until the delivery deadline 05.02)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 05.02. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o1b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Budget ↓: end “Valentine’s: campaign before the holiday (unti
+ l the delivery deadline 05.02)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 06.02
+  (Sat) — schedule in Ads Manager on Friday. Back to base\, move winning 
+ creatives to Core.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o2a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Budget ↑ +68 $/day: Basquiat: teaser ads to the Instagram profile
+  (T−14…T−8) — budget per Maria’s document
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 07.04. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o2b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Budget ↓: end “Basquiat: teaser ads to the Instagram profile (T
+ −14…T−8) — budget per Maria’s document”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o3a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Budget ↑ +1188 $/day: Basquiat: waitlist collection (T−7…T−
+ 1) — budget per Maria’s document
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 14.04. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o3b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Budget ↓: end “Basquiat: waitlist collection (T−7…T−1) 
+ — budget per Maria’s document”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o4a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Budget ↑ +509 $/day: Basquiat: launch (T0…T+6)\, cart and waitl
+ ist retargeting campaigns — budget per Maria’s document
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 21.04. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o4b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Budget ↓: end “Basquiat: launch (T0…T+6)\, cart and waitlist 
+ retargeting campaigns — budget per Maria’s document”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o5a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Budget ↑ +136 $/day: Basquiat: drop retargeting (T+7…T+20) — 
+ budget per Maria’s document
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 05.05. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o5b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Budget ↓: end “Basquiat: drop retargeting (T+7…T+20) — budg
+ et per Maria’s document”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o6a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Budget ↑ +40 $/day: Summer colour: teaser ads to the Instagram pr
+ ofile (T−14…T−8)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 24.05. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o6b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Budget ↓: end “Summer colour: teaser ads to the Instagram profi
+ le (T−14…T−8)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o7a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Budget ↑ +700 $/day: Summer colour: waitlist collection (T−7…
+ T−1)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 31.05. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o7b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Budget ↓: end “Summer colour: waitlist collection (T−7…T−
+ 1)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o8a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Budget ↑ +300 $/day: Summer colour: launch (T0…T+6)\, cart and 
+ waitlist retargeting campaigns
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 07.06. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o8b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Budget ↓: end “Summer colour: launch (T0…T+6)\, cart and wait
+ list retargeting campaigns”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o9a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Budget ↑ +80 $/day: Summer colour: drop retargeting (T+7…T+20)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 21.06. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o9b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Budget ↓: end “Summer colour: drop retargeting (T+7…T+20)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o10a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Budget ↑ +100 $/day: Qixi: campaign before the holiday (until the
+  delivery deadline 30.07)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 30.07. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o10b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Budget ↓: end “Qixi: campaign before the holiday (until the del
+ ivery deadline 30.07)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 31.07
+  (Sat) — schedule in Ads Manager on Friday. Back to base\, move winning 
+ creatives to Core.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o11a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Budget ↑ +40 $/day: Halloween: teaser ads to the Instagram profil
+ e (T−14…T−8)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 21.10. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o11b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Budget ↓: end “Halloween: teaser ads to the Instagram profile (
+ T−14…T−8)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o12a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Budget ↑ +700 $/day: Halloween: waitlist collection (T−7…T−
+ 1)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 28.10. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o12b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Budget ↓: end “Halloween: waitlist collection (T−7…T−1)
+ ”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o13a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Budget ↑ +300 $/day: Halloween: launch (T0…T+6)\, cart and wait
+ list retargeting campaigns
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 04.11. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o13b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Budget ↓: end “Halloween: launch (T0…T+6)\, cart and waitlist
+  retargeting campaigns”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o14a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Budget ↑ +80 $/day: Halloween: drop retargeting (T+7…T+20)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 18.11. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o14b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Budget ↓: end “Halloween: drop retargeting (T+7…T+20)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o15a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Budget ↑ +80 $/day: Advent: traffic to the advent page\, 24 days 
+ (separate budget)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 24.12. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o15b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Budget ↓: end “Advent: traffic to the advent page\, 24 days (se
+ parate budget)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 25.12
+  (Sat) — schedule in Ads Manager on Friday. Back to base\, move winning 
+ creatives to Core.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o16a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Budget ↑ +40 $/day: Reissue: teaser ads to the Instagram profile 
+ (T−14…T−8)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 29.11. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o16b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Budget ↓: end “Reissue: teaser ads to the Instagram profile (T
+ −14…T−8)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o17a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Budget ↑ +700 $/day: Reissue: waitlist collection (T−7…T−1)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 06.12. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o17b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Budget ↓: end “Reissue: waitlist collection (T−7…T−1)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o18a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Budget ↑ +300 $/day: Reissue: launch (T0…T+6)\, cart and waitli
+ st retargeting campaigns
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 13.12. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o18b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Budget ↓: end “Reissue: launch (T0…T+6)\, cart and waitlist r
+ etargeting campaigns”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o19a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Budget ↑ +80 $/day: Reissue: drop retargeting (T+7…T+20)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 27.12. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o19b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Budget ↓: end “Reissue: drop retargeting (T+7…T+20)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o20a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Budget ↑ +40 $/day: CNY 2028: teaser ads to the Instagram profile
+  (T−14…T−8)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 18.01. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o20b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Budget ↓: end “CNY 2028: teaser ads to the Instagram profile (T
+ −14…T−8)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o21a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Budget ↑ +700 $/day: CNY 2028: waitlist collection (T−7…T−1
+ )
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 25.01. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o21b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Budget ↓: end “CNY 2028: waitlist collection (T−7…T−1)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o22a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Budget ↑ +300 $/day: CNY 2028: launch (T0…T+6)\, cart and waitl
+ ist retargeting campaigns
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 01.02. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o22b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:Budget ↓: end “CNY 2028: launch (T0…T+6)\, cart and waitlist 
+ retargeting campaigns”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o23a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280202
+DTEND;VALUE=DATE:20280203
+SUMMARY:Budget ↑ +80 $/day: CNY 2028: drop retargeting (T+7…T+20)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nUntil 15.02. Ad
+ d +20–30% every 2–3 days while an extra sale costs less than $283\; if
+  more expensive — roll back. Goal of the month — $165 per sale (all ad
+ s ÷ all sales).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-o23b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+SUMMARY:Budget ↓: end “CNY 2028: drop retargeting (T+7…T+20)”
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nBack to base\, 
+ move winning creatives to Core.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-03@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Meta base budget: $400 → $420/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nOnly if an extr
+ a sale over the last 7 days cost less than $283. Otherwise we keep $400.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-05@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Meta base budget: $420 → $400/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 01.05
+  (Sat) — schedule in Ads Manager on Friday. Seasonal decrease.\nCalendar
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me
+ -vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-07@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Meta base budget: $400 → $420/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nOnly if an extr
+ a sale over the last 7 days cost less than $283. Otherwise we keep $400.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-08@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Meta base budget: $420 → $400/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 01.08
+  (Sun) — schedule in Ads Manager on Friday. Seasonal decrease.\nCalendar
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me
+ -vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-09@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Meta base budget: $400 → $450/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nOnly if an extr
+ a sale over the last 7 days cost less than $283. Otherwise we keep $400.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-11@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Meta base budget: $450 → $380/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nSeasonal decrea
+ se.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2027-12@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Meta base budget: $380 → $500/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nOnly if an extr
+ a sale over the last 7 days cost less than $283. Otherwise we keep $380.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-m2028-01@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Meta base budget: $500 → $400/day
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\nChange on 01.01
+  (Sat) — schedule in Ads Manager on Friday. Seasonal decrease.\nCalendar
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me
+ -vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bud-g0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Google Ads: start $50/day (search: brand + Core)
+DESCRIPTION:Who: Vlad\nHours: 0.5\nFlags: approx.\, budget\, to confirm\nFo
+ recast assumptions — confirm with Vlad.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-vlad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-checkin-vlad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;TZID=Europe/Kyiv:20261218T160000
+DTEND;TZID=Europe/Kyiv:20261218T161000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
+SUMMARY:Mark this week’s done tasks in the CORE calendar (2 min)
+DESCRIPTION:Open your plan and tick what’s done. If not done — a commen
+ t or a new date.\nhttps://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-vlad
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mark this week’s done tasks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

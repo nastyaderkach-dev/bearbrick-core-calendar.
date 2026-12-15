@@ -1,0 +1,4429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Nastya (no weekly tasks)
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:aca2fe5a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Initial Valentine’s brief: Black + White pair\, markets (US\, HK 
+ + whether we take TH and SG)\, KPI
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nMoved to Fri 18.12 (decision 1
+ 5.12).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:919b80bb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261225
+SUMMARY:Project Brief “Summer colour” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 1.5\nMoved from 16–17.12 (
+ decision 15.12). After alignment at the creative meeting on Tue 22.12.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e694b66b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pair mechanics: a bundle or a page with two products — decide bef
+ ore the copy and the Medicom package (24.12) · Valentine’s
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nast
+ ya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c982de7f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261224
+SUMMARY:Brief for the SMM team: brand\, audiences\, markets\, content pilla
+ rs\, brand and Medicom rules\, KPI
+DESCRIPTION:Who: Nastya\nHours: 5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:302d6c41@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Internal approval of the Valentine’s package
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c71bdcf7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Brief for Netpeak SEO/AI: markets US/HK/SG/TW\, priority products\,
+  competitors\, 繁中 localisation plan
+DESCRIPTION:Who: Nastya\nHours: 2.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3891f6b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed272aba@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270125
+SUMMARY:Drop campaign ideas and references → into the monthly brief (Jame
+ s’s art direction) · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 4\nMoved from 01.01. Moved 14
+ .12.2026 to balance the workload.\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52a44065@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Drop goals\, KPI\, budget\, timeline · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\nHours: 5\nMoved to 11.01: Nastya already h
+ as 04.01 h in week 36. Moved from 01.01. The drop budget is agreed by Nast
+ ya and Maria and finally approved by Pavlo at the nearest Thursday meeting
+ .\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59a648ef@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
+SUMMARY:Flows: cart\, checkout — no discount
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nFlags: approx.\nOur 
+ part: Nastya and Maria — approvals\, fixes\, decisions.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0035619@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Sample review: go / no-go · Basquiat
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nMoved from 01.0
+ 1.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e982e9b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:SEO M1: kick-off meeting\, KPI\, markets\, page types
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2\nPilot start — Januar
+ y 2027 (an assumption\, confirm with Netpeak). Netpeak fee: $2\,200 / $1\,
+ 600 / $1\,600. Our part: Nastya and Maria — approvals\, fixes\, decision
+ s.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ee2281@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270106
+SUMMARY:Access for Netpeak SEO: GA4\, Search Console\, GTM\, Bing
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8659b554@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:SMM onboarding: meeting\, brief\, access (Instagram\, Meta Business
+  Suite\, Drive)\, brand book\, Simon’s sheet
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 2\nAgree KPIs: reach\, ER\, f
+ ollower growth\, site clicks\, share of content for ads.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7efbe8f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Monthly marketing report for December: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c8e0e01@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Approve the SMM content plan for February
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nThen SMM produces post
+ s for February from 08.01 to make it to Medicom by 18.01.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac138af2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Welcome series with early access (no code)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nFlags: approx.\nOur 
+ part: Nastya and Maria — approvals\, fixes\, decisions.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d324d84@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270130
+SUMMARY:PR strategy 2027: goals\, messages\, media tiers US / HK / SG\, top
+ ic calendar
+DESCRIPTION:Who: Nastya\nHours: 10\nNastya leads PR strategy\; media pitche
+ s and blogger outreach — Nora. Press release and press photos — via Me
+ dicom 2 weeks ahead.\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5477f63a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Evergreen Core press kit: facts\, Rinaro\, quotes\, photos
+DESCRIPTION:Who: Nastya\, Simon\, James\nHours: 4\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de76f3ec@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: structure (competitors\, range)\, URLs within Shopify + 301
+  plan
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd1a9ac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: technical spec — pagination\, sitemap (check)\, meta tags
+ \, H1\, hreflang
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed85e836@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a91ab965@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Approve the 301 plan for shipping/returns pages
+DESCRIPTION:Who: Nastya\nHours: 1.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc402065@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270114
+SUMMARY:Core showreel: brief — ideas\, references\, script\, duration\, f
+ ormats 16:9 / 9:16 / 4:5
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 2.5\nGoal — warm audiences 
+ before spring and the 1 June drop: 50/75% views → Core retargeting and w
+ aitlist. James’s art direction — in the brief.\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e27873@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Email: Lunar New Year (APAC) / Valentine’s pair Black + White —
+  launch (other markets)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nPair launch email th
+ e day after 13.01. The email banner is in the Medicom package 24.12. No di
+ scount\, like all communication.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32f9d92f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: analytics spec — align with the CRO team
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:713d9281@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ad budget for February: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67b36c23@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60b91c1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Decision: close Mailchimp before renewal 27.01
+DESCRIPTION:Who: Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nast
+ ya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6db32c80@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Email: 20\,000+ hours of development (Sound & engineering)
+DESCRIPTION:Who: Netpeak\, Nastya\nHours: 0.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d03be584@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270128
+SUMMARY:Pop-up and footer form: “early access to every drop”
+DESCRIPTION:Who: Netpeak\, Developer\, Nastya\, Maria\nHours: 1.5\nFlags: a
+ pprox.\nAfter the Valentine’s code freeze (06–20.01). Our part: Nastya
+  and Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10977a8a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Ad budget for February: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2fa4ec@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:Shoot shot list and storyboard (SMM) → James’s sign-off · Basq
+ uiat
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:194acdbc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Design awards 2027: check submission deadlines
+DESCRIPTION:Who: Nastya\nHours: 1.5\nFlags: to confirm\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:933bb6d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:SEO M1: 3 month strategy — approve
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12508f95@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c4de847@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Drop PDP brief: structure\, key messages\, photo and video\, copy\,
+  markets — Basquiat
+DESCRIPTION:Who: Maria\, Nastya\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2667bc48@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Showreel: sign-off (Nastya\, Maria\, James) + fixes
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nJames — in the weekl
+ y sign-off.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-
+ calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48d478b7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Email: Valentine’s — reminder\, delivery before the holiday (US
+ )
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73176e4d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e189dbd6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a43d7bb1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:Post-purchase flow + NPS + review request
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nFlags: approx.\nOur 
+ part: Nastya and Maria — approvals\, fixes\, decisions.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:225d8207@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Localisation start: phase 1 language — 繁體中文 for HK\, TW\,
+  Macau\; page volume\, budget\, contractor
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 4\nFlags: decision\nShopify
+  data\, June–December 2026: HK $41.9k + TW $18.7k (≈17% of sales)\, HK
+  is market №2 after the US. English stays for US\, CA\, SG\, UK\, AU\, M
+ Y. Translate & Adapt is already installed\, the only language so far is En
+ glish. Contractor and budget — final approval by Pavlo (general meeting 
+ on Thursday).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92645824@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Levanta: start — contract and plan\, goals (sales via creators\, 
+ share of turnover)\, markets US/HK/SG
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 2.5\nFlags: decision\nLevan
+ ta — an affiliate and creator platform (has a Shopify app): creator mark
+ etplace\, sampling\, sales tracking\, payouts. Model on their Shopify land
+ ing page: platform + 4% of the sales their affiliates bring — confirm th
+ e terms. Contractor and budget — final approval by Pavlo (general meetin
+ g on Thursday). Moved 14.12.2026 to balance the workload.\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2888b9b0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: internal linking spec + spec for the copywriter (from 10)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a60155ae@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Content inventory: export from Translate & Adapt\, word count\, pag
+ es and banners with text
+DESCRIPTION:Who: Developer\, Nastya\nHours: 1.5\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30ec50e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Hand over to Netpeak SEO: languages and markets for hreflang and UR
+ L structure (within M1)
+DESCRIPTION:Who: Nastya\nHours: 0.5\nWe do the technical setup in February 
+ per their spec M1 (hreflang\, multi-language).\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f70a4e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270206
+SUMMARY:Translation contractor: a native speaker from HK\, e-commerce and t
+ ech experience\; 300 word test\; quote
+DESCRIPTION:Who: Maria\, Nastya\nHours: 0.5\nFormat: translation + editing 
+ by a second native speaker (TEP). Shopify machine translation — only as 
+ a draft.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04481eb3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Monthly marketing report for January: sales\, channels\, ad cost pe
+ r sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ea2651@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:SMM report for January: orders with UTM\, reach\, ER\, clicks\, top
+  posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5020c37@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Email: what the press and owners say (Social proof) — Netpeak pla
+ n
+DESCRIPTION:Who: Netpeak\, Nastya\nHours: 0.5\nFlags: to confirm\nIn the Co
+ re tab (Critical Path) the February emails are 6\, 11\, 16.02. Agree with 
+ Netpeak which plan we keep.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36d3595a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Basquiat
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nMoved 14.12.2026 to bal
+ ance the workload.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803769a8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:繁中 glossary and tone of voice: names\, sound terms\, what we do
+ n’t translate\, forbidden words
+DESCRIPTION:Who: Translator\, Nastya\, Mina\nHours: 1.5\nBE@RBRICK\, Core\,
+  colour names — as approved by Medicom. No discounts and no “hurry” 
+ — same as in English.\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:681786a9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Legal pages (terms\, privacy): translate or keep EN with a note —
+  decision
+DESCRIPTION:Who: Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nast
+ ya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7632e303@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Engagement campaign: media plan — share of the Core base\, market
+ s\, audiences\, KPI (ThruPlay\, cost per view\, ER)
+DESCRIPTION:Who: Vlad\, Nastya\nHours: 1.5\nGoal — warm audiences before 
+ spring and the 1 June drop: 50/75% views → Core retargeting and waitlist
+ .\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:93d58e6a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Drop ad creative brief: waitlist\, teaser\, launch\, retargeting\; 
+ 4:5\, 9:16\, 1:1\, video · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\nHours: 4\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:645885bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:Levanta: programme terms — commission\, attribution window\; no d
+ iscount codes\, only referral links
+DESCRIPTION:Who: Nastya\nHours: 2.5\nBrand rule: no discounts and no “hur
+ ry”\, never “toy”. Early access can be given to creators as a privil
+ ege\, not a discount.\nCalendar: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51d52222@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61359f25@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:Levanta: Shopify integration\, test order\, attribution check again
+ st GA4 and UTM
+DESCRIPTION:Who: Developer\, Nastya\nHours: 1.5\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3498b7b4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEO M2: E-E-A-T audit\, recommendations (team\, Rinaro\, case studi
+ es)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9980cf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ad budget for March: agree — Meta base\, drops\, gifting\, Google
+  (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00ebcb1d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Valentine’s report
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb00e10@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270224
+SUMMARY:Drop campaign ideas and references → into the monthly brief (Jame
+ s’s art direction) · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 4\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0cca09@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Drop goals\, KPI\, budget\, timeline · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\nHours: 5\nThe drop budget is agreed by Nas
+ tya and Maria and finally approved by Pavlo at the nearest Thursday meetin
+ g.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783fc70f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Sample review: go / no-go · Summer colour
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75b90010@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Email: the next drop — who gets it first (teaser) — Netpeak pla
+ n
+DESCRIPTION:Who: Netpeak\, Nastya\nHours: 0.5\nFlags: to confirm\nIn the Co
+ re tab (Critical Path) the February emails are 6\, 11\, 16.02. Agree with 
+ Netpeak which plan we keep.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:638ee68a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Ad budget for March: final approval with Pavlo (at the general meet
+ ing)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448b52ad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13f1bfa4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Levanta: budget and logistics of samples for creators (how many\, t
+ o whom\, from where)
+DESCRIPTION:Who: Nastya\, Nora\, Yulia\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c885d8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9975cc2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Internal sign-off of drop ad creatives (before Medicom) · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c4a6f8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d152b20@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d859e47c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Internal translation check: matches EN\, brand rules\, prices\, shi
+ pping\, warranty
+DESCRIPTION:Who: Nastya\, Mina\nHours: 2.5\nFlags: to confirm\nIf there’s
+  a native speaker on the ERA Toys team — give it to them to proofread.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb1dae8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: link pilot up to $500 (3–5 approved placements)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cbc3e7d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Monthly marketing report for February: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86a6c019@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:SMM report for February: orders with UTM\, reach\, ER\, clicks\, to
+ p posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc278ba@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e44c047@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Check local payment methods for HK and TW in Shopify Payments — h
+ and over to CRO
+DESCRIPTION:Who: Nastya\, Netpeak\nHours: 1.5\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a16c300b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac8dd5f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:CRO in March — no implementation: developer is on 繁中 and the 
+ Basquiat page\; March hypotheses move to the next month’s cycle
+DESCRIPTION:Who: Netpeak\, Nastya\nHours: 0.5\nFlags: decision\nCalendar: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-na
+ stya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed009df@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:Shoot shot list and storyboard (SMM) → James’s sign-off · Summ
+ er colour
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:809ff088@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: annual SEO + GEO strategy with budget
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e366b97@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+SUMMARY:Drop PDP brief: structure\, key messages\, photo and video\, copy\,
+  markets — Summer colour
+DESCRIPTION:Who: Maria\, Nastya\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc66b3c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Basquiat
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:142b0a07@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions. Moved 15.12.2026: with Maria’s
+  operational work (site\, Shopify\, emails\, SMM) this week was over 36 h.
+ \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
+ lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4931d00b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Ad budget for April: agree — Meta base\, drops\, gifting\, Google
+  (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cca4159@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Summer colour
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:138cc1e4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Go / no-go: 繁中 publication 29.03
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nast
+ ya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c0c5c46@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Ad budget for April: final approval with Pavlo (at the general meet
+ ing)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73f7ffd1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Teaser ads brief: promoting the teaser post to the Instagram profil
+ e (no product\, no sign-up) — markets\, budget\, audiences · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08f8faaf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b520c0bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Drop ad creative brief: waitlist\, teaser\, launch\, retargeting\; 
+ 4:5\, 9:16\, 1:1\, video · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\nHours: 4\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44ced1d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:繁體中文 site live: HK\, TW\, Macau
+DESCRIPTION:Who: Developer\, Nastya\nHours: 1\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8380610@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32916e33@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Decision: continue SEO after the pilot? KPI vs baseline
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 1.5\nFlags: decision\nContr
+ actor and budget — final approval by Pavlo (general meeting on Thursday)
+ .\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52bc9dd3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Basquiat
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:128a1620@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Quarterly PR report: mentions\, reach\, links (hand over to SEO)
+DESCRIPTION:Who: Nastya\nHours: 4\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2a391b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:(email 1) Teaser for existing subscribers · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d14a2a8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3688aac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d55a28ce@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Add to the weekly report: 繁中 sessions\, HK/TW conversion (繁
+ 中 vs EN before launch)\, AOV
+DESCRIPTION:Who: Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab72c1ac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Monthly marketing report for March: sales\, channels\, ad cost per 
+ sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0d1f48e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:SMM report for March: orders with UTM\, reach\, ER\, clicks\, top p
+ osts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f14f553@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3da43677@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:The drop page appears on the site: reveal and sign-up · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47377a31@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Internal sign-off of drop ad creatives (before Medicom) · Summer c
+ olour
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ec4e66@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:LAUNCH: site\, email\, post\, ads · Basquiat
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 1\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c85c53@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:(email 3) Available now CTA: take me to the store · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3fb094@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Drop page: sales start (Go Live) · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825f0689@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c7eebaf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ad budget for May: agree — Meta base\, drops\, gifting\, Google (
+ at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2a6b5c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Ad budget for May: final approval with Pavlo (at the general meetin
+ g)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9a2d4d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06ed28bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b848dda@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Drop report: sales\, channels\, ROAS · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e9aeca@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0772f5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270504
+SUMMARY:Project Brief “Halloween” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de5ab8c1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c935d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Summer colour
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a21830@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Monthly marketing report for April: sales\, channels\, ad cost per 
+ sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9796fe74@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:SMM report for April: orders with UTM\, reach\, ER\, clicks\, top p
+ osts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25c0259b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae20e74f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4dab80@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Teaser ads brief: promoting the teaser post to the Instagram profil
+ e (no product\, no sign-up) — markets\, budget\, audiences · Summer col
+ our
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b867a74d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Takeaways for the next drop · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0b846e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Summer colour
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0af4eb1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:(email 1) Teaser for existing subscribers · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81eec9a0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Ad budget for June: agree — Meta base\, drops\, gifting\, Google 
+ (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c14a88f3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c479113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Ad budget for June: final approval with Pavlo (at the general meeti
+ ng)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3f7dd3b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Event PDP brief: structure\, messages\, photos\, copy\, markets —
+  Qixi
+DESCRIPTION:Who: Maria\, Nastya\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a0cf955@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Brief: markets\, message\, KPI · Qixi
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beb2cf21@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfd977e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270606
+SUMMARY:Advent concept: idea\, mechanics of 24 windows without discounts\, 
+ what’s in each window\, goal — traffic · Advent
+DESCRIPTION:Who: Maria\, James\, Nastya\nHours: 7.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70ff9d21@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202116b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Event media plan: budget\, markets\, audiences · Qixi
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6c77856@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:The drop page appears on the site: reveal and sign-up · Summer col
+ our
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87270ac3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:883fb7b3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Levanta: decision after 3 months — scale or not (sales\, cost per
+  sale via a creator vs Meta)
+DESCRIPTION:Who: Nastya\, Maria\, Nora\, Pavlo\nHours: 1.5\nFlags: decision
+ \nContractor and budget — final approval by Pavlo (general meeting on Th
+ ursday).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f628a06@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Internal sign-off of event creatives · Qixi
+DESCRIPTION:Who: James\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:LAUNCH: site\, email\, post\, ads · Summer colour
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 1\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4390b995@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:(email 3) Available now CTA: take me to the store · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f19679@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Monthly marketing report for May: sales\, channels\, ad cost per sa
+ le (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d82628c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Drop page: sales start (Go Live) · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25149544@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:SMM report for May: orders with UTM\, reach\, ER\, clicks\, top pos
+ ts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17c3c329@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:385495b5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Advent concept: approve (Nastya\, Maria) · Advent
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nast
+ ya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a420869@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8e41b1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270616
+SUMMARY:Project Brief “Reissue” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c13cf47@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Phase 2 decision: 繁中 results and the next language — 简体
+ 中文 (MY\, SG\, CN)\, 한국어\, ไทย or Español (MX)
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 2.5\nFlags: decision\nCrite
+ ria: HK/TW conversion on 繁中 is higher than on EN\; 繁中 share of ses
+ sions ≥30% in HK/TW. Phase 2 ≈ 8 weeks\, go-live not in the code freez
+ e 1 June (25.05–08.06) — realistically August. Also — whether we do 
+ Yespo emails in 繁中. Contractor and budget — final approval by Pavlo 
+ (general meeting on Thursday).\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74e43136@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:Technical solution: a calendar page on the site (how windows open\,
+  market time zones\, mobile version) · Advent
+DESCRIPTION:Who: Developer\, Nastya\, Maria\nHours: 1.5\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4051806@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d974070a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Drop report: sales\, channels\, ROAS · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b8a20d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Ad budget for July: agree — Meta base\, drops\, gifting\, Google 
+ (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e76adbb4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Ad budget for July: final approval with Pavlo (at the general meeti
+ ng)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1174a7e8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:505c25da@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61482bea@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:584e1830@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf1dada@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Sample review: go / no-go · Halloween
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1215a758@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Takeaways for the next drop · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f49742@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Quarterly PR report: mentions\, reach\, links (hand over to SEO)
+DESCRIPTION:Who: Nastya\nHours: 4\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fba5788@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d19c4f36@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270709
+SUMMARY:Content plan for 24 windows · Advent
+DESCRIPTION:Who: Simon\, Nastya\, Maria\nHours: 2.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:946ceb3a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a96f9d81@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Monthly marketing report for June: sales\, channels\, ad cost per s
+ ale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f120bcf8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:SMM report for June: orders with UTM\, reach\, ER\, clicks\, top po
+ sts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab888920@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Event email · Qixi
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97d04b0d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db2cc74c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270722
+SUMMARY:Drop campaign ideas and references → into the monthly brief (Jame
+ s’s art direction) · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 4\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:719c3acf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270720
+SUMMARY:Drop goals\, KPI\, budget\, timeline · Halloween
+DESCRIPTION:Who: Nastya\, Maria\nHours: 5\nThe drop budget is agreed by Nas
+ tya and Maria and finally approved by Pavlo at the nearest Thursday meetin
+ g.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05c380b6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a30aadc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Ad budget for August: agree — Meta base\, drops\, gifting\, Googl
+ e (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d1594c0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270817
+SUMMARY:Content production for 24 windows: ideas and references — Nastya\
+ , Maria\; SMM delivers · Advent
+DESCRIPTION:Who: SMM\, Oleh\, Nastya\, Maria\nHours: 2.5\nWe finish before 
+ the Halloween shoot week (−73).\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46438c68@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Ad budget for August: final approval with Pavlo (at the general mee
+ ting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1fe05@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57716b18@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fce3789a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:Project Brief “CNY 2028” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 1.5\n4 days earlier: otherwi
+ se\, because of Japanese holidays\, the brief approval would come after th
+ e Product design is sent.\nCalendar: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:974c8174@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb198d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Monthly marketing report for July: sales\, channels\, ad cost per s
+ ale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce001e5b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:SMM report for July: orders with UTM\, reach\, ER\, clicks\, top po
+ sts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab091cca@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16c0a8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Sample review: go / no-go · Reissue
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c99d188@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270813
+SUMMARY:Advent design: sign-off at the creative meeting (Nastya\, Maria\, J
+ ames) + Oleh’s fixes · Advent
+DESCRIPTION:Who: Nastya\, Maria\, James\, Oleh\nHours: 1\nCalendar: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72e04864@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448453e4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270812
+SUMMARY:Shoot shot list and storyboard (SMM) → James’s sign-off · Hall
+ oween
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12810270@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270814
+SUMMARY:Drop PDP brief: structure\, key messages\, photo and video\, copy\,
+  markets — Halloween
+DESCRIPTION:Who: Maria\, Nastya\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46cf7a84@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Ad budget for September: agree — Meta base\, drops\, gifting\, Go
+ ogle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3424973@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Ad budget for September: final approval with Pavlo (at the general 
+ meeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8dc085b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c335c22@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270824
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Halloween
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dca20aad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0206c902@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Drop ad creative brief: waitlist\, teaser\, launch\, retargeting\; 
+ 4:5\, 9:16\, 1:1\, video · Halloween
+DESCRIPTION:Who: Nastya\, Maria\nHours: 4\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53703bb6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270901
+SUMMARY:Drop campaign ideas and references → into the monthly brief (Jame
+ s’s art direction) · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 4\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4066f9f7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:Drop goals\, KPI\, budget\, timeline · Reissue
+DESCRIPTION:Who: Nastya\, Maria\nHours: 5\nThe drop budget is agreed by Nas
+ tya and Maria and finally approved by Pavlo at the nearest Thursday meetin
+ g.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d34b97c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e84878@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:SMM report for August: orders with UTM\, reach\, ER\, clicks\, top 
+ posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc54f34f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8777862@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b273156d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Monthly marketing report for August: sales\, channels\, ad cost per
+  sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c499f53@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Internal sign-off of drop ad creatives (before Medicom) · Hallowee
+ n
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba75295@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a0d22df@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Shoot shot list and storyboard (SMM) → James’s sign-off · Reis
+ sue
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7851768c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3fffbc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270922
+SUMMARY:Drop PDP brief: structure\, key messages\, photo and video\, copy\,
+  markets — Reissue
+DESCRIPTION:Who: Maria\, Nastya\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e710bd19@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f778a604@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Ad budget for October: agree — Meta base\, drops\, gifting\, Goog
+ le (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3045dd19@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ad budget for October: final approval with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed07a282@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Sample review: go / no-go · CNY 2028
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5a824a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46de8e2a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb6bdb68@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270930
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · Reissue
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e07f96f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Quarterly PR report: mentions\, reach\, links (hand over to SEO)
+DESCRIPTION:Who: Nastya\nHours: 4\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26366a30@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b81db866@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Halloween
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d57f4c59@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Drop ad creative brief: waitlist\, teaser\, launch\, retargeting\; 
+ 4:5\, 9:16\, 1:1\, video · Reissue
+DESCRIPTION:Who: Nastya\, Maria\nHours: 4\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed3e7b6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8c7929@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Monthly marketing report for September: sales\, channels\, ad cost 
+ per sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96595742@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:SMM report for September: orders with UTM\, reach\, ER\, clicks\, t
+ op posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:676a7db5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35942106@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Teaser ads brief: promoting the teaser post to the Instagram profil
+ e (no product\, no sign-up) — markets\, budget\, audiences · Halloween
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce19ab81@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01900c94@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Halloween
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23735479@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271021
+SUMMARY:Drop campaign ideas and references → into the monthly brief (Jame
+ s’s art direction) · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, SMM\nHours: 4\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed0ba4e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271019
+SUMMARY:Drop goals\, KPI\, budget\, timeline · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\nHours: 5\nThe drop budget is agreed by Nas
+ tya and Maria and finally approved by Pavlo at the nearest Thursday meetin
+ g.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b310af@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:(email 1) Teaser for existing subscribers · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc832a7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Internal sign-off of drop ad creatives (before Medicom) · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be92d3dc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Ad budget for November: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc49eef3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9de635@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Ad budget for November: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0be0e9d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed63d16@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Advent media plan: separate traffic budget (“Budget” tab)\, mar
+ kets\, audiences\, KPI — cost per click and page visits · Advent
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0de0c77c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:The drop page appears on the site: reveal and sign-up · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faacb378@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62baef06@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:LAUNCH: site\, email\, post\, ads · Halloween
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 1\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:563bc7cc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:(email 3) Available now CTA: take me to the store · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e265f93@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271103
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28df1d91@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Drop page: sales start (Go Live) · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2692b55e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab693b5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Monthly marketing report for October: sales\, channels\, ad cost pe
+ r sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f458ad1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:SMM report for October: orders with UTM\, reach\, ER\, clicks\, top
+  posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23137bd7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:745f2f8f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271107
+SUMMARY:Shoot shot list and storyboard (SMM) → James’s sign-off · CNY 
+ 2028
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:719f3a0d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a88d9fa3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Reissue
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e438e850@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Drop PDP brief: structure\, key messages\, photo and video\, copy\,
+  markets — CNY 2028
+DESCRIPTION:Who: Maria\, Nastya\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d10b632@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Drop report: sales\, channels\, ROAS · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Advent ads QA + go-live sign-off · Advent
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nMoved 15.12.2026: with 
+ Maria’s operational work (site\, Shopify\, emails\, SMM) this week was o
+ ver 36 h.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce82563@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Ad budget for December: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae490834@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ad budget and goals for 2028: draft — base\, drops\, Google\, cos
+ t-per-sale goal
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 5\nFlags: decision\nBased on
+  actuals 2027 and the drop calendar 2028. Final approval by Pavlo 25.11. M
+ oved 15.12.2026: with Maria’s operational work (site\, Shopify\, emails\
+ , SMM) this week was over 36 h.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2169752b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Teaser ads brief: promoting the teaser post to the Instagram profil
+ e (no product\, no sign-up) — markets\, budget\, audiences · Reissue
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7baa77@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Drop media plan: budget by stage (waitlist → launch → retargeti
+ ng)\, markets\, audiences\, KPI · CNY 2028
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d44b2ce3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Ad budget for December: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ec2985@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · Reissue
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16d8ad16@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Drop ad creative brief: waitlist\, teaser\, launch\, retargeting\; 
+ 4:5\, 9:16\, 1:1\, video · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\nHours: 4\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e55594c1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa426b76@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c663280@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:(email 1) Teaser for existing subscribers · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbfa563@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Ad budget and goals for 2028: approve with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1\nFlags: decision\nCalenda
+ r: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#m
+ e-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8ff4cf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf754f92@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Takeaways for the next drop · Halloween
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f22456ee@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98d292c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:The drop page appears on the site: reveal and sign-up · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd3d40cd@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:SMM report for November: orders with UTM\, reach\, ER\, clicks\, to
+ p posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da6f0762@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfcb16ad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271211
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf3ed46@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Internal sign-off of drop ad creatives (before Medicom) · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1.5\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:LAUNCH: site\, email\, post\, ads · Reissue
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 1\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e602a6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:(email 3) Available now CTA: take me to the store · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85a98ad3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Monthly marketing report for November: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ff0a94@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Drop page: sales start (Go Live) · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e7b5bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b09273bc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Approve the CRO hypotheses of the month
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab312817@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6cdeb6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89bbf113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Ad budget for January: agree — Meta base\, drops\, gifting\, Goog
+ le (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 1\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e950ace8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Drop report: sales\, channels\, ROAS · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d536dcd@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Quarterly PR report: mentions\, reach\, links (hand over to SEO)
+DESCRIPTION:Who: Nastya\nHours: 4\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e19ebfb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Ad budget for January: final approval with Pavlo (at the general me
+ eting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803e8a95@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 0.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0b3ab7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · CNY 2028
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 0.5\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202b3a8a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8119533b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Takeaways for the next drop · Reissue
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c90ae6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Advent report: clicks\, cost per click\, sign-ups\, sales with adve
+ nt UTM · Advent
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5aeb3d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Monthly marketing report for December: sales\, channels\, ad cost p
+ er sale (goal ≤ $165)\, brand search
+DESCRIPTION:Who: Nastya\, Vlad\nHours: 5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a48029d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:Teaser ads brief: promoting the teaser post to the Instagram profil
+ e (no product\, no sign-up) — markets\, budget\, audiences · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9988be2a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:SMM report for December: orders with UTM\, reach\, ER\, clicks\, to
+ p posts
+DESCRIPTION:Who: SMM\, Nastya\nHours: 0.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9462b21a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Levanta: monthly report — sales via creators\, commissions\, top 
+ creators\; recruiting new ones
+DESCRIPTION:Who: Maria\, Nora\, Nastya\nHours: 0.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e78bc4e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:Drop ads QA + go-live sign-off: teaser to the profile (T−14) and 
+ sign-up ads (T−7) · CNY 2028
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 1.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5111bc56@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:(email 1) Teaser for existing subscribers · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2669c0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d81b9c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:The drop page appears on the site: reveal and sign-up · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a47888@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 1.5\nOur part: Nastya and
+  Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:LAUNCH: site\, email\, post\, ads · CNY 2028
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 1\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2add11@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:(email 3) Available now CTA: take me to the store · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 0.5\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:174c687f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Drop page: sales start (Go Live) · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 0.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:998b33c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nHours: 2\nOur part: Nastya and M
+ aria — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c64ba80@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Drop report: sales\, channels\, ROAS · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed0bf4e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Takeaways for the next drop · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.5\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c79cd2e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Summer colour: agree the drop (colour\, markets\, date 01.06) — a
+ t the creative meeting
+DESCRIPTION:Who: Nastya\, Maria\, James\nHours: 1\nFlags: decision\nMoved f
+ rom 15.12. The decision is needed before the brief: Project Brief for Medi
+ com — 23–24.12\, send — Thu 24.12 (before Medicom closes for New Yea
+ r 26.12). Product chain +7 days.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0c9777@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Google Ads after 3 months: continue? KPI — +7…15 orders a month
+ \, sale ≈ $120–250
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\, Vlad\nHours: 1.5\nFlags: decision
+ \nEach new channel gets 3 months and KPIs (financial analysis “Analysis
+ ”\, section 8)\; we switch on the next one only if the previous ones pai
+ d back. Discuss at the general meeting.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81f17977@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:CRO after the contract: continue? KPI — payment from ≈21% to 23
+ –28% of those who started checkout
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 1.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76d23a1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Email / retention after 3 months: continue? KPI — 5–8% of site 
+ sales from email\, a base for drops
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 1.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5849700a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SMM agency after 3 months: continue? KPI — +5 orders a month (UTM
+ )\, brand search\, content for ads
+DESCRIPTION:Who: Pavlo\, Maria\, Nastya\nHours: 1.5\nFlags: decision\nEach 
+ new channel gets 3 months and KPIs (financial analysis “Analysis”\, se
+ ction 8)\; we switch on the next one only if the previous ones paid back. 
+ Discuss at the general meeting.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02b8bd17@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Approve the Basquiat drop with Pavlo: launch date\, markets\, price
+ \, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209916cc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Approve the Summer colour drop with Pavlo: launch date\, markets\, 
+ price\, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d12dac3b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Approve the Halloween drop with Pavlo: launch date\, markets\, pric
+ e\, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b282822@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Approve the Reissue drop with Pavlo: launch date\, markets\, price\
+ , budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4703e5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Approve the CNY 2028 drop with Pavlo: launch date\, markets\, price
+ \, budget
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAt th
+ e general meeting on Thursday. After that the drop date\, markets\, price 
+ and budget change only with Pavlo.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2928d89c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Approve with Pavlo: Valentine’s (pair\, markets\, date 13.01) and
+  Summer colour (date 01.06\, colour\, markets)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nMoved
+  from 17.12 (decision 15.12). At the general meeting on Thursday — befor
+ e sending the Valentine’s package and the Summer colour Project Brief to
+  Medicom 24.12.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e2c2772@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Approve with Pavlo: advent calendar — concept\, traffic budget\, 
+ markets · Advent
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nAfter
+  “Advent concept: approve” 04.06.\nCalendar: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3326b55@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Approve with Pavlo: Qixi — the pair\, markets HK/SG/MY/TW\, budge
+ t
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nBefor
+ e the event media plan 25.05.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e690ec2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalen
+ dar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en
+ #me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9301990@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalen
+ dar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en
+ #me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab5ad113@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalen
+ dar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en
+ #me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb2323f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
+ budget for the quarter
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 0.5\nFlags: decision\nCalen
+ dar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en
+ #me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c88c9bd@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sign-off of Valentine’s ad creatives (Oleh\, 28–30.12) — at t
+ he creative meeting
+DESCRIPTION:Who: Nastya\, James\nHours: 1\nBefore setting up the Valentine
+ ’s campaigns 07.01. Medicom approves the pair separately (package 24.12\
+ , answer ≈11.01)\; Core ad creatives — no Medicom.\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6df7fa@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:SMM agency: volume and contract — agree with Pavlo (≈110 h a mo
+ nth\, peaks 140–150 h in February\, August and November — drop shoots)
+DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 1.5\nFlags: decision\nPer t
+ he calendar with IT-style estimates: January ≈125\, February ≈145\, Ma
+ rch ≈120\, April ≈95\, May ≈65\, June ≈55\, July ≈75\, August 
+ ≈150\, September ≈125\, October ≈110\, November ≈140\, December 
+ ≈100 h (with 30 min a day for comments and DMs). The contract should cov
+ er the team for peak months (drop shoots) and the price of extra hours. St
+ art — 04.01.2027.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Brief for February: Core\, drops\, SMM\, emails\, ads — ideas and
+  references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Gift + Interior and lifestyle. Valentine’s 14.02\, LN
+ Y 6.02.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cale
+ ndar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sign-off of the February email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Brief for the Core monthly ad batch for February (24–32 creatives
+ )
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: G
+ ift + Interior and lifestyle. 6–8 for each week\, from SMM content and a
+ pproved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Ad batch sign-off for February
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Brief for March: Core\, drops\, SMM\, emails\, ads — ideas and re
+ ferences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Sound and technology + Interior and lifestyle. \nCalend
+ ar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#
+ me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Sign-off of the March email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Brief for the Core monthly ad batch for March (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: S
+ ound and technology + Interior and lifestyle. 6–8 for each week\, from S
+ MM content and approved photos.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ad batch sign-off for March
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Brief for April: Core\, drops\, SMM\, emails\, ads — ideas and re
+ ferences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Interior and lifestyle + Gift. \nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Sign-off of the April email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Brief for the Core monthly ad batch for April (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: I
+ nterior and lifestyle + Gift. 6–8 for each week\, from SMM content and a
+ pproved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Ad batch sign-off for April
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Brief for May: Core\, drops\, SMM\, emails\, ads — ideas and refe
+ rences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Collection and anticipation + Icon: design statement. \
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Sign-off of the May email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Brief for the Core monthly ad batch for May (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: C
+ ollection and anticipation + Icon: design statement. 6–8 for each week\,
+  from SMM content and approved photos.\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Ad batch sign-off for May
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Brief for June: Core\, drops\, SMM\, emails\, ads — ideas and ref
+ erences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Collection and anticipation + Gift. Father’s Day — 
+ 20.06.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Sign-off of the June email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Brief for the Core monthly ad batch for June (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: C
+ ollection and anticipation + Gift. 6–8 for each week\, from SMM content 
+ and approved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Ad batch sign-off for June
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brief for July: Core\, drops\, SMM\, emails\, ads — ideas and ref
+ erences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Social proof + Gift. \nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Sign-off of the July email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Brief for the Core monthly ad batch for July (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: S
+ ocial proof + Gift. 6–8 for each week\, from SMM content and approved ph
+ otos.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calend
+ ar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Ad batch sign-off for July
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Brief for August: Core\, drops\, SMM\, emails\, ads — ideas and r
+ eferences + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Interior and lifestyle + Sound and technology. \nCalend
+ ar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#
+ me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Sign-off of the August email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Brief for the Core monthly ad batch for August (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: I
+ nterior and lifestyle + Sound and technology. 6–8 for each week\, from S
+ MM content and approved photos.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Ad batch sign-off for August
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Brief for September: Core\, drops\, SMM\, emails\, ads — ideas an
+ d references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Sound and technology + Icon: design statement. \nCalend
+ ar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#
+ me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Sign-off of the September email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Brief for the Core monthly ad batch for September (24–32 creative
+ s)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: S
+ ound and technology + Icon: design statement. 6–8 for each week\, from S
+ MM content and approved photos.\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Ad batch sign-off for September
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Brief for October: Core\, drops\, SMM\, emails\, ads — ideas and 
+ references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Collection and anticipation + Social proof. \nCalendar:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-
+ nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Sign-off of the October email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Brief for the Core monthly ad batch for October (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: C
+ ollection and anticipation + Social proof. 6–8 for each week\, from SMM 
+ content and approved photos.\nCalendar: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Ad batch sign-off for October
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Brief for November: Core\, drops\, SMM\, emails\, ads — ideas and
+  references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Icon: design statement + Gift. \nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Sign-off of the November email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Brief for the Core monthly ad batch for November (24–32 creatives
+ )
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: I
+ con: design statement + Gift. 6–8 for each week\, from SMM content and a
+ pproved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Ad batch sign-off for November
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Brief for December: Core\, drops\, SMM\, emails\, ads — ideas and
+  references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Gift + Collection and anticipation. Delivery before Chr
+ istmas — deadline in ads ≈17.12 (confirm with Yulia).\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Sign-off of the December email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Brief for the Core monthly ad batch for December (24–32 creatives
+ )
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: G
+ ift + Collection and anticipation. 6–8 for each week\, from SMM content 
+ and approved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Ad batch sign-off for December
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Brief for January: Core\, drops\, SMM\, emails\, ads — ideas and 
+ references + James’s art direction
+DESCRIPTION:Who: Maria\, Nastya\, SMM\, James\nHours: 2\nFlags: booked day\
+ nIdeas and references are prepared by Nastya\, Maria and SMM\; once a mont
+ h James sets the art direction at brief level\; the SMM agency delivers. F
+ ocus of the month: Gift + Collection and anticipation. CNY 2028 — 26.01 
+ (APAC).\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cale
+ ndar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-ga@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Sign-off of the January email design and fixes for Netpeak
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1\nFlags: booked day\nWe sign off a
+ nd give fixes\; Netpeak applies them before sending.\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-t@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Brief for the Core monthly ad batch for January (24–32 creatives)
+DESCRIPTION:Who: Nastya\nHours: 4\nFlags: booked day\nFocus of the month: G
+ ift + Collection and anticipation. 6–8 for each week\, from SMM content 
+ and approved photos.\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-o@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Ad batch sign-off for January
+DESCRIPTION:Who: Nastya\, James\nHours: 2\nFlags: booked day\nOn Tuesday 
+ — at the creative meeting\, James signs off right after. Fixes — withi
+ n 1–2 days\, then Vlad uploads by the 1st.\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-03cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Approve the SMM content plan for March: topics\, copy\, visual refe
+ rences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-04cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Approve the SMM content plan for April: topics\, copy\, visual refe
+ rences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-05cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Approve the SMM content plan for May: topics\, copy\, visual refere
+ nces
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-06cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Approve the SMM content plan for June: topics\, copy\, visual refer
+ ences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-07cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Approve the SMM content plan for July: topics\, copy\, visual refer
+ ences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-08cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Approve the SMM content plan for August: topics\, copy\, visual ref
+ erences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-09cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Approve the SMM content plan for September: topics\, copy\, visual 
+ references
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-10cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Approve the SMM content plan for October: topics\, copy\, visual re
+ ferences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-11cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Approve the SMM content plan for November: topics\, copy\, visual r
+ eferences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2027-12cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Approve the SMM content plan for December: topics\, copy\, visual r
+ eferences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smm-2028-01cp@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Approve the SMM content plan for January: topics\, copy\, visual re
+ ferences
+DESCRIPTION:Who: SMM\, Nastya\, Maria\, James\nHours: 1\nFlags: booked day\
+ nSMM sends the content plan a day before approval. After approval — post
+  production.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#me-nastya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-checkin-nastya@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;TZID=Europe/Kyiv:20261218T160000
+DTEND;TZID=Europe/Kyiv:20261218T161000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
+SUMMARY:Mark this week’s done tasks in the CORE calendar (2 min)
+DESCRIPTION:Open your plan and tick what’s done. If not done — a commen
+ t or a new date.\nhttps://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-nastya
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mark this week’s done tasks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

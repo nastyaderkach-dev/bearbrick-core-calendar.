@@ -1,0 +1,1133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Mina
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5bd666d1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Factory brief — Basquiat
+DESCRIPTION:Who: Mina\nHours: 4\nThe Basquiat Project Brief and design are 
+ already approved by Medicom.\nCalendar: https://nastyaderkach-dev.github.i
+ o/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:919b80bb@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261225
+SUMMARY:Project Brief “Summer colour” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 4\nMoved from 16–17.12 (de
+ cision 15.12). After alignment at the creative meeting on Tue 22.12.\nCale
+ ndar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=e
+ n#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15cc31b1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:To Medicom: Project Brief — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 18.01 (14 days + 10 days of Japanese holidays). Send 24.12\, after
+  decision 22.12 and approval with Pavlo.\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4759bc4f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:To Medicom: pair PDP\, posts\, email banner — Valentine’s
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 11.01 (a week\, agreed 15.12 + 10 days of Japanese holidays). Send
+  24.12\, after approval with Pavlo: Japanese holidays from 26.12. For Vale
+ ntine’s we allow a week of Medicom time (decision 15.12) — answer befo
+ re launch 13.01.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9aa4737@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Sample 1 ready · Basquiat
+DESCRIPTION:Who: Mina\nMoved from 01.01.\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0035619@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Sample review: go / no-go · Basquiat
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nMoved from 01.0
+ 1.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0118d10d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:To Medicom: colour sample — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 19.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:296e1bc4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:To Medicom: art direction and press release — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 22.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c632e346@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Drop design: final file (James and Oleh) — Summer colour
+DESCRIPTION:Who: James\, Oleh\, Mina\nHours: 1.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b82cbef1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfef8ffe@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:To Medicom: Product design — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 27.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e291480@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270127
+SUMMARY:Prices\, SKU/EAN\, factory slot · Basquiat
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82655d9a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:To Medicom: Core press release and press photos (evergreen press ki
+ t)
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 08.02 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f9f508@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270202
+SUMMARY:Factory brief — Summer colour
+DESCRIPTION:Who: Mina\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9b3690@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:To Medicom: showreel and ad cut-downs
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.02 (14 da
+ ys). Medicom approves all product images.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7577de4a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline to order samples for seeding and creators: quantity\, to w
+ hom\, addresses · Basquiat
+DESCRIPTION:Who: Mina\, Nora\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42b80661@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270310
+SUMMARY:Production · Basquiat
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a15384@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270203
+SUMMARY:Request to Medicom: do they approve translated PDPs\; official Chin
+ ese names of the brand and products
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: to confirm\nThe answer decides wh
+ ether approval 04.03 is needed. The forbidden word for the brand is 玩具
+  (“toy”)\, same as toy in English.\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803769a8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:繁中 glossary and tone of voice: names\, sound terms\, what we do
+ n’t translate\, forbidden words
+DESCRIPTION:Who: Translator\, Nastya\, Mina\nHours: 1.5\nBE@RBRICK\, Core\,
+  colour names — as approved by Medicom. No discounts and no “hurry” 
+ — same as in English.\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa71c8c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ccf6b4d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:To Medicom: Levanta creator guideline (how we show the product)
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 25.02 (14 da
+ ys). We approve the rules once\, not every creator post — check with Min
+ a whether Medicom works this way.\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d29c6b2b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:Core seeding: outreach to 5 bloggers from the ContentCreators list
+DESCRIPTION:Who: Nora\, Mina\nHours: 1.5\nFlags: to confirm\nSeeding budget
+  — to confirm.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814ad428@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Sample 1 ready · Summer colour
+DESCRIPTION:Who: Mina\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783fc70f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Sample review: go / no-go · Summer colour
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a30cbf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Marketing samples for the shoot · Basquiat
+DESCRIPTION:Who: Mina\nHours: 1\nFlags: risk\nProduct chain moved: it start
+ ed late.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ccbafc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:To Medicom: colour sample — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 05.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c13ef6a6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:To Medicom: art direction and press release — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 10.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8a81ac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d859e47c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Internal translation check: matches EN\, brand rules\, prices\, shi
+ pping\, warranty
+DESCRIPTION:Who: Nastya\, Mina\nHours: 1.5\nFlags: to confirm\nIf there’s
+  a native speaker on the ERA Toys team — give it to them to proofread.\n
+ Calendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?la
+ ng=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd97000@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:To Medicom: 繁中 translation: Core PDP and key pages
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 18.03 (14 da
+ ys). Only if Medicom confirms it approves translations (request 01.02).\nC
+ alendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lan
+ g=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81b74ac1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270309
+SUMMARY:Prices\, SKU/EAN\, factory slot · Summer colour
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f72aa348@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c548078a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270422
+SUMMARY:Production · Summer colour
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b020a16e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Deadline to order samples for seeding and creators: quantity\, to w
+ hom\, addresses · Summer colour
+DESCRIPTION:Who: Mina\, Nora\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8380610@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51429d2e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Marketing samples for the shoot · Summer colour
+DESCRIPTION:Who: Mina\nHours: 1\nFlags: risk\nProduct chain moved: it start
+ ed late.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3aa9f1e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Shipment to the HK warehouse · Basquiat
+DESCRIPTION:Who: Mina\, Yulia\nHours: 2.5\nFlags: risk\nProduct chain moved
+ : it started late.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63108594@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45c67754@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 28.04 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd0772f5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270504
+SUMMARY:Project Brief “Halloween” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f97d7557@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:To Medicom: Project Brief — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 20.05 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b96bd27@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0de13e6f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:Core seeding: outreach to 5 bloggers from the ContentCreators list
+DESCRIPTION:Who: Nora\, Mina\nHours: 1.5\nFlags: to confirm\nSeeding budget
+  — to confirm.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfee315f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270527
+SUMMARY:Shipment to the HK warehouse · Summer colour
+DESCRIPTION:Who: Mina\, Yulia\nHours: 2.5\nFlags: risk\nProduct chain moved
+ : it started late.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:483c112e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270525
+SUMMARY:Drop design: final file (James and Oleh) — Halloween
+DESCRIPTION:Who: James\, Oleh\, Mina\nHours: 1.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63dc5ad5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:To Medicom: Product design — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 08.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72caeb6e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:To Medicom: pair PDP\, posts\, email banner (EN + 繁中) — Qixi
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 17.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50c7ef4a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Factory brief — Halloween
+DESCRIPTION:Who: Mina\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8e41b1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270616
+SUMMARY:Project Brief “Reissue” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 4\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d22d4ae@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:To Medicom: Project Brief — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 28.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f4c639d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cebc59ed@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Sample 1 ready · Halloween
+DESCRIPTION:Who: Mina\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61482bea@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2de9e130@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Drop design: final file (James and Oleh) — Reissue
+DESCRIPTION:Who: James\, Oleh\, Mina\nHours: 1.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf1dada@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Sample review: go / no-go · Halloween
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5a23d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:To Medicom: colour sample — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 15.07 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1742bd6d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:To Medicom: Product design — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 16.07 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecafd67b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86d7af38@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Factory brief — Reissue
+DESCRIPTION:Who: Mina\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2246d60c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270721
+SUMMARY:Prices\, SKU/EAN\, factory slot · Halloween
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8a3c30@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:To Medicom: art direction and press release — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 06.08 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a765856@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270830
+SUMMARY:Production · Halloween
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fce3789a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270731
+SUMMARY:Project Brief “CNY 2028” for Medicom — prepare and send
+DESCRIPTION:Who: Mina\, Nastya\, Maria\nHours: 4\n4 days earlier: otherwise
+ \, because of Japanese holidays\, the brief approval would come after the 
+ Product design is sent.\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813181b0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:To Medicom: Project Brief — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 17.08 (14 days + 4 days of Japanese holidays). 4 days earlier: oth
+ erwise\, because of Japanese holidays\, the brief approval would come afte
+ r the Product design is sent.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04bd8e38@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Sample 1 ready · Reissue
+DESCRIPTION:Who: Mina\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16c0a8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Sample review: go / no-go · Reissue
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efad60c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:To Medicom: colour sample — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 27.08 (14 days + 4 days of Japanese holidays)\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c865e2f7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:012093b9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Deadline to order samples for seeding and creators: quantity\, to w
+ hom\, addresses · Halloween
+DESCRIPTION:Who: Mina\, Nora\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:049c9f62@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Marketing samples for the shoot · Halloween
+DESCRIPTION:Who: Mina\nHours: 1\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87c30c75@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270821
+SUMMARY:Core seeding: outreach to 5 bloggers from the ContentCreators list
+DESCRIPTION:Who: Nora\, Mina\nHours: 1.5\nFlags: to confirm\nSeeding budget
+  — to confirm.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2e2bcaf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270820
+SUMMARY:Drop design: final file (James and Oleh) — CNY 2028
+DESCRIPTION:Who: James\, Oleh\, Mina\nHours: 1.5\nCalendar: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b66c9ff0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:To Medicom: Product design — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 03.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6c9bfd8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270831
+SUMMARY:Prices\, SKU/EAN\, factory slot · Reissue
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399dc7b9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:To Medicom: page design\, all 24 advent windows + ad creatives · A
+ dvent
+DESCRIPTION:Who: Mina\nHours: 2.5\nFlags: Medicom\nApproval by 10.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d87a7bf7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:To Medicom: art direction and press release — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 15.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88d537d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20271012
+SUMMARY:Production · Reissue
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c864c807@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270909
+SUMMARY:Factory brief — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56242484@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 24.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448d7672@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:204659fd@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Marketing samples for the shoot · Reissue
+DESCRIPTION:Who: Mina\nHours: 1\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd9c52e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Deadline to order samples for seeding and creators: quantity\, to w
+ hom\, addresses · Reissue
+DESCRIPTION:Who: Mina\, Nora\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fab07e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Sample 1 ready · CNY 2028
+DESCRIPTION:Who: Mina\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed07a282@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Sample review: go / no-go · CNY 2028
+DESCRIPTION:Who: Mina\, James\, Nastya\, Maria\nHours: 1.5\nCalendar: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5a824a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7812f132@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:To Medicom: colour sample — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.10 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72b80b13@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+SUMMARY:Shipment to the HK warehouse · Halloween
+DESCRIPTION:Who: Mina\, Yulia\nHours: 2.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e835468@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb78f5c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271020
+SUMMARY:Prices\, SKU/EAN\, factory slot · CNY 2028
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf229a3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 03.11 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c880e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:To Medicom: art direction and press release — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 04.11 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02895cd1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271201
+SUMMARY:Production · CNY 2028
+DESCRIPTION:Who: Mina\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c236e6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Core seeding: outreach to 5 bloggers from the ContentCreators list
+DESCRIPTION:Who: Nora\, Mina\nHours: 1.5\nFlags: to confirm\nSeeding budget
+  — to confirm.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74ffdf84@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271110
+SUMMARY:Shipment to the HK warehouse · Reissue
+DESCRIPTION:Who: Mina\, Yulia\nHours: 2.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8e42c5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:731f50e7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Marketing samples for the shoot · CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73f553c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Deadline to order samples for seeding and creators: quantity\, to w
+ hom\, addresses · CNY 2028
+DESCRIPTION:Who: Mina\, Nora\nHours: 1.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d18bca26@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 23.12 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e7b5bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Quarterly review: strategy\, budget\, drop calendar
+DESCRIPTION:Who: Nastya\, Maria\, Mina\nHours: 2.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed38e061@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:If a hypothesis changes PDP images — to Medicom
+DESCRIPTION:Who: Mina\nHours: 0.5\nFlags: if needed\nMedicom approves the P
+ DP: such hypotheses go into the package 2 weeks before implementation.\nCa
+ lendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang
+ =en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9be70780@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20280101
+SUMMARY:Shipment to the HK warehouse · CNY 2028
+DESCRIPTION:Who: Mina\, Yulia\nHours: 2.5\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-mina
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:friday-checkin-mina@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;TZID=Europe/Kyiv:20261218T160000
+DTEND;TZID=Europe/Kyiv:20261218T161000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
+SUMMARY:Mark this week’s done tasks in the CORE calendar (2 min)
+DESCRIPTION:Open your plan and tick what’s done. If not done — a commen
+ t or a new date.\nhttps://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./?lang=en#me-mina
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mark this week’s done tasks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

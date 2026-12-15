@@ -1,0 +1,1911 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — Netpeak
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d9ced3d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Email: Gift Edition pt. 2 (domain warm-up) + order deadline 20.12
+DESCRIPTION:Who: Netpeak\, Nastya\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3891f6b8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59a648ef@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270116
+SUMMARY:Flows: cart\, checkout — no discount
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nFlags: approx.\nOur part: Nastya
+  and Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e982e9b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270107
+SUMMARY:SEO M1: kick-off meeting\, KPI\, markets\, page types
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nPilot start — January 2027 (an
+  assumption\, confirm with Netpeak). Netpeak fee: $2\,200 / $1\,600 / $1\,
+ 600. Our part: Nastya and Maria — approvals\, fixes\, decisions.\nCalend
+ ar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#
+ me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53f8332d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270116
+SUMMARY:GEO M1: AI bot access\, llms.txt\, audit of AI answers about the br
+ and
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23389f41@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270116
+SUMMARY:SEO M1: baseline (traffic\, rankings\, AI mentions) + keyword colle
+ ction and clustering
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac138af2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:Welcome series with early access (no code)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nFlags: approx.\nOur part: Nastya
+  and Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de76f3ec@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: structure (competitors\, range)\, URLs within Shopify + 301
+  plan
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd1a9ac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: technical spec — pagination\, sitemap (check)\, meta tags
+ \, H1\, hreflang
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e27873@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Email: Lunar New Year (APAC) / Valentine’s pair Black + White —
+  launch (other markets)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nPair launch email the day after 
+ 13.01. The email banner is in the Medicom package 24.12. No discount\, lik
+ e all communication.\nCalendar: https://nastyaderkach-dev.github.io/bearbr
+ ick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32f9d92f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:SEO M1: analytics spec — align with the CRO team
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67b36c23@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6db32c80@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Email: 20\,000+ hours of development (Sound & engineering)
+DESCRIPTION:Who: Netpeak\, Nastya\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d03be584@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270128
+SUMMARY:Pop-up and footer form: “early access to every drop”
+DESCRIPTION:Who: Netpeak\, Developer\, Nastya\, Maria\nFlags: approx.\nAfte
+ r the Valentine’s code freeze (06–20.01). Our part: Nastya and Maria 
+ — approvals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:933bb6d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:SEO M1: 3 month strategy — approve
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12508f95@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48d478b7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Email: Valentine’s — reminder\, delivery before the holiday (US
+ )
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73176e4d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:490c7b2c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Remove the delivery promise for LNY 2027 from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 06.02\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e189dbd6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a43d7bb1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:Post-purchase flow + NPS + review request
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nFlags: approx.\nOur part: Nastya
+  and Maria — approvals\, fixes\, decisions.\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2888b9b0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: internal linking spec + spec for the copywriter (from 10)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:567429c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270213
+SUMMARY:SEO M2: competitor link analysis + 10–15 domains with prices ($0)
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5020c37@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Email: what the press and owners say (Social proof) — Netpeak pla
+ n
+DESCRIPTION:Who: Netpeak\, Nastya\nFlags: to confirm\nIn the Core tab (Crit
+ ical Path) the February emails are 6\, 11\, 16.02. Agree with Netpeak whic
+ h plan we keep.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50b497d4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Remove the delivery promise for Valentine’s Day from ads and emai
+ ls
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 14.02\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dbe0ac2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270227
+SUMMARY:GEO M2: monitoring brand mentions in AI assistants
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3498b7b4@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:SEO M2: E-E-A-T audit\, recommendations (team\, Rinaro\, case studi
+ es)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75b90010@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Email: the next drop — who gets it first (teaser) — Netpeak pla
+ n
+DESCRIPTION:Who: Netpeak\, Nastya\nFlags: to confirm\nIn the Core tab (Crit
+ ical Path) the February emails are 6\, 11\, 16.02. Agree with Netpeak whic
+ h plan we keep.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:448b52ad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c885d8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0c4a6f8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d152b20@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb1dae8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: link pilot up to $500 (3–5 approved placements)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a744123@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270313
+SUMMARY:SEO for 繁中: HK/TW queries and meta tags of translated pages
+DESCRIPTION:Who: Netpeak\nFlags: to confirm\nCheck with Netpeak whether it
+ ’s part of the pilot or separate.\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc278ba@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e44c047@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Check local payment methods for HK and TW in Shopify Payments — h
+ and over to CRO
+DESCRIPTION:Who: Nastya\, Netpeak\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac8dd5f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:CRO in March — no implementation: developer is on 繁中 and the 
+ Basquiat page\; March hypotheses move to the next month’s cycle
+DESCRIPTION:Who: Netpeak\, Nastya\nFlags: decision\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:809ff088@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270327
+SUMMARY:SEO M3: annual SEO + GEO strategy with budget
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc02a9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Drop waitlist form + tag in Yespo · Basquiat
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc66b3c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Basquiat
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:142b0a07@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions. Moved 15.12.2026: with Maria’s operational
+  work (site\, Shopify\, emails\, SMM) this week was over 36 h.\nCalendar: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-n
+ etpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9add58b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Medicom fixes (if any) + final QA + hreflang check
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08f8faaf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3389c5c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:Search Console: sitemap and indexing of Chinese URLs
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2a391b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:(email 1) Teaser for existing subscribers · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3688aac@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f14f553@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:759e25ad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
+  agree) · Basquiat
+DESCRIPTION:Who: Netpeak\, Developer\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c85c53@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:(email 3) Available now CTA: take me to the store · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825f0689@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62adcd63@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Last reminder (email) (not in Maria’s calendar — to agree) · B
+ asquiat
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9a2d4d@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06ed28bf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e9aeca@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1d09d9@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:Drop waitlist form + tag in Yespo · Summer colour
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae92eb6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Remove the delivery promise for Mother’s Day from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 09.05\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de5ab8c1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270508
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c935d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Summer colour
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0af4eb1a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:(email 1) Teaser for existing subscribers · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c14a88f3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beb2cf21@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70ff9d21@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87270ac3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fb9980@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
+  agree) · Summer colour
+DESCRIPTION:Who: Netpeak\, Developer\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4390b995@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:(email 3) Available now CTA: take me to the store · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a420869@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8c3f1b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Last reminder (email) (not in Maria’s calendar — to agree) · S
+ ummer colour
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9d6795@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Remove the delivery promise for Father’s Day from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 20.06\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1174a7e8@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:505c25da@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:584e1830@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:946ceb3a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab888920@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Event email · Qixi
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05c380b6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1fe05@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57716b18@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f193b3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Remove the delivery promise for Qixi from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 08.08\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:974c8174@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270807
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8dc085b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dca20aad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d34b97c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8777862@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270911
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7851768c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e710bd19@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46de8e2a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06fc2a4b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:Drop waitlist form + tag in Yespo · Halloween
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26366a30@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b81db866@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Halloween
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed3e7b6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b310af@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:(email 1) Teaser for existing subscribers · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc49eef3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0be0e9d5@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a59d42c3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Remove the delivery promise for Halloween from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 31.10\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faacb378@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815ba8f1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
+  agree) · Halloween
+DESCRIPTION:Who: Netpeak\, Developer\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62baef06@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:563bc7cc@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:(email 3) Available now CTA: take me to the store · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e265f93@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271103
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2692b55e@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70bfc290@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Last reminder (email) (not in Maria’s calendar — to agree) · H
+ alloween
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd37324@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:Drop waitlist form + tag in Yespo · Reissue
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a88d9fa3@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · Reissue
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f833f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Advent teaser: post + email · Advent
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e55594c1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa426b76@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c663280@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:(email 1) Teaser for existing subscribers · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8ff4cf@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f22456ee@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f63148b@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:“Advent is open” email — to subscribers (the cheapest traffic
+  to the page)
+DESCRIPTION:Who: Maria\, Netpeak\nThe email design comes from the advent de
+ sign (James and Oleh)\, approved by Medicom together with the page. Links 
+ with UTM.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfcb16ad@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271211
+SUMMARY:Netpeak CRO: hypotheses of the month + design
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e4e01a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
+  agree) · Reissue
+DESCRIPTION:Who: Netpeak\, Developer\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e602a6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:(email 3) Available now CTA: take me to the store · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed32e733@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Last reminder (email) (not in Maria’s calendar — to agree) · R
+ eissue
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab312817@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:Drop emails: copy and design — email 1 Teaser\, email 2 Reveal Pr
+ oduct: Sign-up Phase\, email 3 Available now · CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43599d5f@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Remove the delivery promise for Christmas from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 25.12\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6cdeb6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97586ae1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271230
+SUMMARY:Drop waitlist form + tag in Yespo · CNY 2028
+DESCRIPTION:Who: Developer\, Netpeak\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:803e8a95@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak checks the implementation + CRO report
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0b3ab7@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, email 
+ 3 (T0) — links\, UTM\, languages\, sign-up segment · CNY 2028
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:202b3a8a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5111bc56@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:(email 1) Teaser for existing subscribers · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2669c0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:(email 2) Reveal Product: Sign-up Phase · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95bbc81a@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Remove the delivery promise for CNY 2028 from ads and emails
+DESCRIPTION:Who: Vlad\, Netpeak\nFlags: to confirm\nDeadline ≈ a week bef
+ ore 26.01\; Yulia will give the exact date.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a47888@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Next month’s email content plan from Netpeak — approve
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc19588c@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
+  agree) · CNY 2028
+DESCRIPTION:Who: Netpeak\, Developer\nCalendar: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2add11@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:(email 3) Available now CTA: take me to the store · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nPer Maria’s calendar (Task Lis
+ t: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0). Owners: Na
+ stya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-c
+ ore-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:998b33c6@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Netpeak meeting: results of the month (CRO\, SEO\, email)
+DESCRIPTION:Who: Nastya\, Netpeak\, Maria\nOur part: Nastya and Maria — a
+ pprovals\, fixes\, decisions.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e602c8d2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Last reminder (email) (not in Maria’s calendar — to agree) · C
+ NY 2028
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Email design for February: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Email Core 1 (February)
+DESCRIPTION:Who: Maria\, Netpeak\nFlags: to confirm\nMoved from 06.02: not 
+ back to back with other emails\, not within ±4 days of a drop launch. In 
+ the Core tab (Critical Path) the February emails are 6\, 11\, 16.02. Agree
+  with Netpeak which plan we keep.\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Email Core 2 (February)
+DESCRIPTION:Who: Maria\, Netpeak\nFlags: to confirm\nIn the Core tab (Criti
+ cal Path) the February emails are 6\, 11\, 16.02. Agree with Netpeak which
+  plan we keep.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-co
+ re-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-02-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Email Core 3 (February)
+DESCRIPTION:Who: Maria\, Netpeak\nFlags: to confirm\nIn the Core tab (Criti
+ cal Path) the February emails are 6\, 11\, 16.02. Agree with Netpeak which
+  plan we keep.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-co
+ re-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Email design for March: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Email Core 1 (March)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 06.03: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. \nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Email Core 2 (March)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-03-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Email Core 3 (March)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Email design for April: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Email Core 1 (April)
+DESCRIPTION:Who: Maria\, Netpeak\nLaunch month: 2 Core emails instead of 3 
+ — the rest is carried by drop emails (frequency cap). \nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-04-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Email Core 2 (April)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 11.04: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. Launch month: 2 Core e
+ mails instead of 3 — the rest is carried by drop emails (frequency cap).
+  \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Email design for May: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Email Core 1 (May)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Email Core 2 (May)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-05-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Email Core 3 (May)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 16.05: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. \nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Email design for June: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Email Core 1 (June)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 06.06: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. Launch month: 2 Core e
+ mails instead of 3 — the rest is carried by drop emails (frequency cap).
+  \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-06-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Email Core 2 (June)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 11.06: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. Launch month: 2 Core e
+ mails instead of 3 — the rest is carried by drop emails (frequency cap).
+  \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Email design for July: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Email Core 1 (July)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Email Core 2 (July)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 11.07: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. \nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-07-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Email Core 3 (July)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Email design for August: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Email Core 1 (August)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Email Core 2 (August)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-08-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Email Core 3 (August)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Email design for September: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Email Core 1 (September)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Email Core 2 (September)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 11.09: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. \nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-09-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Email Core 3 (September)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Email design for October: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Email Core 1 (October)
+DESCRIPTION:Who: Maria\, Netpeak\nLaunch month: 2 Core emails instead of 3 
+ — the rest is carried by drop emails (frequency cap). \nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-10-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Email Core 2 (October)
+DESCRIPTION:Who: Maria\, Netpeak\nLaunch month: 2 Core emails instead of 3 
+ — the rest is carried by drop emails (frequency cap). \nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Email design for November: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Email Core 1 (November)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 06.11: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. \nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Email Core 2 (November)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-11-e2@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Email Core 3 (November)
+DESCRIPTION:Who: Maria\, Netpeak\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Email design for December: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Email Core 1 (December)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 06.12: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. Launch month: 2 Core e
+ mails instead of 3 — the rest is carried by drop emails (frequency cap).
+  \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2027-12-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Email Core 2 (December)
+DESCRIPTION:Who: Maria\, Netpeak\nMoved from 11.12: not back to back with o
+ ther emails\, not within ±4 days of a drop launch. Launch month: 2 Core e
+ mails instead of 3 — the rest is carried by drop emails (frequency cap).
+  \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
+ ?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-g@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Email design for January: Netpeak (from the master template)
+DESCRIPTION:Who: Netpeak\nFlags: booked day\nNetpeak designs emails from th
+ e master template and photos from the SMM batch.\nCalendar: https://nastya
+ derkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e0@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Email Core 1 (January)
+DESCRIPTION:Who: Maria\, Netpeak\nLaunch month: 2 Core emails instead of 3 
+ — the rest is carried by drop emails (frequency cap). \nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyc-2028-01-e1@core-calendar
+DTSTAMP:20261215T101529Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Email Core 2 (January)
+DESCRIPTION:Who: Maria\, Netpeak\nLaunch month: 2 Core emails instead of 3 
+ — the rest is carried by drop emails (frequency cap). \nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-netpeak
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
