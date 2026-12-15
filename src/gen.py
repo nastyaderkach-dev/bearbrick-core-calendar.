@@ -30,6 +30,7 @@ def mt_due(send):
             break
         extra_total = extra
         due = send + dt.timedelta(MT_DAYS + extra)
+    due += dt.timedelta({5: 2, 6: 1}.get(due.weekday(), 0))  # answer on a working day
     return due, extra_total
 
 tasks = []
@@ -131,7 +132,7 @@ FULL = [  # (offset, dur, stream, title, owners+hours, flag)
     (-66, 1, 'meta', 'Бриф на рекламні креативи дропу: waitlist, тизер, запуск, ретаргет; 4:5, 9:16, 1:1, відео', [('Настя', 3)], None),
     (-64, 3, 'crea', 'Тексти реклами дропу: waitlist, запуск, ретаргет', [('Саймон', 4)], None),
     (-69, 9, 'drop', 'Пост-продакшн фото і відео (SMM)', [('SMM', 16)], None),
-    (-59, 9, 'crea', 'Рекламні креативи дропу: статика і відео на всі етапи (окремо від Core)', [('Олег', 24)], None),
+    (-59, 7, 'crea', 'Рекламні креативи дропу: статика і відео на всі етапи (окремо від Core)', [('Олег', 24)], None),
     (-50, 1, 'crea', 'Внутрішній апрув рекламних креативів дропу (до Medicom)', [('Настя', 1), ('Джеймс', 1)], None),
     (-55, 5, 'site', 'PDP: макет за шаблоном і наповнення (Джеймс — лише апрув)', [('Розробник', 4), ('Саймон', 2), ('Джеймс', 1)], None),
     (-60, 3, 'smm', 'План SMM дропу: прогрів → під час дропу → після (пости, сторіз, рілс, дати)', [('SMM', 4), ('Саймон', 3), ('Марія', 2)], None),
@@ -265,7 +266,11 @@ def emit_template(L, tmpl):
             flag = None
         d = t0 + dt.timedelta(off + (shift if s == 'prod' else 0))
         shifted_risk = bool(shift and s == 'prod' and off >= -76)
-        e = d + dt.timedelta(max(dur - 1, 0))
+        e = d
+        for _ in range(max(dur - 1, 0)):  # duration = working days
+            e += dt.timedelta(1)
+            while e.weekday() > 4:
+                e += dt.timedelta(1)
         f = []
         n = ''
         if d < START:
@@ -304,13 +309,13 @@ V = 'val'
 add('2026-12-21', 'Бриф Валентина: пара Black + White, ринки, KPI', 'drop', ['Настя'], {'Настя': 1}, L=V, n='Перенесено з 14.12 (рішення 15.12).')
 add('2026-12-22', 'Тексти: PDP пари, пости, реклама', 'drop', ['Саймон'], {'Саймон': 3}, e='2026-12-23', L=V)
 add('2026-12-28', 'Креативи Валентин: статика + 9:16 (Core, без Medicom)', 'crea', ['Олег'], {'Олег': 10}, e='2026-12-30', L=V,
-    n='Цього тижня замість звичайної пачки 6–8 креативів Core: Різдвяна реклама вимикається 20.12. Реклама Валентина стартує 13.01.')
+    n='Після текстів Саймона 22–23.12; апрув — на креативній зустрічі 05.01. Реклама Валентина стартує 13.01.')
 add('2026-12-24', 'Внутрішнє погодження пакета Валентин', 'drop', ['Настя', 'Джеймс'], {'Настя': 1, 'Джеймс': 1}, L=V)
 vdue = mt_send('2026-12-24', 'PDP пари, пости, банер листа — Валентин', L=V,
                extra_note='Надіслати 24.12, після затвердження з Павлом: з 26.12 японські свята. Відповідь прийде вже після запуску 13.01.')
 add('2026-12-21', 'Механіка пари: бандл чи сторінка з двома товарами — вирішити до текстів і пакета в Medicom (24.12)', 'site', ['Настя', 'Марія'],
     {'Настя': 1, 'Марія': 1}, L=V, f=['decision'])
-add('2027-01-05', 'Збірка PDP пари на сайті — чернетка, публікація лише після відповіді Medicom', 'site', ['Розробник'], {'Розробник': 6}, e='2027-01-08', L=V)
+add('2027-01-05', 'Збірка PDP пари на сайті — публікація 13.01, ще до відповіді Medicom (рішення 15.12)', 'site', ['Розробник'], {'Розробник': 6}, e='2027-01-08', L=V)
 add('2027-01-06', 'Код-фриз сайту: без змін CRO (T−7…T+7)', 'site', ['Розробник'], {}, e='2027-01-20', L=V, k='freeze', f=['freeze'])
 add('2027-01-07', 'Кампанії Валентин: Meta + Google, US/HK/TH (SG — лише якщо підтвердимо)', 'meta', ['Влад'], {'Влад': 4}, e='2027-01-08', L=V)
 add(vdue + dt.timedelta(1), 'Внести правки Medicom у PDP і креативи (якщо є) — уже після запуску', 'site', ['Олег', 'Розробник'], {'Олег': 2, 'Розробник': 2}, L=V)
@@ -965,9 +970,29 @@ for t in tasks:  # 15.12.2026: Summer Project Brief goes to Medicom on Thu 24.12
         t['n'] = f'Погодження до {_jd.strftime("%d.%m")} (14 днів + {_jx} дн. японських свят). Надіслати 24.12, після рішення 22.12 і затвердження з Павлом.'
     if t['L'] == 'jun' and t['t'] == 'Medicom погодив: Project Brief — Літній колір':
         t['d'] = t['e'] = ISO(_jd)
+for _L in LAUNCHES:
+    if _L['id'] == 'jun':
+        continue
+    _ts = [t for t in tasks if t['L'] == _L['id']]
+    _ok = next((t for t in _ts if t['t'] == f"Medicom погодив: Project Brief — {_L['short']}"), None)
+    _pd = next((t for t in _ts if t['t'] == f"У Medicom: Product design — {_L['short']}"), None)
+    if _ok and _pd and _ok['d'] >= _pd['d']:
+        _gap = (D(_ok['d']) - D(_pd['d'])).days + 1
+        for t in _ts:
+            if t['t'].startswith('Project Brief «') or t['t'] == f"У Medicom: Project Brief — {_L['short']}":
+                t['d'] = ISO(prev_work(D(t['d']) - dt.timedelta(_gap))); t['e'] = ISO(prev_work(D(t['e']) - dt.timedelta(_gap)))
+                t['n'] = (t['n'] + ' ' if t['n'] else '') + f'На {_gap} дн. раніше: інакше через японські свята погодження брифу прийде після відправки Product design.'
+        _snd = next(t for t in _ts if t['t'] == f"У Medicom: Project Brief — {_L['short']}")
+        _due, _x = mt_due(D(_snd['d']))
+        _ok['d'] = _ok['e'] = ISO(_due)
+        _snd['n'] = f'Погодження до {_due.strftime("%d.%m")} (14 днів' + (f' + {_x} дн. японських свят)' if _x else ')') + f'. На {_gap} дн. раніше: інакше через японські свята погодження брифу прийде після відправки Product design.'
+for t in tasks:  # 15.12.2026: Oleg in August — CNY concept starts with the brief
+    if t['L'] == 'cny' and t['t'].startswith('Дизайн дропу: концепт'):
+        t['d'], t['e'] = '2027-07-28', '2027-08-11'
+        t['n'] = (t['n'] + ' ' if t['n'] else '') + 'Почати разом з Project Brief: у серпні в Олега пачка реклами на вересень і контент адвента.'
 for t in tasks:  # PM levelling 14.12.2026
     if t['t'].startswith('Дизайн дропу: концепт') and t['L'] == 'jun':
-        t['d'] = '2026-12-23'; t['e'] = '2027-01-08'; t['n'] = (t['n'] + ' ' if t['n'] else '') + 'Після рішення по кольору 22.12; розтягнуто на свята, щоб Олег не перевищував 32 год.'
+        t['d'] = '2026-12-23'; t['e'] = '2027-01-07'; t['n'] = (t['n'] + ' ' if t['n'] else '') + 'Після рішення по кольору 22.12; розтягнуто на свята, щоб Олег не перевищував 32 год.'
 out = dict(smm_start=SMM_START, cycle=CYCLE, start=ISO(START), end=ISO(END), today='2026-12-13', launches=LAUNCHES, tasks=tasks, closures=closures,
            streams=[
                ['drop', 'Дропи'], ['mt', 'Medicom'], ['crea', 'Креативи'], ['meta', 'Meta'], ['gads', 'Google Ads'],

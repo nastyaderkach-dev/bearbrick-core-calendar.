@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:eb581e94@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261218
 SUMMARY:Адаптація під рекламу за ТЗ: 6–8 креа
@@ -21,9 +21,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57770bae@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270108
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
  — Літній колір
 DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 18\nПісля 
@@ -35,21 +35,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6917d1a0@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:Креативи Валентин: статика + 9:16 (Core\, б
  ез Medicom)
-DESCRIPTION:Хто: Олег\nГодини: 15\nЦього тижня за
- мість звичайної пачки 6–8 креативів Core: Р
- іздвяна реклама вимикається 20.12. Реклама
-  Валентина стартує 13.01.\nКалендар: https://nasty
- aderkach-dev.github.io/bearbrick-core-calendar./#me-oleh
+DESCRIPTION:Хто: Олег\nГодини: 15\nПісля текстів 
+ Саймона 22–23.12\; апрув — на креативній зу
+ стрічі 05.01. Реклама Валентина стартує 13.01
+ .\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c632e346@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -61,9 +61,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ded5b984@core-calendar
-DTSTAMP:20261215T084415Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
+DTSTAMP:20261215T085053Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:Внести правки Medicom у PDP і креативи (як
  що є) — уже після запуску · Валентин
 DESCRIPTION:Хто: Олег\, Розробник\nГодини: 3\nКал
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7cc0a9c@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270224
 SUMMARY:Рекламні креативи дропу: статика і в
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a486e235@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
@@ -96,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c2422da5@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:Банери і зображення з текстом: версі
@@ -107,9 +107,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e205d5d2@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:Правки Medicom у рекламних креативах др
  опу + фінальні файли · Basquiat
 DESCRIPTION:Хто: Олег\nГодини: 6\nКалендар: https://na
@@ -118,9 +118,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d427400@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
 SUMMARY:Рекламні креативи дропу: статика і в
  ідео на всі етапи (окремо від Core) · Літній
   колір
@@ -130,9 +130,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:31426b8b@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
 SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
   тексти реклами HK/TW\, мета-теги · Літній к
  олір
@@ -143,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c61ff7b7@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270501
 SUMMARY:Правки Medicom у рекламних креативах др
@@ -154,9 +154,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25703823@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270518
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
  — Halloween
 DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 18\nКаленд
@@ -166,9 +166,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:483c112e@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
  і Олег) — Halloween
 DESCRIPTION:Хто: Джеймс\, Олег\, Міна\nГодини: 9\nК
@@ -178,9 +178,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:68f59888@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270603
 SUMMARY:Креативи під подію (окремо від Core) · Qi
  xi
 DESCRIPTION:Хто: Олег\nГодини: 18\nКалендар: https://n
@@ -189,9 +189,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c4790251@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
 SUMMARY:Переклад події на 繁體中文: PDP\, банер\, 
  тексти реклами · Qixi
 DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 1.5\nК
@@ -201,9 +201,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6757d4d3@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270626
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
  — Перевипуск
 DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 18\nКаленд
@@ -213,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2de9e130@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -225,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1594c0@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270817
 SUMMARY:Виробництво контенту 24 вікон: ідеї і 
@@ -239,7 +239,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40936596@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270810
 SUMMARY:Дизайн адвента: сторінка-календар\, 24
@@ -252,19 +252,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdf93ad@core-calendar
-DTSTAMP:20261215T084415Z
-DTSTART;VALUE=DATE:20270805
-DTEND;VALUE=DATE:20270813
+DTSTAMP:20261215T085053Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270812
 SUMMARY:Дизайн дропу: концепт (Джеймс і Олег) 
  — CNY 2028
-DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 18\nКаленд
- ар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-ole
- h
+DESCRIPTION:Хто: Джеймс\, Олег\nГодини: 18\nПочати
+  разом з Project Brief: у серпні в Олега пачка р
+ еклами на вересень і контент адвента.\nКа
+ лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
+ /#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4c99d188@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270813
 SUMMARY:Дизайн адвента: апрув на креативній 
@@ -277,7 +279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e2bcaf@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270820
 SUMMARY:Дизайн дропу: фінальний файл (Джеймс 
@@ -289,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b0af2f9a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270826
 SUMMARY:Рекламні креативи адвента (трафік): с
@@ -301,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e00b70@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270909
 SUMMARY:Рекламні креативи дропу: статика і в
@@ -312,7 +314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5fb62330@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270909
 SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
@@ -324,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a352a8a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270929
 SUMMARY:Правки Medicom у рекламних креативах др
@@ -335,9 +337,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:397573c2@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
 SUMMARY:Рекламні креативи дропу: статика і в
  ідео на всі етапи (окремо від Core) · Переви
  пуск
@@ -347,9 +349,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:51c0fbff@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
 SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
   тексти реклами HK/TW\, мета-теги · Перевипу
  ск
@@ -360,7 +362,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6940e723@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271106
 SUMMARY:Правки Medicom у рекламних креативах др
@@ -371,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60fcc780@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271205
 SUMMARY:Рекламні креативи дропу: статика і в
@@ -382,9 +384,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:da9bb29d@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271203
-DTEND;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
   тексти реклами HK/TW\, мета-теги · CNY 2028
 DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 3\nКа
@@ -394,9 +396,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fad9351@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271224
-DTEND;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271228
 SUMMARY:Правки Medicom у рекламних креативах др
  опу + фінальні файли · CNY 2028
 DESCRIPTION:Хто: Олег\nГодини: 6\nКалендар: https://na
@@ -405,7 +407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 SUMMARY:Олег: адаптація контенту під рекламу
@@ -420,13 +422,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-a@core-calendar
-DTSTAMP:20261215T084415Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270215
+DTSTAMP:20261215T085053Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на березень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
- оньований день\nПочато на 5 дн. раніше: ме
+ оньований день\nПочато на 7 дн. раніше: ме
  нше перетину з «Рекламні креативи дропу:
   статика і відео». 30 год: 4 дні фокус-робот
  и\, 5-й день — запас і операційка. 4:5 + 9:16\, Co
@@ -437,9 +439,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на квітень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -452,9 +454,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на травень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -467,9 +469,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270514
-DTEND;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на червень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -484,26 +486,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-a@core-calendar
-DTSTAMP:20261215T084415Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270616
+DTSTAMP:20261215T085053Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270624
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на липень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
- оньований день\nПочато на 6 дн. раніше: ме
- нше перетину з «Дизайн дропу: концепт (Дж
- еймс і Олег) — ». 30 год: 4 дні фокус-роботи\
- , 5-й день — запас і операційка. 4:5 + 9:16\, Core 
- Black\, без знижок і «toy». Рекламні креативи 
- Core — без Medicom.\nКалендар: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./#me-oleh
+ оньований день\n30 год: 4 дні фокус-роботи\,
+  5-й день — запас і операційка. 4:5 + 9:16\, Core B
+ lack\, без знижок і «toy». Рекламні креативи C
+ ore — без Medicom.\nКалендар: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270723
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на серпень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -516,26 +516,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-a@core-calendar
-DTSTAMP:20261215T084415Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270818
+DTSTAMP:20261215T085053Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270819
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на вересень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
- оньований день\nПочато на 5 дн. раніше: ме
- нше перетину з «Дизайн дропу: фінальний 
- файл (Джеймс і О». 30 год: 4 дні фокус-робот
- и\, 5-й день — запас і операційка. 4:5 + 9:16\, Co
- re Black\, без знижок і «toy». Рекламні креатив
- и Core — без Medicom.\nКалендар: https://nastyaderkach-dev.g
- ithub.io/bearbrick-core-calendar./#me-oleh
+ оньований день\nЧт–ср на два тижні: у сер
+ пні в Олега ще концепт CNY і контент адвен
+ та. 30 год: 4 дні фокус-роботи\, 5-й день — за
+ пас і операційка. 4:5 + 9:16\, Core Black\, без зниж
+ ок і «toy». Рекламні креативи Core — без Medicom
+ .\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на жовтень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -548,7 +548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271023
 SUMMARY:Олег: адаптація контенту під рекламу
@@ -563,9 +563,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271124
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на грудень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -578,9 +578,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-a@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;VALUE=DATE:20271217
-DTEND;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271224
 SUMMARY:Олег: адаптація контенту під рекламу
   — пачка на січень
 DESCRIPTION:Хто: Олег\nГодини: 30\nПозначки: забр
@@ -593,7 +593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-oleh@core-calendar
-DTSTAMP:20261215T084415Z
+DTSTAMP:20261215T085053Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

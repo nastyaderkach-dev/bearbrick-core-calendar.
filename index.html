@@ -259,20 +259,23 @@ function buildCycle(){
     const fc=FOCUS[key]||['design','sound'];const fnote=`Фокус місяця: ${PN(fc[0])} + ${PN(fc[1])}. `;
     const at=wkday(S-CYC.adsTZ*DAY);let ao=wkday(S-CYC.adsOK*DAY);let am=wkday(S-CYC.adsMake*DAY),amNote='';
     {const busy=D.tasks.filter(t=>{if(t.cyc||t.budc||GR(t.L))return false;const h=(t.h||{})['Олег']||0;const dd=Math.max(1,Math.round((P(t.e)-P(t.d))/DAY*5/7)+1);return h>=4&&h/dd>=2});
+     const addWD=(x,n)=>{let d=x;while(n>0){d+=DAY;if((new Date(d).getUTCDay()+6)%7<5)n--}return d};
      const wd5=(x,y)=>{let n=0;for(let d=x;d<=y;d+=DAY){const g=(new Date(d).getUTCDay()+6)%7;if(g<5)n++}return n};
-     const ov=a=>busy.reduce((acc,t)=>{const x=Math.max(a,P(t.d)),y=Math.min(a+4*DAY,P(t.e));if(x>y)return acc;const dd=Math.max(1,wd5(P(t.d),P(t.e)));return acc+(t.h['Олег']/dd)*wd5(x,y)},0);
+     const ov=a=>busy.reduce((acc,t)=>{const x=Math.max(a,P(t.d)),y=Math.min(addWD(a,4),P(t.e));if(x>y)return acc;const dd=Math.max(1,wd5(P(t.d),P(t.e)));return acc+(t.h['Олег']/dd)*wd5(x,y)},0);
      const base=am;let best=base,bo=ov(base);
      if(bo>0){for(const sh of [3,5,7,9]){const c2=wkday(base-sh*DAY);if(c2<=at)break;const o=ov(c2);if(o<bo-0.01){best=c2;bo=o}}}
-     if(best!==base){const hb=busy.find(t=>P(t.d)<=base+4*DAY&&P(t.e)>=base);am=best;amNote=`Почато на ${Math.round((base-best)/DAY)} дн. раніше: менше перетину з «${hb?hb.t.slice(0,40):'задачами дропу'}». `}}
-    {let th=am+5*DAY;while((new Date(th).getUTCDay()+6)%7!==1)th+=DAY;if(th<=S-4*DAY)ao=th}
+     const AM_OVR={'2027-09':'2027-08-12'}; // 15.12: Олег — серпень (CNY і адвент), пачку на вересень розносимо на два тижні
+     if(AM_OVR[key]){best=P(AM_OVR[key])}
+     if(best!==base){const hb=busy.find(t=>P(t.d)<=addWD(base,4)&&P(t.e)>=base);am=best;amNote=AM_OVR[key]?'Чт–ср на два тижні: у серпні в Олега ще концепт CNY і контент адвента. ':`Почато на ${Math.round((base-best)/DAY)} дн. раніше: менше перетину з «${hb?hb.t.slice(0,40):'задачами дропу'}». `}}
+    {const addWD=(x,n)=>{let d=x;while(n>0){d+=DAY;if((new Date(d).getUTCDay()+6)%7<5)n--}return d};let th=addWD(am,5);while((new Date(th).getUTCDay()+6)%7!==1)th+=DAY;if(th<=S-4*DAY)ao=th}
     T('b',b,`Бриф на ${nm}: Core, дропи, SMM, розсилки, реклама — ідеї і референси + арт-дирекшн Джеймса`,'core',['Марія','Настя','SMM','Джеймс'],{'Марія':2,'Настя':2,'SMM':2,'Джеймс':2},'Ідеї і референси готують Настя, Марія і SMM; Джеймс раз на місяць задає арт-дирекшн на рівні брифу; SMM-агенція реалізує. '+fnote+note,['booked']);
     T('c',c,`Копірайтинг на ${nm}: розсилки + тексти реклами`,'core',['Саймон'],{'Саймон':10},'Тексти для всієї місячної пачки реклами (24–32 креативи) і 3 розсилок.',['booked'].concat(c<=b?['seq']:[]));
     T('g',g,`Дизайн розсилок на ${nm}: Netpeak (з майстер-шаблону)`,'core',['Netpeak'],{},'Netpeak дизайнить листи з майстер-шаблону і фото з пачки SMM.',['booked'].concat(g<=c?['seq']:[]));
     T('ga',wkday(g+3*DAY),`Апрув дизайну розсилок на ${nm} і правки для Netpeak`,'core',['Настя','Марія'],{'Настя':1,'Марія':1},'Ми апрувимо і даємо правки; Netpeak вносить до відправки.',['booked']);
     if(m>='2027-04-01')T('z',wkday(S-22*DAY),`Переклад на 繁中: тексти реклами HK/TW і банери сайту на ${nm}`,'loc',['Перекладач'],{'Перекладач':4},'Після копірайтингу Саймона, до адаптації Олегом. Влад завантажує EN і 繁中 разом.',['booked']);
     T('t',at,`ТЗ на місячну пачку реклами Core на ${nm} (24–32 креативи)`,'crea',['Настя'],{'Настя':4},fnote+'По 6–8 на кожен тиждень, з контенту SMM і погоджених фото.',['booked'].concat(at<=c?[]:[]));
-    D.tasks.push({id:'cyc-'+key+'-a',cyc:1,d:ISOd(am),e:ISOd(am+4*DAY),t:`Олег: адаптація контенту під рекламу — пачка на ${nm}`,s:'crea',o:['Олег'],h:{'Олег':30},L:'',n:amNote+'30 год: 4 дні фокус-роботи, 5-й день — запас і операційка. 4:5 + 9:16, Core Black, без знижок і «toy». Рекламні креативи Core — без Medicom.',f:['booked'].concat(am<=at?['seq']:[]),k:'task'});
-    T('o',ao,`Апрув пачки реклами на ${nm}`,'crea',['Настя','Джеймс'],{'Настя':2,'Джеймс':0},'У вівторок — на креативній зустрічі, апрув Джеймса одразу після. Правки — за 1–2 дні, далі Влад завантажує до 1-го числа.',['booked'].concat(ao<=am+4*DAY?['seq']:[]));
+    {const addWD=(x,n)=>{let d=x;while(n>0){d+=DAY;if((new Date(d).getUTCDay()+6)%7<5)n--}return d};D.tasks.push({id:'cyc-'+key+'-a',cyc:1,d:ISOd(am),e:ISOd(addWD(am,4)),t:`Олег: адаптація контенту під рекламу — пачка на ${nm}`,s:'crea',o:['Олег'],h:{'Олег':30},L:'',n:amNote+'30 год: 4 дні фокус-роботи, 5-й день — запас і операційка. 4:5 + 9:16, Core Black, без знижок і «toy». Рекламні креативи Core — без Medicom.',f:['booked'].concat(am<=at?['seq']:[]),k:'task'})}
+    T('o',ao,`Апрув пачки реклами на ${nm}`,'crea',['Настя','Джеймс'],{'Настя':2,'Джеймс':0},'У вівторок — на креативній зустрічі, апрув Джеймса одразу після. Правки — за 1–2 дні, далі Влад завантажує до 1-го числа.',['booked'].concat(ao<=am+6*DAY?['seq']:[]));
     T('u',wkday(S-3*DAY),`Влад: завантажити пачку реклами на ${nm} і розкласти ротацію по тижнях`,'meta',['Влад'],{'Влад':3},'',['booked']);
     {const greyL=new Set(D.launches.filter(l=>l.grey).map(l=>l.id));const wd=x=>(new Date(x).getUTCDay()+6)%7;
      const used=D.tasks.filter(t=>t.s==='email'&&!t.cyc&&!greyL.has(t.L)&&/Ранній доступ|нагадування \(лист\)|^Лист «|^Лист під подію/.test(t.t)).map(t=>P(t.d));
@@ -975,7 +978,8 @@ const OPENQ=[
  ['Бюджет','Поза рекламою не пораховано: SMM-агенція, CRO ($1 600/міс.), перекладач, Levanta (комісія), зразки і сидинг.'],
  ['Levanta','Тариф і комісія креаторам; чи є в Levanta креатори в HK і SG і чи можна їм платити.'],
  ['Команда','Години в задачах — оцінки. Кожному перевірити свій «Мій план».'],
- ['Команда','SMM: тиждень 11.01 — 40 год (шоуріл + пости на лютий), 16.08 і 11.10 — по 35 год. Погодити з агенцією склад команди на ці тижні.'],
+ ['Команда','SMM-агенція: обсяг у договорі — ≈110 год на місяць, піки 140–150 год у лютому, серпні й листопаді (зйомки дропів). Погодити склад команди на пікові місяці (задача 17.12).'],
+ ['Команда','Зустрічі у святкові тижні: креативна 29.12, загальна 24.12 і 31.12 — проводимо чи переносимо?'],
  ['Команда','Час щотижневих зустрічей з урахуванням Гонконгу (+6 год до Києва).'],
  ['Свята','Немає свят Тайваню і Канади (TW — у локалізації, Канада — ринок №3).'],
  ['CMO','Halloween 29.10: дедлайн «доставка до Halloween» ≈22.10 — раніше за сам запуск, тож продати «до Halloween» не вийде. Запуск ~07.10?'],
