@@ -63,7 +63,7 @@ const I18N=(()=>{
   if(lang==='en'){
     document.documentElement.lang='en';document.documentElement.style.visibility='hidden';
     const show=()=>{document.documentElement.style.visibility=''};setTimeout(show,4000);
-    fetch('i18n/en.json?v='+Date.now().toString().slice(0,7),{cache:'no-store'}).then(r=>r.json()).then(d=>{st.dict=d;st.keys=null;st.cache.clear();
+    fetch('i18n/en.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{st.dict=d;st.keys=null;st.cache.clear();
       document.title=tr(document.title);node(document.body);
       new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')node(m.target);else m.addedNodes.forEach(node);if(m.type==='attributes')node(m.target)}}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});
       show()}).catch(show);
