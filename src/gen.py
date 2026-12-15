@@ -947,7 +947,7 @@ def _mv(pred, days=0, start_days=None, note=''):
 LV = 'Перенесено 14.12.2026, щоб вирівняти навантаження.'
 LM = 'Перенесено 15.12.2026: у Марії з операційною роботою (сайт, Shopify, листи, SMM) цей тиждень був понад 36 год.'
 _mv(lambda t: t['t'].startswith('Levanta: креатори під дроп') and t['L'] == 'bas', 7, note=LM)
-_mv(lambda t: t['t'].startswith('Медіаплан дропу') and t['L'] == 'jun', 7, note=LM)
+_mv(lambda t: t['t'] == 'Прес-кіт' and t['L'] == 'bas', -1, note=LM)
 _mv(lambda t: t['t'].startswith('Levanta: креатори під дроп') and t['L'] == 'optB', -7, note=LM)
 for t in tasks:
     if t['t'].startswith('Медіа-лист і BuzzStream') and t['L'] == 'optB':
