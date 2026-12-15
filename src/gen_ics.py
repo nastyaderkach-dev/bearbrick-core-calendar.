@@ -4,7 +4,7 @@ import json, sys, os, datetime as dt
 
 BASE = 'https://nastyaderkach-dev.github.io/bearbrick-core-calendar./'
 SLUG = {'Настя': 'nastya', 'Влад': 'vlad', 'Олег': 'oleh', 'Джеймс': 'james', 'Саймон': 'simon', 'Марія': 'maria', 'Міна': 'mina',
-        'SMM': 'smm', 'Юля': 'yulia', 'Розробник': 'dev', 'Перекладач': 'translator', 'Netpeak': 'netpeak', 'Павло': 'pavlo'}
+        'SMM': 'smm', 'Юля': 'yulia', 'Нора': 'nora', 'Розробник': 'dev', 'Перекладач': 'translator', 'Netpeak': 'netpeak', 'Павло': 'pavlo'}
 FL = {'mt': 'Medicom', 'closure': 'японські свята', 'late': 'запізнення', 'risk': 'ризик', 'conflict': 'конфлікт з фризом', 'est': 'орієнтовно',
       'tbd': 'уточнити', 'decision': 'рішення', 'budget': 'бюджет', 'booked': 'заброньований день', 'cond': 'якщо потрібно', 'freeze': 'код-фриз',
       'cutoff': 'дедлайн доставки'}
