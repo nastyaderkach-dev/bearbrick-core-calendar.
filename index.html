@@ -777,7 +777,7 @@ function vMe(){
   {const sd=$('#subd');if(sd)sd.addEventListener('toggle',()=>{if(!sd.open)try{localStorage.setItem('corecal-subseen','1')}catch(e){}});if(sd)sd.addEventListener('click',e=>{if(e.target.closest('a,[data-cp]'))try{localStorage.setItem('corecal-subseen','1')}catch(x){}})}
   $('#main').querySelectorAll('[data-cp]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.cp).then(()=>{b.textContent='Скопійовано'},()=>{b.textContent=b.dataset.cp}));
   $('#mcw').onclick=e=>{const a=S0+w0*7*DAY;navigator.clipboard.writeText(digest(a,a+6*DAY,me)).then(()=>{e.target.textContent='Скопійовано'},()=>{e.target.textContent='Не вдалося'})};
-  $('#mel').onclick=e=>{const u=PUB+'#me-'+SLUG[me];navigator.clipboard.writeText(u).then(()=>e.target.textContent='Скопійовано',()=>e.target.textContent=u)};
+  $('#mel').onclick=e=>{const u=PUB+(I18N.lang==='en'?'?lang=en':'')+'#me-'+SLUG[me];navigator.clipboard.writeText(u).then(()=>e.target.textContent='Скопійовано',()=>e.target.textContent=u)};
   $('#main').querySelector('.rs').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;state.w=+b.dataset.w;state.p=me;$('#fp').value=me;save();location.hash='week'};
 }
 
