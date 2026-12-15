@@ -47,6 +47,8 @@ const I18N=(()=>{
     let m=core.match(/^([^А-Яа-яЇїІіЄєҐґA-Za-z]+)([\s\S]+)$/);if(m){const r=tc(m[2],depth+1);if(r!=null)return m[1]+r}
     m=core.match(/^([\s\S]+?)([^А-Яа-яЇїІіЄєҐґA-Za-z]+)$/);if(m&&m[2].trim()){const r=tc(m[1],depth+1);if(r!=null)return r+m[2]}
     for(const sep of [' · ',' — ','; ',': ',' | ',', ',' + ',' / ']){if(core.includes(sep)){const ps=core.split(sep);const out=ps.map(p=>CY.test(p)?tc(p.trim(),depth+1):p.trim());if(out.every(x=>x!=null))return out.join(sep);const i=core.indexOf(sep),a=core.slice(0,i).trim(),b=core.slice(i+sep.length).trim();const ra=CY.test(a)?tc(a,depth+1):a,rb=CY.test(b)?tc(b,depth+1):b;if(ra!=null&&rb!=null)return ra+sep+rb}}
+    // sentence by sentence: «First sentence. Rest…»
+    {const i=core.indexOf('. ');if(i>0){const a=core.slice(0,i+1),b2=core.slice(i+2);const ra=tc(a,depth+1),rb=tc(b2,depth+1);if(ra!=null&&rb!=null)return ra+' '+rb}}
     // a title cut short with slice(): use the full title it starts with
     if(core.length>=20){const [k]=key(core.replace(/…$/,''));if(!st.keys)st.keys=Object.keys(st.dict);const f=st.keys.find(x=>x.startsWith(k));if(f){const full=fill(st.dict[f],key(core)[1]);const cut=Math.min(full.length,Math.round(core.length*1.1));return full.slice(0,cut)+(cut<full.length?'…':'')}}
     return null}

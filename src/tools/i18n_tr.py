@@ -46,6 +46,10 @@ class Tr:
                 ra = self.tc(a.strip(), depth + 1) if CY.search(a) else a.strip()
                 rb = self.tc(b.strip(), depth + 1) if CY.search(b) else b.strip()
                 if ra is not None and rb is not None: return ra + sep + rb
+        i = core.find('. ')
+        if i > 0:
+            ra = self.tc(core[:i + 1], depth + 1); rb = self.tc(core[i + 2:], depth + 1)
+            if ra is not None and rb is not None: return ra + ' ' + rb
         return None
     def __call__(self, s):
         if not s or not CY.search(s): return s
