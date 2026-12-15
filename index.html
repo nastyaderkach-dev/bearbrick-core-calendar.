@@ -418,8 +418,20 @@ function vBudget(){
 // ---------- estimates as in IT: ideal hours × rework/QA buffer + weekly operational load ----------
 const EST_F={'Олег':1.5,'Джеймс':1.5,'Саймон':1.5,'SMM':1.5,'Розробник':1.4,'Перекладач':1.4,'Влад':1.25,'Настя':1.25,'Марія':1.25,'Міна':1.25,'Юля':1.25};
 const EST_WHY={'1.5':'дизайн, тексти, контент: 1–2 кола правок після фідбеку','1.4':'розробка і переклад: QA, виправлення, повторна перевірка','1.25':'аналітика, медіабаїнг, управління: перевірки даних, погодження, комунікація навколо задачі'};
-const BAU={'Настя':5,'Марія':3,'Влад':2.5,'SMM':3.5,'Олег':1,'Саймон':1};
-const BAU_WHY={'Настя':'координація команди, пошта і месенджери, відповіді, контроль статусів — ≈1 год на день','Марія':'комунікація з Medicom і командою, дрібні питання по сайту','Влад':'щоденний моніторинг кабінетів Meta і Google — 30 хв на день','SMM':'ком’юніті-менеджмент: коментарі й директ — 30 хв на день (з початку роботи SMM)','Олег':'експорт файлів, дрібні правки, комунікація','Саймон':'дрібні правки текстів, комунікація'};
+// weekly operational load not in tasks: [who, hours/week, from, to (excl.), what]
+const BAU_L=[
+ ['Настя',5,'','','координація команди, пошта і месенджери, відповіді, контроль статусів — ≈1 год на день'],
+ ['Настя',1,'2027-01-04','','SMM ведемо разом з Марією: стратегія, фідбек агенції, погодження — 1 год на тиждень'],
+ ['Марія',5,'','','сайт і Shopify: товари, залишки, замовлення, банери, дрібні правки — ≈1 год на день'],
+ ['Марія',2.5,'','','листи: відповіді клієнтам і партнерам — 30 хв на день'],
+ ['Марія',2,'','','комунікація з Medicom, Netpeak, Юлею, Міною поза задачами календаря'],
+ ['Марія',2.5,'','2027-01-04','директ і коментарі в Instagram — поки SMM-агенція не почала (30 хв на день)'],
+ ['Марія',2.5,'2027-01-04','','SMM ведемо разом з Настею: щоденна координація агенції — перевірка контенту, фідбек, правки (30 хв на день)'],
+ ['Влад',2.5,'','','щоденний моніторинг кабінетів Meta і Google — 30 хв на день'],
+ ['SMM',3.5,'2027-01-04','','ком’юніті-менеджмент: коментарі й директ — 30 хв на день (з початку роботи агенції)'],
+ ['Олег',1,'','','експорт файлів, дрібні правки, комунікація'],
+ ['Саймон',1,'','','дрібні правки текстів, комунікація']];
+const BAU={};for(const [p,v] of BAU_L)BAU[p]=(BAU[p]||0)+v;
 const estFixed=t=>t.k==='ms'||t.k==='hol'||t.f.includes('booked')||/зустріч|\d+(?:[.,]\d+)?\s*год/i.test(t.t);
 function applyEst(){for(const t of D.tasks){if(t.user)continue;if(t.h0){delete t.h0;delete t.hu;t.f=t.f.filter(f=>f!=='hu')}
   if(!t.hb)t.hb=t.h;const fx=estFixed(t);const h={};
@@ -432,7 +444,7 @@ function load(st){ // hours per person per week, spread over weekdays of the spa
     if(!days.length)days.push(a);
     for(const [p,h] of Object.entries(t.h)){if(!L[p])continue;for(const x of days){const w=wi(x);if(w>=0&&w<NW)L[p][w]+=h/days.length}}
   }
-  if(!st){const ws=Math.max(0,wi(P(D.smm_start)));for(const [p,v] of Object.entries(BAU)){if(!L[p])continue;for(let w=p==='SMM'?ws:0;w<NW;w++)L[p][w]+=v}}
+  if(!st){for(const [p,v,a,b] of BAU_L){if(!L[p])continue;const w0=a?Math.max(0,wi(P(a))):0,w1=b?Math.min(NW,wi(P(b))):NW;for(let w=w0;w<w1;w++)L[p][w]+=v}}
   return L}
 
 function kpis(){
@@ -628,7 +640,7 @@ function vRules(){
   <h3 style="font-size:18px;margin:0 0 6px">Як рахуємо години (як в IT)</h3>
   <p class="note" style="margin:0 0 8px">Оцінка задачі = чиста робота × запас на правки і перевірки. Зустрічі, вехи, заброньовані дні і задачі з годинами в назві — без запасу. Мінімум — 0,5 год. До задач додаємо щотижневу операційну роботу, якої немає в задачах. Ліміт — 32 год на тиждень: 80% від 40 год, 20% — на непередбачене (терміновий запит, баг, хвороба колеги). Свої години кожен може виправити в «Статус і коментар» → «Години на цю задачу».</p>
   <div class="tbl" style="margin-bottom:10px"><table><thead><tr><th>Хто</th><th>Запас</th><th>Чому</th></tr></thead><tbody>${Object.entries(EST_WHY).map(([k,w])=>`<tr><td>${Object.keys(EST_F).filter(p=>String(EST_F[p])===k).join(', ')}</td><td>×${k.replace('.',',')}</td><td>${w}</td></tr>`).join('')}<tr><td>Павло, Medicom, Netpeak</td><td>×1</td><td>лише погодження і зовнішні роботи</td></tr></tbody></table></div>
-  <div class="tbl" style="margin-bottom:22px"><table><thead><tr><th>Операційна робота</th><th>Год на тиждень</th><th>Що це</th></tr></thead><tbody>${Object.entries(BAU).map(([p,v])=>`<tr><td>${p}</td><td>${String(v).replace('.',',')}</td><td>${BAU_WHY[p]}</td></tr>`).join('')}</tbody></table></div>
+  <div class="tbl" style="margin-bottom:22px"><table><thead><tr><th>Операційна робота</th><th>Год на тиждень</th><th>Що це</th></tr></thead><tbody>${BAU_L.map(([p,v,a,b,w])=>`<tr><td>${p}</td><td>${String(v).replace('.',',')}</td><td>${w}${a?' · з '+fmt(P(a)):''}${b?' · до '+fmt(P(b)-DAY):''}</td></tr>`).join('')}</tbody></table></div>
   <h3 style="font-size:18px;margin:0 0 6px">Хто що затверджує</h3>
   <div class="tbl" style="margin-bottom:24px"><table class="stack"><thead><tr><th>Що</th><th>Погоджують</th><th>Остаточно</th></tr></thead><tbody>
   ${[['<b>Великі зміни:</b> дата запуску, новий або скасований дроп чи подія, ринки, ціни, зміна місячного бюджету понад 10%, ціль ціни продажу, підрядники (SMM-агенція, Netpeak)','Настя, Марія','<b>Павло</b> — на загальній зустрічі в четвер'],

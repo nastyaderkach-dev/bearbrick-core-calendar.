@@ -945,6 +945,17 @@ def _mv(pred, days=0, start_days=None, note=''):
             if note:
                 t['n'] = (t['n'] + ' ' if t['n'] else '') + note
 LV = 'Перенесено 14.12.2026, щоб вирівняти навантаження.'
+LM = 'Перенесено 15.12.2026: у Марії з операційною роботою (сайт, Shopify, листи, SMM) цей тиждень був понад 36 год.'
+_mv(lambda t: t['t'].startswith('Levanta: креатори під дроп') and t['L'] == 'bas', 7, note=LM)
+_mv(lambda t: t['t'].startswith('Медіаплан дропу') and t['L'] == 'jun', 7, note=LM)
+_mv(lambda t: t['t'].startswith('Levanta: креатори під дроп') and t['L'] == 'optB', -7, note=LM)
+for t in tasks:
+    if t['t'].startswith('Медіа-лист і BuzzStream') and t['L'] == 'optB':
+        t['d'], t['e'] = '2027-10-11', '2027-10-18'; t['n'] = (t['n'] + ' ' if t['n'] else '') + LM
+_mv(lambda t: t['t'].startswith('Чекаут дропу') and t['L'] == 'bas', -3, note=LM)
+_mv(lambda t: t['t'].startswith('Контент-план email на наступний місяць') and t['d'] == '2027-03-22', -3, note=LM)
+_mv(lambda t: t['t'].startswith('QA реклами адвента') and t['d'] == '2027-11-15', -3, note=LM)
+_mv(lambda t: t['t'].startswith('Рекламний бюджет і цілі на 2028: проєкт'), 6, note=LM)
 # PM check 14.12.2026: approvals that the removed weekly cycle used to give
 add('2026-12-22', 'Апрув креативів Core для таргетингу (адаптовані 15–17.12) — на креативній зустрічі', 'crea', ['Настя', 'Джеймс'], {'Настя': 1, 'Джеймс': 0}, f=['weekly'],
     n='Останній щотижневий цикл: того ж дня Влад запускає ці креативи.')
@@ -954,7 +965,7 @@ add('2026-12-17', 'SMM-агенція: обсяг і договір — пого
     ['Настя', 'Марія', 'Павло'], {'Настя': 1.5, 'Марія': 0.5, 'Павло': 0.5}, f=['decision'],
     n='За календарем з оцінкою як в IT: січень ≈125, лютий ≈145, березень ≈120, квітень ≈95, травень ≈65, червень ≈55, липень ≈75, серпень ≈150, вересень ≈125, жовтень ≈110, листопад ≈140, грудень ≈100 год (з 30 хв на день на коментарі й директ). У договорі — склад команди на пікові місяці (зйомки дропів) і ціна за додаткові години. Старт — 04.01.2027.')
 
-_mv(lambda t: t['t'].startswith('Шоуріл Core: бриф'), 14, note=LV)
+_mv(lambda t: t['t'].startswith('Шоуріл Core: бриф'), 7, note=LV)
 _mv(lambda t: t['t'].startswith('Ідеї і референси кампанії дропу') and t['L'] == 'bas', 14, note=LV)
 _mv(lambda t: t['t'].startswith('Levanta: старт'), 7, note=LV)
 _mv(lambda t: t['t'].startswith('Медіаплан дропу') and t['L'] == 'bas', 4, note=LV)
