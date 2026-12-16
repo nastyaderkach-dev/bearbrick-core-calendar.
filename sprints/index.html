@@ -312,7 +312,7 @@ function lookAhead(i){
   return h;
 }
 function roadmap(){
-  const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));const SYM={brief:'B',pkg:'M',ready:'Г',teaser:'Т',page:'R',launch:'★',after:'П'};
+  const NS=spOf(Math.max(P(D.end),...D.tasks.map(t=>P(t.e))))+1,cur=Math.max(0,spOf(TODAY));const SYM={brief:'B',pkg:'M',ready:'Г',teaser:'Т',page:'R',launch:'★',after:'П'};
   let h=`<details class="ppl"><summary>Дорожня карта дропів</summary><p class="note">B бриф · M Medicom · Г готово · Т тизер · R реєстрація · ★ продаж · П підсумки</p><div style="overflow-x:auto"><table class="rm" style="white-space:nowrap"><thead><tr><th>Дроп</th>`;
   for(let i=0;i<NS;i++)h+=`<th style="text-align:center;${i===cur?'color:var(--red)':''}">${fmt(spA(i))}</th>`;
   h+='</tr></thead><tbody>';
@@ -360,7 +360,9 @@ function kcard(c,L0){const t=c.t,dn=done(t),lt=!dn&&P(t.e)<TODAY,now=!dn&&!lt&&P
     <div class="ks">${esc(c.step)}</div><div class="km">${t.e!==t.d?fmt(P(t.d))+'–':''}${fmt(P(t.e))} · ${esc(t.o.filter(o=>o!=='Medicom').join(', ')||'Medicom')}${dn?' · ✓':lt?' · прострочено':now?' · зараз':''}</div></div>`}
 // action group of any task — for the task list of the sprint
 function actOf(t){
-  if(t.f.includes('launch')||t.f.includes('decision'))return 'Запуски і рішення';
+  if(t.f.includes('launch')||t.f.includes('decision')||/^ЗАПУСК/.test(t.t))return 'Запуски і рішення';
+  if(/[Зз]йомк|[Шш]от-лист|[Пп]ост-продакшн|контенту 24 вікон/.test(t.t))return 'Креативи і контент';
+  if(/^(Початковий бриф|Бриф: ринки|Цілі дропу|Ідеї і референси кампанії|Концепція адвента|План контенту|Внутрішнє погодження)/.test(t.t))return 'Бриф і планування дропів';
   const m={email:'Листи',site:'Сторінки і сайт',cro:'Сторінки і сайт',seo:'Сторінки і сайт',loc:'Сторінки і сайт',meta:'Реклама',gads:'Реклама',bud:'Реклама',crea:'Креативи і контент',smm:'Креативи і контент',core:'Креативи і контент',mt:'Medicom і продукт',prod:'Medicom і продукт',pr:'PR і медіа',rep:'Звіти'}[t.s];
   if(m)return m;
   if(/Лист для медіа|[Мм]едіа|[Пп]рес/.test(t.t))return 'PR і медіа';
@@ -369,7 +371,7 @@ function actOf(t){
   if(/[Рр]еклам|[Кк]реатив/.test(t.t))return 'Реклама';
   return 'Інше';
 }
-const ACT_ORDER=['Запуски і рішення','Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Звіти','Інше'];
+const ACT_ORDER=['Бриф і планування дропів','Запуски і рішення','Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Звіти','Інше'];
 
 // ---------- «Мої задачі»: one person, one sprint, by week — the default view for the team ----------
 function renderMe(cur){
@@ -418,14 +420,14 @@ function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)==
   return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
 const evName=(L0,e)=>({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what]+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
 // 16.12.2026: «За напрямами» — one direction (листи, сторінки, реклама…) across all sprints
-const DIRS=['Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Запуски і рішення','Звіти'];
+const DIRS=['Бриф і планування дропів','Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Запуски і рішення','Звіти','Інше'];
 function renderDir(NS,cur,modeRow,whoRow,sel){
   const M=document.getElementById('main');
   const dir=DIRS.includes(S.dir)?S.dir:'Листи';
   const all=D.tasks.filter(t=>t.k!=='hol'&&actOf(t)===dir&&(!sel||t.o.includes(sel)));
   const cnt=d=>D.tasks.filter(t=>t.k!=='hol'&&actOf(t)===d&&!t.f.includes('weekly')&&spOf(P(t.e))>=cur&&(!sel||t.o.includes(sel))).length;
   let h=`<div class="ctl">${modeRow}
-    <div class="row"><span class="lb">Напрям</span><div class="chips2">${DIRS.map(d=>`<button type="button" data-d="${esc(d)}" aria-pressed="${d===dir}">${esc(d)} <small>${cnt(d)}</small></button>`).join('')}</div></div>
+    <div class="row"><span class="lb">Напрям</span><div class="chips2">${DIRS.filter(d=>d!=='Інше'||D.tasks.some(t=>t.k!=='hol'&&actOf(t)==='Інше')).map(d=>`<button type="button" data-d="${esc(d)}" aria-pressed="${d===dir}">${esc(d)} <small>${cnt(d)}</small></button>`).join('')}</div></div>
     ${whoRow}</div>`;
   const from=S.past?0:cur;
   h+=`<h2 style="margin:12px 0 2px">${esc(dir)}${sel?' · '+esc(sel):''}</h2><p class="note">По спринтах, від ${S.past?'першого':'поточного'}. <a href="#" id="past">${S.past?'Сховати минулі':'Показати й минулі'}</a></p>`;
@@ -444,7 +446,7 @@ function renderDir(NS,cur,modeRow,whoRow,sel){
 
 function render(){
   GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);S.L='';
-  const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
+  const NS=spOf(Math.max(P(D.end),...D.tasks.map(t=>P(t.e))))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
   const i=S.sp,a=spA(i),b=spB(i),w2=a+7*DAY;
   const M=document.getElementById('main');
