@@ -124,6 +124,8 @@ details.per{border-top:1px solid var(--line)}details.per>summary{cursor:pointer;
 .sc.cur{border-color:var(--red)}.sc.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .seg{display:inline-flex;border:1px solid var(--ink)}.seg button{border:0;background:var(--bg);padding:5px 14px;cursor:pointer;font-size:14px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .chips2{display:flex;gap:4px;flex-wrap:wrap}@media(max-width:640px){.chips2{flex-wrap:nowrap;overflow-x:auto;flex:1}.ctl .lb{min-width:0}}.chips2 button{border:1px solid var(--line);background:var(--bg);padding:4px 10px;cursor:pointer;font-size:13px}.chips2 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips2 small{color:var(--mut);font-size:11px}.chips2 button[aria-pressed=true] small{color:inherit;opacity:.7}
+.dsp{margin-top:18px}.dsp h3{font-size:16px;border-bottom:1px solid var(--ink);padding-bottom:5px}.dsp h3 a{color:inherit}
 .rules{margin:0;padding-left:18px;font-size:14px}
 .sp span{min-height:0!important}
 @media(max-width:640px){.tb .mm{display:none}.tb.lanes thead{display:none}.tb .nx{width:auto}}
@@ -144,9 +146,9 @@ const COL={drop:'#e4002b',mt:'#b00020',crea:'#7a4dd8',meta:'#1d6fe0',gads:'#0f9d
 const SPRINT0=P('2026-12-14'),LEN=14;            // two-week sprints, Monday to Sunday, from 14.12.2026
 const LEAD=3;                                      // reminder «start in 3 working days»
 const DROP_ALIAS={val:/Валентин/,jun:/Літн(ій|ього|ім) кол[іо]р/,cny:/CNY 2028/,optB:/Перевипуск/,adv:/[Аа]двент/};
-let D,ST={},CM={},S={sp:null,p:'',pp:'',L:'',all:false,m:'me',v:'tasks'},TODAY;
-try{const f=JSON.parse(localStorage.getItem('corecal-sprint')||'{}');Object.assign(S,{v:f.v==='people'?'people':'tasks',p:f.p||'',pp:f.pp||'',L:f.L||'',all:!!f.all,m:f.m==='plan'?'plan':'me'})}catch(e){}
-const save=()=>{try{localStorage.setItem('corecal-sprint',JSON.stringify({v:S.v,p:S.p,pp:S.pp,L:S.L,all:S.all,m:S.m}))}catch(e){}};
+let D,ST={},CM={},S={sp:null,p:'',pp:'',L:'',all:false,m:'me',v:'tasks',mode:'sprint',dir:'Листи',past:false},TODAY;
+try{const f=JSON.parse(localStorage.getItem('corecal-sprint')||'{}');Object.assign(S,{mode:f.mode==='dir'?'dir':'sprint',dir:f.dir||'Листи',v:f.v==='people'?'people':'tasks',p:f.p||'',pp:f.pp||'',L:f.L||'',all:!!f.all,m:f.m==='plan'?'plan':'me'})}catch(e){}
+const save=()=>{try{localStorage.setItem('corecal-sprint',JSON.stringify({mode:S.mode,dir:S.dir,v:S.v,p:S.p,pp:S.pp,L:S.L,all:S.all,m:S.m}))}catch(e){}};
 
 // ---------- task kinds (the same rules as the e-mail reminders in apps-script/Reminders.gs) ----------
 const kind=t=>t.f.includes('send')?'send':t.f.includes('page')?'page':t.f.includes('launch')?'launch':(t.f.includes('mt')||t.f.includes('mtok'))?'mt':(t.f.includes('mailprep')||t.f.includes('pageprep'))?'prep':(t.f.includes('dl')||t.f.includes('decision')||t.f.includes('cutoff')||t.k==='ms')?'dl':'task';
@@ -415,6 +417,31 @@ function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)==
   const extra=L0.what==='запуск'?[]:[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)]];
   return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
 const evName=(L0,e)=>({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what]+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
+// 16.12.2026: «За напрямами» — one direction (листи, сторінки, реклама…) across all sprints
+const DIRS=['Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Запуски і рішення','Звіти'];
+function renderDir(NS,cur,modeRow,whoRow,sel){
+  const M=document.getElementById('main');
+  const dir=DIRS.includes(S.dir)?S.dir:'Листи';
+  const all=D.tasks.filter(t=>t.k!=='hol'&&actOf(t)===dir&&(!sel||t.o.includes(sel)));
+  const cnt=d=>D.tasks.filter(t=>t.k!=='hol'&&actOf(t)===d&&!t.f.includes('weekly')&&spOf(P(t.e))>=cur&&(!sel||t.o.includes(sel))).length;
+  let h=`<div class="ctl">${modeRow}
+    <div class="row"><span class="lb">Напрям</span><div class="chips2">${DIRS.map(d=>`<button type="button" data-d="${esc(d)}" aria-pressed="${d===dir}">${esc(d)} <small>${cnt(d)}</small></button>`).join('')}</div></div>
+    ${whoRow}</div>`;
+  const from=S.past?0:cur;
+  h+=`<h2 style="margin:12px 0 2px">${esc(dir)}${sel?' · '+esc(sel):''}</h2><p class="note">По спринтах, від ${S.past?'першого':'поточного'}. <a href="#" id="past">${S.past?'Сховати минулі':'Показати й минулі'}</a></p>`;
+  for(let k=from;k<NS;k++){const a=spA(k),b=spB(k);const ts=all.filter(t=>P(t.e)>=a&&P(t.e)<=b);if(!ts.length)continue;
+    const one=ts.filter(t=>!t.f.includes('weekly')).sort((x,y)=>P(x.e)-P(y.e)),wk=ts.length-one.length;
+    h+=`<section class="dsp"><h3><a href="#s${k+1}" data-go="${k}">Спринт ${k+1}</a> · ${fmt(a)}–${fmt(b)}${k===cur?' · <span style="color:var(--red)">поточний</span>':''}<span class="note" style="margin-left:8px">${esc(spName(k).main)}</span></h3>
+      <table class="tb"><tbody>${one.map(t=>{const dn=done(t),lt=!dn&&P(t.e)<TODAY;return `<tr class="${dn?'dn':''}"><td class="dd">${t.e!==t.d?'до ':''}${fmt(P(t.e))}</td><td>${dropOf(t)?`<span class="dl">${esc(LN(dropOf(t)))}</span> `:''}${esc(t.t)}</td><td class="mm">${esc(t.o.filter(o=>o!=='Medicom').join(', ')||'Medicom')}</td><td class="st">${dn?'<span class="ok">✓</span>':lt?'<b class="bad">прострочено</b>':''}</td></tr>`}).join('')}
+      ${wk?`<tr><td></td><td colspan="3" class="mm">+ щотижневе: ${wk}</td></tr>`:''}</tbody></table></section>`}
+  M.innerHTML=h;
+  M.querySelectorAll('.seg button[data-m]').forEach(x=>x.onclick=()=>{S.mode=x.dataset.m;save();render()});
+  M.querySelectorAll('.chips2 button[data-d]').forEach(x=>x.onclick=()=>{S.dir=x.dataset.d;save();render()});
+  M.querySelectorAll('.chips2 button[data-p]').forEach(x=>x.onclick=()=>{S.p=x.dataset.p;save();history.replaceState(null,'',(S.p?'?who='+encodeURIComponent(S.p):location.pathname)+location.hash);render()});
+  M.querySelector('#past').onclick=e=>{e.preventDefault();S.past=!S.past;render()};
+  M.querySelectorAll('a[data-go]').forEach(x=>x.onclick=e=>{e.preventDefault();S.sp=+x.dataset.go;S.mode='sprint';save();history.replaceState(null,'',(S.p?'?who='+encodeURIComponent(S.p):location.pathname)+'#s'+(S.sp+1));render();scrollTo(0,0)});
+}
+
 function render(){
   GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);S.L='';
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
@@ -428,7 +455,10 @@ function render(){
   for(let k=0;k<NS;k++){const m=new Date(spA(k)).toLocaleDateString('uk-UA',{month:'short',timeZone:'UTC'}).replace('.','');const nm=m!==mo;mo=m;
     strip+=`${nm?`<span class="mo">${m}</span>`:''}<button type="button" class="sc${k===i?' on':''}${k===cur?' cur':''}" data-sp="${k}" title="Спринт ${k+1} · ${fmt(spA(k))}–${fmt(spB(k))} · ${esc(spName(k).main)}">${k+1}${launchIn(k)?'<i>★</i>':''}</button>`}
   const pplAll=D.people.filter(p=>p!=='Medicom');
-  let h=`<div class="ctl">
+  const modeRow=`<div class="row"><span class="lb">Вигляд</span><div class="seg"><button type="button" data-m="sprint" aria-pressed="${S.mode!=='dir'}">Двотижневі спринти</button><button type="button" data-m="dir" aria-pressed="${S.mode==='dir'}">За напрямами</button></div></div>`;
+  const whoRow=`<div class="row"><span class="lb">Хто</span><div class="chips2"><button type="button" data-p="" aria-pressed="${!sel0}">Усі</button>${pplAll.map(p=>`<button type="button" data-p="${esc(p)}" aria-pressed="${p===sel0}">${esc(p)}</button>`).join('')}</div></div>`;
+  if(S.mode==='dir'){renderDir(NS,cur,modeRow,whoRow,sel0);return}
+  let h=`<div class="ctl">${modeRow}
     <div class="row"><span class="lb">Спринт</span><div class="strip2">${strip}</div></div>
     <div class="row"><span class="lb">Показати</span><div class="seg"><button type="button" data-v="tasks" aria-pressed="${S.v!=='people'}">Задачі</button><button type="button" data-v="people" aria-pressed="${S.v==='people'}">Люди</button></div></div>
     <div class="row"><span class="lb">Хто</span><div class="chips2"><button type="button" data-p="" aria-pressed="${!sel0}">Усі</button>${pplAll.map(p=>`<button type="button" data-p="${esc(p)}" aria-pressed="${p===sel0}">${esc(p)}</button>`).join('')}</div></div>
@@ -474,8 +504,9 @@ function render(){
   const url=()=>history.replaceState(null,'',(S.p?'?who='+encodeURIComponent(S.p):location.pathname)+'#s'+(S.sp+1));
   const go=n=>{S.sp=Math.max(0,Math.min(NS-1,n));url();render()};
   M.querySelectorAll('.sc').forEach(x=>x.onclick=()=>go(+x.dataset.sp));
-  M.querySelectorAll('.seg button').forEach(x=>x.onclick=()=>{S.v=x.dataset.v;save();render()});
-  M.querySelectorAll('.chips2 button').forEach(x=>x.onclick=()=>{S.p=x.dataset.p;save();url();render()});
+  M.querySelectorAll('.seg button[data-v]').forEach(x=>x.onclick=()=>{S.v=x.dataset.v;save();render()});
+  M.querySelectorAll('.seg button[data-m]').forEach(x=>x.onclick=()=>{S.mode=x.dataset.m;save();render()});
+  M.querySelectorAll('.chips2 button[data-p]').forEach(x=>x.onclick=()=>{S.p=x.dataset.p;save();url();render()});
   {const fn=M.querySelector('#fnow');if(fn)fn.onclick=()=>go(cur)}
   {const on=M.querySelector('.sc.on'),st=M.querySelector('.strip2');if(on&&st)st.scrollLeft=on.offsetLeft-st.offsetLeft-st.clientWidth/2}
 }
