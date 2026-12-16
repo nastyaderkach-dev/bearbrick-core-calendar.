@@ -160,7 +160,7 @@ function gateOf(t){
 }
 const HOL=[P('2026-12-21'),P('2027-01-03')];
 const spLabel=i=>{const gs=gatesIn(i).filter(g=>g.g!=='decision');if(gs.length){const g=gs[0];return GATE_NAME[g.g]+(g.t.L?' · '+LN(g.t.L):'')}
-  const a=spA(i),b=spB(i);if(a<=HOL[1]&&b>=HOL[0])return 'Святковий спринт';
+  const a=spA(i),b=spB(i);if(a<=HOL[1]&&b>=HOL[0])return 'Свята: сайт без змін';
   const nx=nextGate(i);return nx?'Підготовка: '+GATE_NAME[nx.g]+(nx.t.L?' · '+LN(nx.t.L):''):'Підтримка'};
 let GATES=[];
 const gatesIn=i=>GATES.filter(g=>spOf(P(g.t.e))===i&&(!S.L||g.t.L===S.L)).sort((x,y)=>GATE_ORDER.indexOf(x.g)-GATE_ORDER.indexOf(y.g)||P(x.t.e)-P(y.t.e));
@@ -176,7 +176,7 @@ function render(){
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
   const T=D.tasks.filter(inScope);
-  let h=`<p class="note">Спринт — 2 тижні (пн–нд). Його ціль — «ворота» дропу, які на нього припадають: пакет у Medicom → сторінка і листи готові → тизер → reveal → лонч → після лонча, а також великі рішення з Павлом. Планування — у вівторок на креативній зустрічі, рев’ю — у четвер другого тижня на загальній зустрічі. Галочки і фактичні дати ставимо в <a href="../#launches">календарі</a>.</p><div class="strip" role="tablist">`;
+  let h=`<p class="note">Спринт — 2 тижні (пн–нд). Його ціль — контрольні точки дропу, які на нього припадають: пакет у Medicom → сторінка і листи готові → тизер → reveal → лонч → після лонча, а також великі рішення з Павлом. Планування — у вівторок на креативній зустрічі, рев’ю — у четвер другого тижня на загальній зустрічі. Галочки і фактичні дати ставимо в <a href="../#launches">календарі</a>.</p><div class="strip" role="tablist">`;
   for(let i=0;i<NS;i++){const a=spA(i),b=spB(i);const gs=gatesIn(i);const drops=new Set(gs.filter(g=>g.t.L&&g.g!=='after').map(g=>g.t.L));
     const od=T.filter(t=>spOf(P(t.e))===i&&!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;
     h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}" title="${esc(spLabel(i))}"><b>${fmt(a)}–${fmt(b)}</b><span>${esc(spLabel(i))}</span><i>${gs.filter(g=>g.g==='launch').length?'★ ':''}${drops.size>1?'<span class="od">⚠ '+drops.size+' дропи</span> ':''}${od?`<span class="od">! ${od}</span>`:''}&nbsp;</i></button>`}
@@ -199,19 +199,19 @@ function render(){
   const nx=nextGate(i);
   h+=`<div class="head"><h2>${esc(spLabel(i))}</h2><span class="bar"><i style="width:${all.length?Math.round(dn/all.length*100):0}%"></i></span><span class="note" style="margin:0">${fmt(a)}–${fmtY(b)} · спринт ${i+1} · виконано ${dn} з ${all.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
    <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч) · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)</p>`;
-  if(gDrops.size>1)h+=`<div class="warn"><b>У спринті ворота ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
-  if(a<=HOL[1]&&b>=HOL[0])h+=`<div class="warn"><b>Святковий спринт:</b> 21.12–03.01 без змін на сайті і нових креативів, працюють переможці. Плануємо лише те, що не можна посунути.</div>`;
+  if(gDrops.size>1)h+=`<div class="warn"><b>У спринті контрольні точки ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
+  if(a<=HOL[1]&&b>=HOL[0])h+=`<div class="warn"><b>Частина спринту — свята (21.12–03.01).</b> У ці дні сайт не змінюємо, нових креативів не робимо, реклама крутить найкращі з уже запущених. Плануємо лише те, що не можна посунути.</div>`;
   // goal with DoD
-  h+=`<h3 style="margin:16px 0 6px;font-size:18px">Ціль спринту — ворота</h3>`;
+  h+=`<h3 style="margin:16px 0 6px;font-size:18px">Ціль спринту — контрольні точки</h3>`;
   if(gs.length){h+='<div class="grid" style="margin-top:4px">'+gs.map(g=>{const t=g.t;const dn=done(t);const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
       const lead=t.L?D.tasks.filter(x=>dropOf(x)===t.L&&P(x.e)<=P(t.e)&&P(x.e)>prev&&x.id!==t.id&&x.k!=='hol'):[];const ld=lead.filter(done).length;
       return `<div class="col" style="border:1px solid var(--line);padding:10px 12px"><h3 style="border:0;padding:0;margin:0 0 4px">${esc(GATE_NAME[g.g])}${t.L?' · '+esc(LN(t.L)):''} — ${fmt(P(t.e))}${dn?' <span class="tag ok">✓</span>':''}${t.fact?` <span class="tag s">факт ${fmt(P(t.fact))}</span>`:''}</h3>
         <div class="m" style="color:var(--mut);font-size:13px">${esc(t.t)}</div>
         <p style="margin:8px 0 2px;font-size:13px"><b>Готово, коли:</b></p><ul style="margin:0;padding-left:18px;font-size:13.5px">${(DOD[g.g]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
-        ${lead.length?`<p style="margin:8px 0 0;font-size:13px">Задачі до цих воріт: <b>${ld} з ${lead.length}</b> виконано${lead.some(x=>!done(x)&&P(x.e)<TODAY)?` · <b style="color:var(--red)">є прострочені</b>`:''}</p>`:''}</div>`}).join('')+'</div>'}
-  else h+=`<p class="goal">${nx?`Воріт у цьому спринті немає. Найближчі — <b>${esc(GATE_NAME[nx.g])}${nx.t.L?' · '+esc(LN(nx.t.L)):''} ${fmtY(P(nx.t.e))}</b>: у цьому спринті готуємось до них (блок «Почати в цьому спринті»).`:'Воріт немає — лише підтримка.'}</p>`;
+        ${lead.length?`<p style="margin:8px 0 0;font-size:13px">Задачі до цієї точки: <b>${ld} з ${lead.length}</b> виконано${lead.some(x=>!done(x)&&P(x.e)<TODAY)?` · <b style="color:var(--red)">є прострочені</b>`:''}</p>`:''}</div>`}).join('')+'</div>'}
+  else h+=`<p class="goal">${nx?`Контрольних точок у цьому спринті немає. Найближча — <b>${esc(GATE_NAME[nx.g])}${nx.t.L?' · '+esc(LN(nx.t.L)):''} ${fmtY(P(nx.t.e))}</b>: у цьому спринті готуємось до них (блок «Почати в цьому спринті»).`:'Контрольних точок немає — лише підтримка.'}</p>`;
   h+=`<div class="grid">
-   <div class="col"><h3>Робота до воріт <span class="cnt">${toGate.length}</span></h3>${list(toGate,'Немає.')}</div>
+   <div class="col"><h3>Робота до контрольних точок <span class="cnt">${toGate.length}</span></h3>${list(toGate,'Немає.')}</div>
    <div class="col"><h3>Почати в цьому спринті <span class="cnt">${early.length}</span></h3><p class="note" style="margin:6px 0 0">Стартують зараз, а дедлайн — у наступних спринтах.</p>${list(early,'Нічого не треба починати заздалегідь.')}</div>
    ${carried.length?`<div class="col"><h3 style="color:var(--red)">Перенесено з минулих спринтів <span class="cnt">${carried.length}</span></h3><p class="note" style="margin:6px 0 0">Дедлайн минув, галочки немає. Закрити або перепланувати на плануванні.</p>${list(carried,'')}</div>`:''}
   </div>`;
@@ -229,10 +229,10 @@ function render(){
    <table class="rm"><thead><tr><th>Коли</th><th>Кому</th><th>Що</th><th>Задача</th></tr></thead><tbody>${R.slice(0,300).map(r=>`<tr><td>${fmt(r.ms)}</td><td>${esc(r.who.join(', '))}</td><td>${esc(r.what)}</td><td>${esc(r.t.t.slice(0,110))}${dropOf(r.t)?' · '+esc(LN(dropOf(r.t))):''}</td></tr>`).join('')}</tbody></table></details>`;
   h+=`<section id="rules" style="margin-top:30px;border-top:3px solid var(--ink);padding-top:12px"><h2 style="font-size:22px">Правила спринтів</h2>
    <ul>
-    <li><b>Ціль — ворота.</b> Спринт називається воротами, які на нього припадають. Якщо воріт немає, спринт готує найближчі.</li>
-    <li><b>Робота до воріт</b> — задачі, що ведуть до воріт спринту, і всі дедлайни, листи, сторінки й погодження Medicom цього спринту. Рутина — окремо, у «Підтримці».</li>
-    <li><b>Готово, коли</b> — під кожними воротами є критерії. Ворота закриті, коли критерії виконані і стоїть галочка.</li>
-    <li><b>Планування</b> (вт, 1-й тиждень): перевіряємо ціль, навантаження і «Почати в цьому спринті». <b>Рев’ю</b> (чт, 2-й тиждень, з Павлом): що закрито, що переносимо. Дату воріт без Павла не рухаємо.</li>
+    <li><b>Ціль — контрольні точки.</b> Контрольна точка — дата, до якої дроп має пройти етап: пакет у Medicom, сторінка і листи готові, тизер, reveal, лонч, після лонча, а також великі рішення з Павлом. Спринт називається контрольною точкою, яка на нього припадає. Якщо її немає, спринт готує найближчу.</li>
+    <li><b>Робота до контрольних точок</b> — задачі, що ведуть до контрольних точок спринту, і всі дедлайни, листи, сторінки й погодження Medicom цього спринту. Рутина — окремо, у «Підтримці».</li>
+    <li><b>Готово, коли</b> — під кожною контрольною точкою є критерії. Точка пройдена, коли критерії виконані і стоїть галочка.</li>
+    <li><b>Планування</b> (вт, 1-й тиждень): перевіряємо ціль, навантаження і «Почати в цьому спринті». <b>Рев’ю</b> (чт, 2-й тиждень, з Павлом): що закрито, що переносимо. Дату контрольної точки без Павла не рухаємо.</li>
     <li><b>Перенесене</b> — незакриті задачі з минулих спринтів показуються в поточному червоним, поки їх не закриють або не перепланують.</li>
    </ul>
    <h2 style="font-size:22px;margin-top:18px">Як працюють нагадування</h2>
