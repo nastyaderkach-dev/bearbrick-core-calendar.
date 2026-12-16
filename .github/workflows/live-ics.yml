@@ -1,0 +1,29 @@
+name: Google Calendar feeds — team tasks and statuses
+# Every hour: add the tasks the team created on the site and the «done» ticks to the ics feeds.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['ics_src/**', 'src/gen_ics.py', 'src/tools/live_ics.py']
+permissions:
+  contents: write
+concurrency:
+  group: live-ics
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild feeds
+        run: python3 src/tools/live_ics.py
+      - name: Commit if something changed (ignoring the timestamp line)
+        run: |
+          if git diff --quiet -I '^DTSTAMP:' -- ics; then git checkout -- ics; echo "no changes"; exit 0; fi
+          git config user.name "nastyaderkach-dev"
+          git config user.email "nastyaderkach-dev@users.noreply.github.com"
+          git add ics
+          git commit -m "Google Календар: задачі команди і статуси"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || true
+          git push

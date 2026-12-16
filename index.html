@@ -134,7 +134,7 @@ const I18N=(()=>{
 <nav class="bar" aria-label="Вигляди і фільтри">
   
   <div class="tabs" id="tabs">
-    <a href="#ov">Огляд</a><a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#launches">Запуски</a><button type="button" id="tmore" aria-expanded="false" aria-controls="tsec">Ще ▾</button><span id="tsec" hidden><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a></span>
+    <a href="#ov">Огляд</a><a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#launches">Запуски</a><button type="button" id="tmore" aria-expanded="false" aria-controls="tsec">Ще ▾</button><span id="tsec" hidden><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a><a href="#log">Історія дій</a></span>
   </div>
   <div class="flt">
     <select id="fp" aria-label="Людина"><option value="">Усі люди</option></select>
@@ -225,6 +225,9 @@ td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ph .sm{font-weight:400;font-size:13px;color:var(--mut)}
 .ph .od{color:var(--red);font-weight:700}
 @media(max-width:640px){.pass{grid-template-columns:1fr}.pass>div:nth-child(odd){padding-bottom:0;border-bottom:0}}
+.lg{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:2px 10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.4}
+.lgt{font-weight:700;color:var(--mut)}
+.lg .tm{color:var(--mut);font-size:13px;margin-top:2px}
 .mails td.snd{color:#a35200;font-weight:700}
 .mails tr.snd td{background:color-mix(in srgb,#e07a00 9%,var(--bg))}
 .mails tr.lch td{font-weight:800}
@@ -621,10 +624,13 @@ function mailsOne(L){
    T.map(t=>{const snd=t.f.includes('send'),lch=t.f.includes('launch');const off=Math.round((P(t.e)-P(L.t0))/DAY);
     return `<tr class="${snd?'snd':''}${lch?' lch':''}"><td class="d${snd?' snd':''}" data-l="Дата">${snd?'✉ ':''}${t.e!==t.d&&!snd?'до ':''}${fmt(P(t.e))}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Що"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td></tr>`}).join('')+'</tbody></table></div>';
 }
+const DROP_ALIAS={val:/Валентин/,jun:/Літн(ій|ього|ім) кол[іо]р/,cny:/CNY 2028/,optB:/Перевипуск/,adv:/[Аа]двент/};
+const dropRE=L=>DROP_ALIAS[L.id]||new RegExp(L.short.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+const dropTasks=L=>{const re=dropRE(L);return D.tasks.filter(t=>t.L===L.id||(!t.L&&t.k!=='hol'&&re.test(t.t)))};
 function passport(L){
   const pp=L.pass;const ov=(window.__OVER||[]).filter(o=>o.L===L.id);
   const ads=ov.reduce((a,o)=>a+o.v*(Math.round((o.b-o.a)/DAY)+1),0);
-  const T=D.tasks.filter(t=>t.L===L.id&&visible(t));const today=P(D.today);
+  const T=dropTasks(L).filter(visible);const today=P(D.today);
   const dn=T.filter(t=>isDone(t.id)).length,od=T.filter(t=>!isDone(t.id)&&P(t.e)<today&&t.k!=='freeze').length;
   const nx=T.filter(t=>!isDone(t.id)&&P(t.e)>=today&&t.k!=='freeze').sort((a,b)=>P(a.e)-P(b.e))[0];
   const days=Math.round((P(L.t0)-today)/DAY);
@@ -648,8 +654,8 @@ function phaseOf(t,L){const t0=P(L.t0),d=P(t.d);
   if(t.s==='pr')return 'pr';
   return 'prep';}
 function phases(L){
-  const T=D.tasks.filter(t=>t.L===L.id&&visible(t)&&t.k!=='freeze').sort((a,b)=>P(a.e)-P(b.e)||P(a.d)-P(b.d));const today=P(D.today);
-  let h=`<h3 style="margin:18px 0 4px">Етапи і чек-листи</h3><p class="note">Галочка біля задачі — «виконано», вона ж рахується у відсотку етапу. Етап розгорнутий, якщо в ньому є прострочене або дедлайн у найближчі 3 тижні.</p>`;
+  const T=dropTasks(L).filter(visible).sort((a,b)=>P(a.e)-P(b.e)||P(a.d)-P(b.d));const today=P(D.today);
+  let h=`<h3 style="margin:18px 0 4px">Етапи і чек-листи</h3><p class="note">Галочка біля задачі — «виконано», вона ж рахується у відсотку етапу. Етап розгорнутий, якщо в ньому є прострочене або дедлайн у найближчі 3 тижні. Тут усі дії дропу: його задачі, бюджет реклами, пов’язані загальні задачі (з назвою дропу) і задачі, які команда додала сама з позначкою цього дропу.</p>`;
   for(const [k,n] of PHASES){const ts=T.filter(t=>phaseOf(t,L)===k);if(!ts.length)continue;
     const dn=ts.filter(t=>isDone(t.id)).length,od=ts.filter(t=>!isDone(t.id)&&P(t.e)<today).length;
     const last=ts.reduce((m,t)=>Math.max(m,P(t.e)),0),first=ts.reduce((m,t)=>Math.min(m,P(t.d)),Infinity);
@@ -666,7 +672,7 @@ function vLaunches(){
   h+=mailsAll(ls);
   h+=`<h2 style="font-size:24px">${esc(L.name)}</h2><p class="note">${L.t0?'Запуск '+fmt(P(L.t0),1):''}${L.ev?' · подія '+fmt(P(L.ev),1):''} · ринки: ${esc(L.mk)} · ${({full:'нова версія, 6 місяців',pdp:'лише сторінка товару, 2 місяці',adv:'онлайн-формат',sep:'окремий план',opt:'опція'})[L.type]}</p><p>${esc(L.note)}</p>${L.risk&&!L.grey?`<div class="risk">${esc(L.risk)}</div>`:''}`;
   if(L.t0&&!L.grey){h+=passport(L)+mailsOne(L)+phases(L)}
-  const T=D.tasks.filter(t=>t.L===L.id&&visible(t)).sort((a,b)=>P(a.d)-P(b.d));
+  const T=dropTasks(L).filter(visible).sort((a,b)=>P(a.d)-P(b.d));
   if(T.length){h+=`<details class="mo2" style="margin-top:14px"${L.t0&&!L.grey?'':' open'}><summary>Повний план таблицею (${T.length} задач)</summary><div class="tbl"><table class="stack"><thead><tr><th>Дата</th><th class="n">T−</th><th>Задача</th><th>Хто</th><th class="n">Год</th><th>Примітка</th></tr></thead><tbody>`+
     T.map(t=>{const off=L.t0?Math.round((P(t.d)-P(L.t0))/DAY):'';return `<tr${t.k==='ms'?' class="ms"':''}><td class="d" data-l="Дата">${fmt(P(t.d))}${t.e!==t.d?'–'+fmt(P(t.e)):''}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Задача"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td><td class="n" data-l="Год">${hlab(t)}</td><td data-l="Примітка">${badges(t)}${esc(t.n)}</td></tr>`}).join('')+'</tbody></table></div></details>'}
   $('#main').innerHTML=h;
@@ -940,7 +946,7 @@ function applyUser(){
       for(const c of cms){const s=String(c.text||'');if(s.startsWith('#del'))last=null;else if(s.startsWith('#task')){try{last=JSON.parse(s.slice(5).split('\n')[0])}catch(e){}}}
       if(!last||!last.t||!/^\d{4}-\d\d-\d\d$/.test(last.d||'')||!D.people.includes(last.o))continue;
       const e=/^\d{4}-\d\d-\d\d$/.test(last.e||'')&&last.e>=last.d?last.e:last.d;
-      D.tasks.push({id,user:1,d:last.d,e,t:String(last.t).slice(0,200),s:COL[last.s]?last.s:'drop',o:[last.o],h:{[last.o]:Math.max(0,Math.min(200,+last.h||0))},L:'',n:String(last.n||'').slice(0,500),f:['user'],k:'task'});
+      D.tasks.push({id,user:1,d:last.d,e,t:String(last.t).slice(0,200),s:COL[last.s]?last.s:'drop',o:[last.o],h:{[last.o]:Math.max(0,Math.min(200,+last.h||0))},L:D.launches.some(l=>l.id===last.L)?last.L:'',n:String(last.n||'').slice(0,500),f:['user'],k:'task'});
       continue}
     const t=byId.get(id);if(!t)continue;const ov={};
     for(const c of cms){const m=String(c.text||'').match(/^#h (.+?)=([\d.]+)/);if(m&&t.o.includes(m[1]))ov[m[1]]=Math.max(0,Math.min(200,+m[2]))}
@@ -953,17 +959,18 @@ function openAdd(me,t){let ov=$('#tp');if(!ov){ov=document.createElement('div');
   const L=(lab,inner)=>`<label style="display:block;margin:0 0 10px"><b style="display:block;margin-bottom:4px">${lab}</b>${inner}</label>`;const I='style="width:100%;font:inherit;font-size:16px;padding:6px"';
   ov.innerHTML=`<div role="dialog" aria-modal="true" aria-label="${ed?'Змінити задачу':'Нова задача'}" style="background:var(--bg,#fff);color:var(--ink,#111);max-width:560px;width:100%;padding:20px;border:2px solid currentColor">
    <div style="display:flex;justify-content:space-between;gap:10px"><h3 style="margin:0 0 4px;font-size:19px">${ed?'Змінити мою задачу':'Додати свою задачу'}</h3><button class="btn" id="tpx" aria-label="Закрити" style="align-self:flex-start">✕</button></div>
-   <p class="note" style="margin:0 0 14px">Задачу побачать усі в календарі, а години одразу підуть у навантаження. Тимчасово: у підписку Google Календаря ці задачі не потрапляють.</p>
+   <p class="note" style="margin:0 0 14px">Задачу побачать усі в календарі, а години одразу підуть у навантаження. У підписку Google Календаря вона потрапить протягом години (сам Google оновлює підписки раз на кілька годин).</p>
    ${L('Хто',`<select id="ua-o" ${I}>${D.people.filter(p=>p!=='Medicom').map(p=>`<option value="${esc(p)}" ${p===who?'selected':''}>${esc(p)}</option>`).join('')}</select>`)}
    ${L('Що зробити',`<input id="ua-t" maxlength="200" ${I} value="${esc(v.t)}" placeholder="Напр.: Звіт для Павла по Q4">`)}
    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${L('Початок',`<input id="ua-d" type="date" ${I} value="${esc(v.d)}" min="${D.start}" max="${D.end}">`)}${L('Кінець (якщо кілька днів)',`<input id="ua-e" type="date" ${I} value="${esc(v.e)}" min="${D.start}" max="${D.end}">`)}</div>
    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${L('Годин усього',`<input id="ua-h" type="number" min="0" max="200" step="0.5" inputmode="decimal" ${I} value="${ed?+(t.h[who]||0):1}">`)}${L('Напрям',`<select id="ua-s" ${I}>${D.streams.filter(([k])=>k!=='hol').map(([k,n])=>`<option value="${k}" ${k===v.s?'selected':''}>${esc(n)}</option>`).join('')}</select>`)}</div>
+   ${L('Дроп (необов’язково)',`<select id="ua-L" ${I}><option value="">— не стосується дропу —</option>${D.launches.filter(l=>!l.grey&&l.t0).map(l=>`<option value="${l.id}" ${l.id===(v.L||'')?'selected':''}>${esc(l.short)} · ${fmt(P(l.t0))}</option>`).join('')}</select>`)}
    ${L('Примітка (необов’язково)',`<textarea id="ua-n" rows="2" maxlength="500" ${I}>${esc(v.n)}</textarea>`)}
    <div style="display:flex;gap:8px;align-items:center"><button class="btn k" id="ua-go">${ed?'Зберегти зміни':'Додати задачу'}</button><span class="note" id="ua-m" role="status"></span></div></div>`;
   const close=()=>ov.remove();$('#tpx').onclick=close;ov.onclick=e=>{if(e.target===ov)close()};
-  $('#ua-go').onclick=async()=>{const o=$('#ua-o').value,tt=$('#ua-t').value.trim(),d=$('#ua-d').value,e0=$('#ua-e').value,h=Math.round(Math.max(0,Math.min(200,+String($('#ua-h').value).replace(',','.')||0))*2)/2,st=$('#ua-s').value,n=$('#ua-n').value.trim();
+  $('#ua-go').onclick=async()=>{const o=$('#ua-o').value,tt=$('#ua-t').value.trim(),d=$('#ua-d').value,e0=$('#ua-e').value,h=Math.round(Math.max(0,Math.min(200,+String($('#ua-h').value).replace(',','.')||0))*2)/2,st=$('#ua-s').value,n=$('#ua-n').value.trim(),Ld=($('#ua-L')||{}).value||'';
     if(!tt){$('#ua-m').textContent='Напишіть, що зробити';return}if(!/^\d{4}-\d\d-\d\d$/.test(d)){$('#ua-m').textContent='Вкажіть дату початку';return}
-    const e=e0&&e0>=d?e0:d;const id=ed?t.id:UPRE+Math.random().toString(36).slice(2,10);const rec={t:tt,d,e,o,h,s:st,n};
+    const e=e0&&e0>=d?e0:d;const id=ed?t.id:UPRE+Math.random().toString(36).slice(2,10);const rec={t:tt,d,e,o,h,s:st,n};if(Ld)rec.L=Ld;
     const tx='#task '+JSON.stringify(rec)+'\n'+(ed?'Задачу змінено: ':'Нова задача: ')+o+', '+fmt(P(d))+(e!==d?'–'+fmt(P(e)):'')+', '+h+' год — '+tt;
     const b=$('#ua-go');b.disabled=true;b.textContent='Зберігаю…';const ok=await syncPost({a:'comment',id,by:o,text:tx,title:tt});
     if(!ok){b.disabled=false;b.textContent=ed?'Зберегти зміни':'Додати задачу';$('#ua-m').textContent='Не вдалося зберегти. Перевірте інтернет.';return}
@@ -975,7 +982,7 @@ function subBlock(me){const sl=SLUG[me];if(!sl)return '';
   const row=(file,label)=>{const u=ICS_BASE+file;const w=u.replace(/^https:/,'webcal:');
     return `<tr><td data-l="Що"><b>${label}</b></td><td data-l="Посилання"><a href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(w)}">Google</a> · <a href="https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(u)}&name=${encodeURIComponent('CORE — '+I18N.tr(me))}">Outlook</a> · <a href="${w}">Apple</a> · <button class="btn" data-cp="${u}" style="padding:2px 8px">Копіювати адресу</button></td></tr>`};
   let seen='';try{seen=localStorage.getItem('corecal-subseen')||''}catch(e){}
-  return `<details class="mo2" id="subd" style="margin:0 0 16px"${seen?'':' open'}><summary>Додати мої задачі у свій Google Календар (один раз)</summary><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.55"><li>Натисніть <b>Google</b> у рядку «Мої задачі без щотижневих» і в Google Календарі підтвердіть «Додати». Не відкрилося — натисніть «Копіювати адресу», у Google Календарі зліва «Інші календарі +» → «З URL» → вставте адресу.</li><li>Увімкніть нагадування: у Google Календарі Налаштування → календар «CORE — ${esc(me)} (без щотижневих)» → «Сповіщення про події на весь день» (наприклад, о 9:00 того ж дня) і «Сповіщення про події» (для п’ятничного «Відмітити виконане» о 16:00). Без цього кроку Google нічого не нагадує.</li><li>Готово. Нові задачі і зміни дат з’являються самі, але із запізненням до кількох годин. Галочки «виконано» ставте тут, на сайті: у Google Календарі їх не видно.</li></ol><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}${row('drops-key.ics','Дропи: розсилки і дедлайни')}</tbody></table></div></details>`}
+  return `<details class="mo2" id="subd" style="margin:0 0 16px"${seen?'':' open'}><summary>Додати мої задачі у свій Google Календар (один раз)</summary><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.55"><li>Натисніть <b>Google</b> у рядку «Мої задачі без щотижневих» і в Google Календарі підтвердіть «Додати». Не відкрилося — натисніть «Копіювати адресу», у Google Календарі зліва «Інші календарі +» → «З URL» → вставте адресу.</li><li>Увімкніть нагадування: у Google Календарі Налаштування → календар «CORE — ${esc(me)} (без щотижневих)» → «Сповіщення про події на весь день» (наприклад, о 9:00 того ж дня) і «Сповіщення про події» (для п’ятничного «Відмітити виконане» о 16:00). Без цього кроку Google нічого не нагадує.</li><li>Готово. Нові задачі і зміни дат з’являються самі, але із запізненням до кількох годин. Галочки «виконано» ставте тут, на сайті: у Google Календарі їх не видно.</li></ol><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}${row('drops-key.ics','Дропи: усі дії, розсилки і дедлайни')}</tbody></table></div></details>`}
 
 // ---------- team communication ----------
 const CHG_V='2026-12-13x';
@@ -1141,15 +1148,49 @@ function vOpen(){
   $('#main').innerHTML=h;
   document.querySelectorAll('.op-w').forEach(a=>a.onclick=e=>{e.preventDefault();state.w=Math.min(NW-1,Math.max(0,+a.dataset.w));location.hash='#week'});
 }
-const VIEWS={ov:vOvTab,me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
+function vLog(){
+  let h=`<div class="vh"><div><h2>Історія дій</h2><p class="note">Хто, що і коли зробив у календарі: позначки «виконано», коментарі, нові й змінені задачі, зміна годин. По кожній задачі видно останню зміну статусу (спільна таблиця зберігає лише її), коментарі — усі.</p></div></div>`;
+  if(!syncOn){$('#main').innerHTML=h+`<div class="risk">Немає з’єднання зі спільною таблицею — історія з’явиться, щойно календар підключиться. Перевірте інтернет і оновіть сторінку.</div>`;return}
+  const byId=new Map(D.tasks.map(t=>[t.id,t]));const ev=[];
+  const ttl=(id,c)=>{const t=byId.get(id);if(t)return t.t;try{const s=String(c&&c.text||'');if(s.startsWith('#task'))return JSON.parse(s.slice(5).split('\n')[0]).t}catch(e){}return ''};
+  for(const [id,st] of Object.entries(SY.st)){if(!st||!st.at)continue;ev.push({at:st.at,by:st.by||'—',k:st.s==='done'?'done':'undo',id,t:ttl(id)})}
+  for(const [id,cms] of Object.entries(SY.cm)){let seen=false;for(const c of cms||[]){if(!c||!c.at)continue;const s=String(c.text||'');let k='cm',x=s;
+      if(s.startsWith('#task')){k=seen?'edit':'add';seen=true;x=sysTxt(c)}else if(s.startsWith('#del')){k='del';x=''}else if(s.startsWith('#h')){k='hrs';x=sysTxt(c)}
+      ev.push({at:c.at,by:c.by||'—',k,id,t:ttl(id,cms.find(z=>String(z.text||'').startsWith('#task'))),x})}}
+  ev.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+  const KL={done:['✓','виконано'],undo:['↺','знято позначку «виконано»'],cm:['💬','коментар'],add:['+','додано задачу'],edit:['✎','змінено задачу'],del:['✕','видалено задачу'],hrs:['⏱','змінено години']};
+  const who=state.lw||'',per=state.lp||'30';
+  const lim=per==='all'?0:Date.now()-(+per)*DAY;
+  const E=ev.filter(e=>(!who||e.by===who)&&(!lim||Date.parse(e.at)>=lim));
+  const people=[...new Set(ev.map(e=>e.by))].sort();
+  h+=`<div class="flt" style="margin:0 0 14px"><label>Хто <select id="lgw"><option value="">усі</option>${people.map(p=>`<option value="${esc(p)}" ${p===who?'selected':''}>${esc(p)}</option>`).join('')}</select></label><label>Період <select id="lgp">${[['7','7 днів'],['30','30 днів'],['all','увесь час']].map(([v,n])=>`<option value="${v}" ${v===per?'selected':''}>${n}</option>`).join('')}</select></label><span class="note">${E.length} ${E.length===1?'дія':E.length%10>=2&&E.length%10<=4&&(E.length%100<10||E.length%100>=20)?'дії':'дій'}</span></div>`;
+  if(!E.length)h+=`<p class="note">За цей період дій немає.</p>`;
+  let day='';
+  for(const e of E){const dt=new Date(e.at);if(isNaN(dt))continue;const dk=dt.toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'});
+    if(dk!==day){if(day)h+='</div>';day=dk;h+=`<h3 style="font-size:16px;margin:16px 0 4px">${dk}</h3><div>`}
+    const [ic,lab]=KL[e.k];const has=byId.has(e.id);
+    h+=`<div class="lg"><div class="lgt">${dt.toLocaleTimeString('uk-UA',{hour:'2-digit',minute:'2-digit'})}</div><div><div>${ic} <b>${esc(e.by)}</b> — ${lab}${e.t?`: ${has?`<a href="#" data-tp="${esc(e.id)}">${esc(e.t)}</a>`:esc(e.t)}`:''}</div>${e.x&&e.k!=='add'&&e.k!=='edit'?`<div class="tm">${esc(String(e.x).slice(0,300))}</div>`:''}</div></div>`}
+  if(day)h+='</div>';
+  $('#main').innerHTML=h;
+  $('#lgw').onchange=e=>{state.lw=e.target.value;vLog()};$('#lgp').onchange=e=>{state.lp=e.target.value;vLog()};
+}
+const VIEWS={log:vLog,ov:vOvTab,me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
+function filtBanner(){
+  if(!['week','launches','streams','year','load'].includes(state.view)||(state.q&&state.q.trim().length>=2))return;
+  const on=[];if(state.p)on.push('людина: '+state.p);if(state.s)on.push('напрям: '+((D.streams.find(x=>x[0]===state.s)||[])[1]||state.s));if(state.nw)on.push('без щотижневих');
+  if(!on.length)return;const m=$('#main');if(!m)return;
+  const d=document.createElement('div');d.className='risk';d.style.margin='0 0 14px';
+  d.innerHTML=`<b>Показано не все.</b> <span>Увімкнено фільтри — частину дій сховано:</span> ${on.map(x=>`<span>${esc(x)}</span>`).join(' · ')} <button class="btn" type="button" id="fball" style="margin-left:6px">Показати всі дії</button>`;
+  m.prepend(d);d.querySelector('#fball').onclick=()=>$('#fr').click();
+}
 function syncReset(){const on=!!(state.p||state.s||state.q||state.nw);const b=$('#fr');if(b)b.hidden=!on;const x=$('#fx');if(x)x.textContent=on?'Завантажити в Excel (за фільтрами)':'Завантажити в Excel'}
 function render(){
   const hs=location.hash.slice(1);let me0='';try{me0=localStorage.getItem('corecal-me')||''}catch(e){}
   state.view=hs.startsWith('me')?'me':VIEWS[hs]?hs:'me';
   document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+state.view));
-  {const sec=['year','load','streams','budget','rules','open'].includes(state.view);const ts=$('#tsec'),tm=$('#tmore');if(ts&&tm){if(sec)ts.hidden=false;else if(!tm.dataset.u)ts.hidden=true;tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
-  const ov=state.view==='ov'&&!(state.q&&state.q.trim().length>=2);$('#dash').hidden=!ov;const fl=document.querySelector('.flt');if(fl)fl.classList.toggle('min',['me','ov','budget','rules','open'].includes(state.view));
-  applyEst();applyUser();if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();syncReset();save()}
+  {const sec=['year','load','streams','budget','rules','open','log'].includes(state.view);const ts=$('#tsec'),tm=$('#tmore');if(ts&&tm){if(sec)ts.hidden=false;else if(!tm.dataset.u)ts.hidden=true;tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
+  const ov=state.view==='ov'&&!(state.q&&state.q.trim().length>=2);$('#dash').hidden=!ov;const fl=document.querySelector('.flt');if(fl)fl.classList.toggle('min',['me','ov','budget','rules','open','log'].includes(state.view));
+  applyEst();applyUser();if(ov){ribbon();renderOv();renderGoals()}renderChg();if(state.q&&state.q.trim().length>=2)vSearch();else VIEWS[state.view]();filtBanner();syncReset();save()}
 
 {const tm=$('#tmore');if(tm)tm.onclick=()=>{const ts=$('#tsec');ts.hidden=!ts.hidden;tm.dataset.u=ts.hidden?'':'1';tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
 fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{

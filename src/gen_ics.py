@@ -45,7 +45,7 @@ def fold(line):
 
 def event(t, person, link):
     d0 = dt.date.fromisoformat(t['d']); d1 = dt.date.fromisoformat(t['e']) + dt.timedelta(1)
-    title = ('✉ ' if 'send' in t['f'] else '⏱ ' if 'dl' in t['f'] else '') + TR(t['t']) + (f" · {TR(lname.get(t['L'], ''))}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
+    title = ('✓ ' if 'done' in t['f'] else '') + ('✉ ' if 'send' in t['f'] else '⏱ ' if 'dl' in t['f'] else '') + TR(t['t']) + (f" · {TR(lname.get(t['L'], ''))}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
     hrs = t['h'].get(person) if person else sum(t['h'].values())
     desc = [W('Хто: ', 'Who: ') + ', '.join(TR(o) for o in t['o']) if t['o'] else ''] + ([W('Години: ', 'Hours: ') + str(round(hrs, 1))] if hrs else [])
     fl = [TR(FL[f]) for f in t['f'] if f in FL]
@@ -82,6 +82,7 @@ HIDE = {'Настя': [('2026-12-14', 'Бриф Валентина'), ('2026-12-
                   ('2026-12-17', 'Email: Gift Edition ч.2'), ('2026-12-17', 'Згода на підписку при оформленні'), ('2026-12-18', 'Календар дропів на 3–6 місяців'),
                   ('2026-12-18', 'Майстер-шаблон листа від Netpeak'),
                   ('2026-12-14', 'Механіка пари'), ('2026-12-15', 'Бюджет реклами на січень'), ('2026-12-17', 'Бюджет реклами на січень')]}
+HIDE = {}  # 16.12.2026: Nastya asked to show every action again
 hidden = lambda p, t: any(t['d'] == d and t['t'].startswith(pre) for d, pre in HIDE.get(p, []))
 n = {}
 for p, sl in SLUG.items():
@@ -90,7 +91,15 @@ for p, sl in SLUG.items():
     write(f'{sl}-key.ics', f'CORE — {TR(p)} ' + W('(без щотижневих)', '(no weekly tasks)'), [t for t in mine if 'weekly' not in t['f']], p)
 key = [t for t in T if ('launch' in t['f'] or 'send' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
 n['team'] = write('team-key.ics', W('CORE — запуски, Medicom, дедлайни, рішення', 'CORE — launches, Medicom, deadlines, decisions'), key)
-drops = [t for t in T if t['L'] and ('send' in t['f'] or 'dl' in t['f'] or 'launch' in t['f'] or 'mt' in t['f'] or ('mtok' in t['f'] and 'PDP' in t['t']))]
-n['drops'] = write('drops-key.ics', W('CORE — дропи: розсилки і дедлайни', 'CORE — drops: emails and deadlines'), drops, anchor='#launches')
+# 16.12.2026: the drops feed carries every action of every drop: its tasks, its ad budget steps and general tasks named after the drop
+import re as _re
+_ALIAS = {'val': r'Валентин', 'jun': r'Літн(ій|ього|ім) кол[іо]р', 'cny': r'CNY 2028', 'optB': r'Перевипуск', 'adv': r'[Аа]двент'}
+_live = [l for l in D['launches'] if not l.get('grey') and l.get('t0')]
+_rx = {l['id']: _re.compile(_ALIAS.get(l['id'], _re.escape(l['short']))) for l in _live}
+def _drop_of(t):
+    if t['L'] in _rx: return True
+    return not t['L'] and t['k'] != 'hol' and any(r.search(t['t']) for r in _rx.values())
+drops = [t for t in T if _drop_of(t)]
+n['drops'] = write('drops-key.ics', W('CORE — дропи: усі дії (✉ розсилки, ⏱ дедлайни)', 'CORE — drops: every action (✉ emails, ⏱ deadlines)'), drops, anchor='#launches')
 if EN and TR.miss: print('untranslated', len(TR.miss), sorted(TR.miss)[:10])
 print(n)
