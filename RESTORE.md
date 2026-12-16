@@ -79,3 +79,7 @@ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./
 - Після кожної зміни календаря знімок треба оновити: `cp /tmp/full_data.json ics_src/full_data.json` (після `export_full_data.py`).
 - Підписка «Дропи» (`drops-key.ics`) — усі дії всіх дропів: їхні задачі, кроки бюджету і загальні задачі з назвою дропу.
 - Вкладка «Ще → Історія дій» — хто, що і коли відмітив, прокоментував, додав чи змінив.
+
+## Спринти і нагадування на пошту (з 16.12.2026)
+- Сторінка спринтів: `sprints/index.html` → https://nastyaderkach-dev.github.io/bearbrick-core-calendar./sprints/ . Бере задачі зі знімка `ics_src/full_data.json` (оновлюється при кожній збірці) і статуси, факти та задачі команди зі спільної таблиці. Спринти — по 2 тижні з пн 14.12.2026.
+- Нагадування: `apps-script/Reminders.gs` — другий файл у тому ж Apps Script, що й `Code.gs`. Пошта людей — лише в таблиці статусів, вкладка «Пошта» (не в репозиторії). Запуск: `installReminderTrigger`, зупинка: `removeReminderTrigger`, перевірка без відправки: `previewReminders`.
