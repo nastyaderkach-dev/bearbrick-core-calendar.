@@ -285,13 +285,13 @@ function leadRisks(){
   const out=[];
   for(const l of live()){
     const t0=P(l.t0),L=l.id,nm=l.short;
-    const reply=firstOf(L,/^Medicom погодив: (PDP|пакет)/),page=D.tasks.find(t=>t.L===L&&t.f.includes('page'));
-    if(reply&&page){const g=wdBetween(P(reply.e),P(page.d));if(g<5)out.push({L,lvl:'r',at:P(reply.e),txt:`${nm}: відповідь Medicom ${fmt(P(reply.e))}, а сторінка ${fmt(P(page.d))} — запас ${g} роб. дн. (треба ≥ 5). Якщо Medicom затримає, сторінка не вийде вчасно.`,fix:'надіслати пакет раніше або мати план Б на дату запуску'})}
+    const reply=firstOf(L,/^Medicom погодив: (PDP|пакет|сторінка)/),page=D.tasks.find(t=>t.L===L&&t.f.includes('page'));
+    if(reply&&page){const g=wdBetween(P(reply.e),P(page.d));if(g<3)out.push({L,lvl:'r',at:P(reply.e),txt:`${nm}: відповідь Medicom ${fmt(P(reply.e))}, а сторінка ${fmt(P(page.d))} — запас ${g} роб. дн. (треба ≥ 3). Якщо Medicom затримає, сторінка не вийде вчасно.`,fix:'надіслати пакет раніше або мати план Б на дату запуску'})}
     const smp=firstOf(L,/^Маркетингові зразки для зйомки/),sh=firstOf(L,/^Зйомка: студія/);
     if(smp&&sh&&!/зразку 1/.test(sh.n||'')&&wdBetween(P(smp.e),P(sh.d))<3)out.push({L,lvl:'r',at:P(sh.d),txt:`${nm}: маркетингові зразки ${fmt(P(smp.e))}, а зйомка ${fmt(P(sh.d))}${P(smp.e)>P(sh.d)?' — зразки приходять після зйомки':''}. Треба ≥ 3 роб. дні між ними.`,fix:'перенести зйомку або прискорити зразки — рішення з Міною'});
     const st=firstOf(L,/^Відвантаження на склад/);
     if(st&&l.preorder&&(P(l.preorder)-P(st.e))/DAY<2)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, а відправка передзамовлень ${fmt(P(l.preorder))}.`,fix:'уточнити з Міною дату відвантаження'});
-    if(st&&!l.preorder&&(t0-P(st.e))/DAY<7)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, лонч ${fmt(t0)} — лише ${Math.round((t0-P(st.e))/DAY)} дн. на приймання і відправку перших замовлень (треба ≥ 7).`,fix:'раніше відвантаження або старт продажів як передзамовлення з датою відправки'});
+    if(st&&!l.preorder&&(t0-P(st.e))/DAY<14)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, лонч ${fmt(t0)} — лише ${Math.round((t0-P(st.e))/DAY)} дн. на приймання і відправку перших замовлень (треба ≥ 14, як в основному календарі).`,fix:'раніше відвантаження або старт продажів як передзамовлення з датою відправки'});
     const pr=firstOf(L,/^Медіа-лист/);
     if(pr&&(t0-P(pr.d))/DAY<28)out.push({L,lvl:'y',at:P(pr.d),txt:`${nm}: робота з медіа стартує ${fmt(P(pr.d))} — менше ніж за місяць до лонча.`,fix:`почати медіа-лист до ${fmt(t0-30*DAY)} (Нора)`});
     const sd=firstOf(L,/^Дедлайн замовлення зразків для сидингу/);

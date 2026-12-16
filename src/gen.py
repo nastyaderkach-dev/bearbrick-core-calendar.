@@ -1281,6 +1281,15 @@ tasks.extend(_st)
 for t in tasks:
     if t['L'] in _live and t['t'].startswith('Прес-кіт') and 'Нора' not in t['o']:
         t['o'] = t['o'] + ['Нора']; t['h'] = dict(t['h'], **{'Нора': 1})
+# every task needs an id: statuses, comments and facts are keyed by it (tasks added after the id pass had none)
+_all_ids = {t['id'] for t in tasks if t.get('id')}
+_cnt2 = collections.Counter((t['t'], t['L'], t['s']) for t in tasks)
+for t in tasks:
+    if t.get('id'): continue
+    key = f"{t['t']}|{t['L']}|{t['s']}" if _cnt2[(t['t'], t['L'], t['s'])] == 1 else f"{t['d']}|{t['t']}|{t['L']}|{t['s']}"
+    base = hashlib.md5(key.encode()).hexdigest()[:8]; k = base; j = 1
+    while k in _all_ids: k = f'{base}{j}'; j += 1
+    _all_ids.add(k); t['id'] = k
 out = dict(smm_start=SMM_START, cycle=CYCLE, start=ISO(START), end=ISO(END), today='2026-12-13', launches=LAUNCHES, tasks=tasks, closures=closures,
            streams=[
                ['drop', 'Дропи'], ['mt', 'Medicom'], ['crea', 'Креативи'], ['meta', 'Meta'], ['gads', 'Google Ads'],

@@ -26,9 +26,10 @@ print('== 3. Per-launch order checks')
 def find(Lid,pat):
     r=[t for t in T if t['L']==Lid and re.search(pat,t['t'])]; return r
 checks=[('Рекламні креативи дропу','Внутрішній апрув рекламних','creatives end <= internal approval'),
-        ('Внутрішній апрув рекламних','^У Medicom: PDP','approval <= MT send'),
-        ('Переклад дропу','^У Medicom: PDP','translation end <= MT send'),
-        ('Правки Medicom у рекламних','Завантажити оголошення дропу','edits end <= upload'),
+        # 16.12.2026: ad creatives do not go to Medicom; the page goes to Medicom on its own
+        ('Внутрішній апрув рекламних','Фінальні файли рекламних','approval <= final files'),
+        ('Переклад сторінки дропу','^У Medicom: сторінка','page translation end <= page MT send'),
+        ('Фінальні файли рекламних','Завантажити оголошення дропу','final files end <= upload'),
         ('Завантажити оголошення дропу','QA реклами дропу','upload end <= QA'),
         ('QA реклами дропу','^Тизер','QA <= teaser/waitlist ads'),
         ('Збірка PDP','^QA 2','PDP build end <= QA2'),
