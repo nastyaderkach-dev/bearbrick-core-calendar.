@@ -336,8 +336,8 @@ function render(){
     return;
   }
   // 16.12.2026: planning tab — compact: strip, one header, checkpoints and tasks as tables, everything else folded
-  S.all=false;
-  const T=D.tasks.filter(inScope);
+  // tasks of the sprint: drop work + one-off Core work; weekly repeats stay out (they are in «Мої задачі»)
+  const T=D.tasks.filter(t=>t.k!=='hol'&&!t.f.includes('weekly')&&(!S.pp||t.o.includes(S.pp))&&(!S.L||dropOf(t)===S.L));
   let h=tabs+'<div class="strip" role="tablist">';
   for(let k=0;k<NS;k++){const od=T.filter(t=>spOf(P(t.e))===k&&!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;const ov=Object.values(capOf(k)).some(v=>v>72);
     h+=`<button class="sp${k===cur?' now':''}" data-sp="${k}" aria-pressed="${k===S.sp}" title="${esc(spLabel(k))}"><b>${k+1} · ${fmt(spA(k))}–${fmt(spB(k))}</b><span>${esc(spName(k).main)}</span><i>${od?`<span class="od">! ${od}</span> `:''}${ov?'<span class="od">⚠ навантаження</span>':''}&nbsp;</i></button>`}
@@ -372,7 +372,7 @@ function render(){
     return `<tr class="${done(t)?'dn':''}"><td class="dd">${t.e!==t.d?'до ':''}${fmt(P(t.e))}</td><td>${tg}${esc(t.t)}</td><td class="mm">${esc(t.o.filter(o=>o!=='Medicom').join(', ')||'Medicom')}</td><td class="st">${cell(t)}</td></tr>`};
   const grp=(title,ts,cls)=>ts.length?`<tr class="gr${cls?' '+cls:''}"><td colspan="4">${title} · ${ts.length}</td></tr>${ts.map(row).join('')}`:'';
   const rest=inSp.filter(t=>!gateIds.has(t.id));
-  h+=`<h3 class="sh">Задачі</h3><table class="tb"><tbody>${grp('Не закрито з минулих спринтів',carried,'bad')}${grp('У цьому спринті',rest)}${grp('Почати зараз — дедлайн пізніше',early)}</tbody></table>${!rest.length&&!early.length&&!carried.length?'<p class="empty">Задач немає.</p>':''}`;
+  h+=`<h3 class="sh">Задачі</h3><table class="tb"><tbody>${grp('Не закрито з минулих спринтів',carried,'bad')}${grp('Дропи',rest.filter(t=>dropOf(t)))}${grp('Core',rest.filter(t=>!dropOf(t)))}${grp('Почати зараз — дедлайн пізніше',early)}</tbody></table>${!rest.length&&!early.length&&!carried.length?'<p class="empty">Задач немає.</p>':''}`;
   // folded extras, without explanations
   const cap=Object.entries(capOf(i)).filter(([,v])=>v>=0.5).sort((x,y)=>y[1]-x[1]);
   h+=`<details class="ppl"><summary>Навантаження</summary><table class="rm"><tbody>${cap.map(([p,v])=>`<tr><td style="width:9em">${esc(p)}</td><td><span style="display:inline-block;height:8px;width:${Math.min(100,v/80*100)}%;max-width:380px;background:${v>72?'var(--red)':v>66?'#e0a800':'var(--ink)'}"></span> ${Math.round(v)} год</td></tr>`).join('')}</tbody></table><p class="note">Норма до ~66 год на 2 тижні.</p></details>`;
