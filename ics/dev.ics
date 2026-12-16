@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:c138e1fd@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
 SUMMARY:Без змін на сайті до 21.12: пік подарунк
@@ -21,7 +21,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba9ae36f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261217
 SUMMARY:Сайт: оновити гарантію на 3 роки — ст
@@ -35,18 +35,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d8baf99@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270109
-SUMMARY:Збірка PDP пари на сайті — публікація 
- 13.01\, після відповіді Medicom · Валентин
+SUMMARY:⏱ Збірка PDP пари на сайті — публікац
+ ія 13.01\, після відповіді Medicom · Валентин
 DESCRIPTION:Хто: Розробник\nГодини: 8.5\nКалендар
  : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce4bd86@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270121
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · В
@@ -58,11 +58,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:227cdda6@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Внести правки Medicom у PDP і креативи (як
- що є) — до запуску 13.01 · Валентин
+SUMMARY:⏱ Внести правки Medicom у PDP і креативи (
+ якщо є) — до запуску 13.01 · Валентин
 DESCRIPTION:Хто: Олег\, Розробник\nГодини: 3\nКал
  ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
  me-dev
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9e5b7dd@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270131
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -82,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d03be584@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270128
 SUMMARY:Попап і футер-форма: «ранній доступ д
@@ -97,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c361629@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270130
 SUMMARY:Впровадження SEO-техзавдання M1 на сай
@@ -108,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe5d428@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:Доставка і повернення: одна головна 
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a60155ae@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 SUMMARY:Інвентар контенту: експорт з Translate & Ad
@@ -133,7 +133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:61359f25@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: інтеграція з Shopify\, тестове замо
@@ -145,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8e0b0cc@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270220
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -155,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa09119@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270226
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
@@ -167,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70158050@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:Впровадження перелінковки і SEO-текст
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c4c9415@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270309
 SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2f0814c2@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270318
 SUMMARY:Технічне налаштування 繁中 (мова ще н
@@ -204,17 +204,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbcbd95c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270318
-SUMMARY:Збірка PDP на сайті\, QA 1 · Basquiat
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Basquiat
 DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
   https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4be7b4c8@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
@@ -226,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb1711b9@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:Імпорт перекладів і зображень\, пере
@@ -239,10 +239,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17cc02a9@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
-SUMMARY:Форма waitlist дропу + тег у Yespo · Basquiat
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Basquiat
 DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -250,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a9add58b@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Правки Medicom (якщо є) + фінальне QA + пере
@@ -262,12 +262,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e0a7fb1@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270321
-SUMMARY:Чекаут дропу: ліміт штук на покупця\, 
- захист від ботів і шахрайства\, тест · Basqu
- iat
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Basquiat
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 4\nПе
  ренесено 15.12.2026: у Марії з операційною ро
  ботою (сайт\, Shopify\, листи\, SMM) цей тиждень 
@@ -277,11 +277,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8b098c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
-SUMMARY:QA 2 сайту\, тест оформлення замовленн
- я · Basquiat
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Basquiat
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -289,7 +289,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb56a38@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Сайт перед дропом: прибрати розпрода
@@ -302,7 +302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:44ced1d2@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Сайт 繁體中文 live: HK\, TW\, Macau
@@ -313,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:364fcc76@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270414
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
@@ -325,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df7ce55f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270428
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · Ba
@@ -337,11 +337,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3da43677@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Сторінка дропу з’являється на сайті
- : reveal і реєстрація (sign-up) · Basquiat
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Basquiat
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
  ни: 1.5\nЗа календарем Марії (Task List: Website — La
  unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
@@ -351,12 +351,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:759e25ad@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Ранній доступ 24 год для підписників (
- немає в календарі Марії — погодити) · Basqu
- iat
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · B
+ asquiat
 DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -364,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10faa997@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Розробник на зв’язку в день запуску:
@@ -375,11 +375,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3fb094@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:Сторінка дропу: старт продажу (Go Live) ·
-  Basquiat
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Basquiat
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nЗа ка
  лендарем Марії (Task List: Website — Launch Go Live T0\, Re
  veal: Sign-up Phase T−7). Відповідальні: Настя і Ма
@@ -389,7 +389,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3893bbd6@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
@@ -402,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff3f8b7f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270508
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -413,21 +413,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23000c28@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270506
-SUMMARY:Збірка PDP на сайті\, QA 1 · Літній колір
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Літній кол
+ ір
 DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
   https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1d09d9@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
-SUMMARY:Форма waitlist дропу + тег у Yespo · Літній к
- олір
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Літні
+ й колір
 DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -435,7 +436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9f8f20@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
@@ -447,12 +448,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c32bf4f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
-SUMMARY:Чекаут дропу: ліміт штук на покупця\, 
- захист від ботів і шахрайства\, тест · Лі
- тній колір
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Літній колір
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-dev
@@ -460,11 +461,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0213b5ca@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
-SUMMARY:QA 2 сайту\, тест оформлення замовленн
- я · Літній колір
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Літній колір
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -472,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef48511b@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270522
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -482,7 +483,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd6cf30@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Сайт перед дропом: прибрати розпрода
@@ -495,7 +496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4deb35e3@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270612
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · Л
@@ -507,11 +508,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f6c77856@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
-SUMMARY:Сторінка дропу з’являється на сайті
- : reveal і реєстрація (sign-up) · Літній колір
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Літній колір
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
  ни: 1.5\nЗа календарем Марії (Task List: Website — La
  unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
@@ -521,12 +522,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fb9980@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-SUMMARY:Ранній доступ 24 год для підписників (
- немає в календарі Марії — погодити) · Лі
- тній колір
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · 
+ Літній колір
 DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -534,7 +535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:596ad943@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Розробник на зв’язку в день запуску:
@@ -545,11 +546,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d82628c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Сторінка дропу: старт продажу (Go Live) ·
-  Літній колір
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Літній колір
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nЗа ка
  лендарем Марії (Task List: Website — Launch Go Live T0\, Re
  veal: Sign-up Phase T−7). Відповідальні: Настя і Ма
@@ -559,7 +560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:74e43136@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270619
 SUMMARY:Технічне рішення: сторінка-календар 
@@ -572,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc932505@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270626
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -582,17 +583,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6021efcf@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270701
-SUMMARY:Збірка PDP пари на сайті · Qixi
+SUMMARY:⏱ Збірка PDP пари на сайті · Qixi
 DESCRIPTION:Хто: Розробник\nГодини: 8.5\nКалендар
  : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7730a4ad@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Імпорт перекладу PDP події + перевірка
@@ -604,7 +605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e8af80@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270712
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -615,7 +616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c827cd14@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270730
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · Qi
@@ -627,7 +628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ae358c3@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270821
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -637,7 +638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0674d5de@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270909
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
@@ -649,7 +650,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21e09ed1@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270925
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -659,7 +660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0498c5c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
@@ -671,17 +672,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a83c914@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270929
-SUMMARY:Збірка PDP на сайті\, QA 1 · Halloween
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Halloween
 DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
   https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bab0424b@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270930
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
@@ -693,10 +694,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:06fc2a4b@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271002
-SUMMARY:Форма waitlist дропу + тег у Yespo · Halloween
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Halloween
 DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -704,7 +705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39a15b39@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271022
 SUMMARY:Програмування сторінки адвента за д
@@ -717,12 +718,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97744500@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271007
-SUMMARY:Чекаут дропу: ліміт штук на покупця\, 
- захист від ботів і шахрайства\, тест · Hallo
- ween
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Halloween
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-dev
@@ -730,11 +731,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71854052@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271012
-SUMMARY:QA 2 сайту\, тест оформлення замовленн
- я · Halloween
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Halloween
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -742,7 +743,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:91c1e33c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Сайт перед дропом: прибрати розпрода
@@ -755,7 +756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a110dce@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271022
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -766,7 +767,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea051fbe@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271020
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
@@ -778,7 +779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bf1108a@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271111
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · Ha
@@ -790,11 +791,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0de0c77c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
-SUMMARY:Сторінка дропу з’являється на сайті
- : reveal і реєстрація (sign-up) · Halloween
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Halloween
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
  ни: 1.5\nЗа календарем Марії (Task List: Website — La
  unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
@@ -804,7 +805,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ceb11be@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
@@ -817,12 +818,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815ba8f1@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
-SUMMARY:Ранній доступ 24 год для підписників (
- немає в календарі Марії — погодити) · Hallo
- ween
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · H
+ alloween
 DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -830,7 +831,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b1da76a@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:Розробник на зв’язку в день запуску:
@@ -841,11 +842,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:28df1d91@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
-SUMMARY:Сторінка дропу: старт продажу (Go Live) ·
-  Halloween
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Halloween
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nЗа ка
  лендарем Марії (Task List: Website — Launch Go Live T0\, Re
  veal: Sign-up Phase T−7). Відповідальні: Настя і Ма
@@ -855,10 +856,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fc1f272@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271104
-SUMMARY:QA адвента\, тест на телефоні · Адвент
+SUMMARY:⏱ QA адвента\, тест на телефоні · Адве
+ нт
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -866,21 +868,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02b4e3d8@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271111
-SUMMARY:Збірка PDP на сайті\, QA 1 · Перевипуск
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Перевипуск
 DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
   https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd37324@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
-SUMMARY:Форма waitlist дропу + тег у Yespo · Перевип
- уск
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Перев
+ ипуск
 DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -888,7 +890,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e0aaef2@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
@@ -900,12 +902,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19db2340@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271115
-SUMMARY:Чекаут дропу: ліміт штук на покупця\, 
- захист від ботів і шахрайства\, тест · Пе
- ревипуск
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Перевипуск
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-dev
@@ -913,11 +915,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842e1985@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
-SUMMARY:QA 2 сайту\, тест оформлення замовленн
- я · Перевипуск
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Перевипуск
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -925,7 +927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d35f14d@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271127
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -937,7 +939,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dd9dacd7@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Сайт перед дропом: прибрати розпрода
@@ -950,7 +952,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:112491e2@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271218
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · П
@@ -962,11 +964,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98d292c3@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
-SUMMARY:Сторінка дропу з’являється на сайті
- : reveal і реєстрація (sign-up) · Перевипуск
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Перевипуск
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
  ни: 1.5\nЗа календарем Марії (Task List: Website — La
  unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
@@ -976,7 +978,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38767366@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271209
 SUMMARY:PDP: макет за шаблоном і наповнення (Дж
@@ -988,12 +990,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15e4e01a@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271207
-SUMMARY:Ранній доступ 24 год для підписників (
- немає в календарі Марії — погодити) · Пе
- ревипуск
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · 
+ Перевипуск
 DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -1001,7 +1003,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97032357@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Розробник на зв’язку в день запуску:
@@ -1012,11 +1014,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ff0a94@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
-SUMMARY:Сторінка дропу: старт продажу (Go Live) ·
-  Перевипуск
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Перевипуск
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nЗа ка
  лендарем Марії (Task List: Website — Launch Go Live T0\, Re
  veal: Sign-up Phase T−7). Відповідальні: Настя і Ма
@@ -1026,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7368169f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271218
 SUMMARY:Трекінг дропу: GA4\, Meta Pixel / CAPI\, події wai
@@ -1038,7 +1040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfed2f3c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271230
 SUMMARY:Впровадження гіпотез CRO на сайті
@@ -1050,7 +1052,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e0f16af0@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271226
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
@@ -1062,20 +1064,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:700bd02c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271231
-SUMMARY:Збірка PDP на сайті\, QA 1 · CNY 2028
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · CNY 2028
 DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
   https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97586ae1@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271230
-SUMMARY:Форма waitlist дропу + тег у Yespo · CNY 2028
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · CNY 2028
 DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -1083,12 +1085,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e34d3c7@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280102
-SUMMARY:Чекаут дропу: ліміт штук на покупця\, 
- захист від ботів і шахрайства\, тест · CNY 2
- 028
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ CNY 2028
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-dev
@@ -1096,11 +1098,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adbf7591@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280105
 DTEND;VALUE=DATE:20280107
-SUMMARY:QA 2 сайту\, тест оформлення замовленн
- я · CNY 2028
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · CNY 2028
 DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
  алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
  r./#me-dev
@@ -1108,7 +1110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7dbf1ea2@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280106
 DTEND;VALUE=DATE:20280107
 SUMMARY:Сайт перед дропом: прибрати розпрода
@@ -1121,7 +1123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:33154b98@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280208
 SUMMARY:Код-фриз сайту: без змін CRO (T−7…T+7) · CN
@@ -1133,11 +1135,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d81b9c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
-SUMMARY:Сторінка дропу з’являється на сайті
- : reveal і реєстрація (sign-up) · CNY 2028
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · CNY 2028
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
  ни: 1.5\nЗа календарем Марії (Task List: Website — La
  unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
@@ -1147,12 +1149,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc19588c@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
-SUMMARY:Ранній доступ 24 год для підписників (
- немає в календарі Марії — погодити) · CNY 2
- 028
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · C
+ NY 2028
 DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
  ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me
  -dev
@@ -1160,7 +1162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57a27cb6@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:Розробник на зв’язку в день запуску:
@@ -1171,11 +1173,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:174c687f@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
-SUMMARY:Сторінка дропу: старт продажу (Go Live) ·
-  CNY 2028
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · CNY 2028
 DESCRIPTION:Хто: Настя\, Марія\, Розробник\nЗа ка
  лендарем Марії (Task List: Website — Launch Go Live T0\, Re
  veal: Sign-up Phase T−7). Відповідальні: Настя і Ма
@@ -1185,7 +1187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-dev@core-calendar
-DTSTAMP:20261215T095648Z
+DTSTAMP:20261216T092144Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

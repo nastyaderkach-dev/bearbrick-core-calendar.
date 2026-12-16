@@ -45,7 +45,7 @@ def fold(line):
 
 def event(t, person, link):
     d0 = dt.date.fromisoformat(t['d']); d1 = dt.date.fromisoformat(t['e']) + dt.timedelta(1)
-    title = TR(t['t']) + (f" · {TR(lname.get(t['L'], ''))}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
+    title = ('✉ ' if 'send' in t['f'] else '⏱ ' if 'dl' in t['f'] else '') + TR(t['t']) + (f" · {TR(lname.get(t['L'], ''))}" if t['L'] and lname.get(t['L']) and lname[t['L']] not in t['t'] else '')
     hrs = t['h'].get(person) if person else sum(t['h'].values())
     desc = [W('Хто: ', 'Who: ') + ', '.join(TR(o) for o in t['o']) if t['o'] else ''] + ([W('Години: ', 'Hours: ') + str(round(hrs, 1))] if hrs else [])
     fl = [TR(FL[f]) for f in t['f'] if f in FL]
@@ -58,8 +58,8 @@ def event(t, person, link):
     return lines
 
 
-def write(fname, name, tasks, person=None):
-    link = BASE + ('?lang=en' if EN else '') + (f'#me-{SLUG[person]}' if person else '#open')
+def write(fname, name, tasks, person=None, anchor='#open'):
+    link = BASE + ('?lang=en' if EN else '') + (f'#me-{SLUG[person]}' if person else anchor)
     L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CORE calendar//' + W('UA', 'EN'), 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
          'X-WR-CALNAME:' + esc(name), 'X-WR-TIMEZONE:Europe/Kyiv', 'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
     for t in tasks:
@@ -88,7 +88,9 @@ for p, sl in SLUG.items():
     mine = [t for t in T if p in t['o'] and t['k'] != 'hol' and not t['t'].startswith('Публікація посту') and not hidden(p, t)]
     n[sl] = write(f'{sl}.ics', f'CORE — {TR(p)}', mine, p)
     write(f'{sl}-key.ics', f'CORE — {TR(p)} ' + W('(без щотижневих)', '(no weekly tasks)'), [t for t in mine if 'weekly' not in t['f']], p)
-key = [t for t in T if ('launch' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
+key = [t for t in T if ('launch' in t['f'] or 'send' in t['f'] or t['k'] == 'ms' or 'mt' in t['f'] or 'mtok' in t['f'] or 'cutoff' in t['f'] or 'decision' in t['f'])]
 n['team'] = write('team-key.ics', W('CORE — запуски, Medicom, дедлайни, рішення', 'CORE — launches, Medicom, deadlines, decisions'), key)
+drops = [t for t in T if t['L'] and ('send' in t['f'] or 'dl' in t['f'] or 'launch' in t['f'] or 'mt' in t['f'] or ('mtok' in t['f'] and 'PDP' in t['t']))]
+n['drops'] = write('drops-key.ics', W('CORE — дропи: розсилки і дедлайни', 'CORE — drops: emails and deadlines'), drops, anchor='#launches')
 if EN and TR.miss: print('untranslated', len(TR.miss), sorted(TR.miss)[:10])
 print(n)

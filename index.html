@@ -215,6 +215,10 @@ td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
 .lc[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .lc b{display:block;font-stretch:112%;font-weight:800;font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
 .lc span{font-size:13px}
+.mails td.snd{color:#a35200;font-weight:700}
+.mails tr.snd td{background:color-mix(in srgb,#e07a00 9%,var(--bg))}
+.mails tr.lch td{font-weight:800}
+.chip{display:inline-block;border:1px solid #e07a00;padding:1px 6px;margin:2px 4px 2px 0;font-size:13px;white-space:nowrap}
 .risk{border-left:3px solid var(--red);padding:8px 12px;margin:10px 0;background:color-mix(in srgb,var(--red) 7%,var(--bg))}
 .st{border-top:1px solid var(--line)}
 .st:last-of-type{border-bottom:1px solid var(--line)}
@@ -588,13 +592,33 @@ function vLoad(){
   $('#main').querySelector('tbody').onclick=e=>{const td=e.target.closest('td[data-w]');if(!td)return;state.w=+td.dataset.w;state.p=td.dataset.p;$('#fp').value=state.p;save();location.hash='week'};
 }
 
+const SENDLAB=[[/^\(email 1\)/,'Teaser (email 1)'],[/^\(email 2\)/,'Reveal + реєстрація (email 2)'],[/^Ранній доступ 24 год/,'Ранній доступ 24 год (погодити)'],[/^\(email 3\)/,'Available now (email 3)'],[/^Останнє нагадування/,'Останнє нагадування (погодити)'],[/^Лист під подію: запуск/,'Запуск'],[/^Лист: нагадування|^Email: Валентин — нагадування/,'Нагадування: доставка до свята'],[/^Тизер адвента/,'Тизер'],[/^Лист «Адвент відкрито»/,'Адвент відкрито'],[/^Email: Lunar New Year/,'Запуск пари / LNY (APAC)']];
+const sendLab=t=>(SENDLAB.find(r=>r[0].test(t.t))||[0,t.t])[1];
+const isKey=t=>t.f.includes('send')||t.f.includes('dl')||t.f.includes('launch')||t.f.includes('mt')||(t.f.includes('mtok')&&/PDP/.test(t.t));
+function mailsAll(ls){
+  const rows=ls.filter(l=>!l.grey&&l.t0).map(l=>{const T=D.tasks.filter(t=>t.L===l.id&&visible(t));
+    const snd=T.filter(t=>t.f.includes('send')).sort((a,b)=>P(a.d)-P(b.d));if(!snd.length)return'';
+    const rd=T.filter(t=>t.f.includes('dl')&&/^Листи |^Лист під подію: тексти/.test(t.t)),ts=T.filter(t=>/^Schedule & test/.test(t.t));
+    const dl=a=>a.length?a.map(t=>fmt(P(t.e))).join(', '):'—';
+    return `<tr><td data-l="Дроп"><b>${esc(l.short)}</b></td><td class="d" data-l="Запуск">${fmt(P(l.t0))}</td><td class="d" data-l="Листи готові">${dl(rd)}</td><td class="d" data-l="Заплановані">${dl(ts)}</td><td data-l="Розсилки">${snd.map(t=>`<span class="chip">✉ ${fmt(P(t.d))} · ${esc(sendLab(t))}</span>`).join('')}</td></tr>`}).join('');
+  return `<details class="mo2" id="mailsall" style="margin:0 0 18px" open><summary>✉ Розсилки під дропи — усі запуски і дедлайни листів</summary><p class="note">Дати відправки листів по кожному дропу. «Листи готові» — дедлайн текстів і дизайну, «Заплановані» — дедлайн schedule &amp; test (посилання, UTM, сегменти). Відповідальні: Настя і Марія, розсилає Netpeak.</p><div class="tbl"><table class="stack mails"><thead><tr><th>Дроп</th><th>Запуск</th><th>Листи готові</th><th>Заплановані</th><th>Розсилки</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
+}
+function mailsOne(L){
+  const T=D.tasks.filter(t=>t.L===L.id&&visible(t)&&isKey(t)).sort((a,b)=>P(a.e)-P(b.e)||P(a.d)-P(b.d));
+  if(!T.length)return'';
+  return `<h3 style="margin:18px 0 6px">Листи і дедлайни до запуску</h3><p class="note">Коротко: що має бути готово і до якої дати, коли йдуть розсилки (✉). Повний план — у таблиці нижче.</p><div class="tbl" style="margin-bottom:18px"><table class="stack mails"><thead><tr><th>Дедлайн / дата</th><th class="n">T−</th><th>Що</th><th>Хто</th></tr></thead><tbody>`+
+   T.map(t=>{const snd=t.f.includes('send'),lch=t.f.includes('launch');const off=Math.round((P(t.e)-P(L.t0))/DAY);
+    return `<tr class="${snd?'snd':''}${lch?' lch':''}"><td class="d${snd?' snd':''}" data-l="Дата">${snd?'✉ ':''}${t.e!==t.d&&!snd?'до ':''}${fmt(P(t.e))}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Що"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td></tr>`}).join('')+'</tbody></table></div>';
+}
 function vLaunches(){
   const ls=D.launches.filter(l=>!(state.o==='A'&&l.id==='optB')&&!(state.o==='B'&&l.id==='optA'));
   if(!ls.find(l=>l.id===state.L))state.L=ls[0].id;
   const L=ls.find(l=>l.id===state.L);
   let h=`<div class="vh"><div><h2>Запуски 2027</h2><p class="note">Дати з Міро від 9.12.2026. План розраховано назад від дня запуску (T0) за вашим шаблоном Critical Path; погодження Medicom — 14 днів.</p></div></div><div class="lgrid">`+
   ls.map(l=>`<button class="lc${l.grey?' gr':''}" data-l="${l.id}" aria-pressed="${l.id===state.L}"><b>${l.t0?fmt(P(l.t0)):'без дати'}</b><span>${esc(l.short)}${l.tbd?' · дата TBD':''}${l.grey?' · немає даних':(()=>{const c=launchChecks(l);return c.some(x=>x[0]==='🔴')?' · 🔴':c.length?' · 🟠':''})()}</span></button>`).join('')+'</div>';
+  h+=mailsAll(ls);
   h+=`<h2 style="font-size:24px">${esc(L.name)}</h2><p class="note">${L.t0?'Запуск '+fmt(P(L.t0),1):''}${L.ev?' · подія '+fmt(P(L.ev),1):''} · ринки: ${esc(L.mk)} · ${({full:'нова версія, 6 місяців',pdp:'лише сторінка товару, 2 місяці',adv:'онлайн-формат',sep:'окремий план',opt:'опція'})[L.type]}</p><p>${esc(L.note)}</p>${L.risk&&!L.grey?`<div class="risk">${esc(L.risk)}</div>`:''}`;
+  if(L.t0&&!L.grey)h+=mailsOne(L);
   const T=D.tasks.filter(t=>t.L===L.id&&visible(t)).sort((a,b)=>P(a.d)-P(b.d));
   if(T.length){h+=`<div class="tbl"><table class="stack"><thead><tr><th>Дата</th><th class="n">T−</th><th>Задача</th><th>Хто</th><th class="n">Год</th><th>Примітка</th></tr></thead><tbody>`+
     T.map(t=>{const off=L.t0?Math.round((P(t.d)-P(L.t0))/DAY):'';return `<tr${t.k==='ms'?' class="ms"':''}><td class="d" data-l="Дата">${fmt(P(t.d))}${t.e!==t.d?'–'+fmt(P(t.e)):''}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Задача"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td><td class="n" data-l="Год">${hlab(t)}</td><td data-l="Примітка">${badges(t)}${esc(t.n)}</td></tr>`}).join('')+'</tbody></table></div>'}
@@ -904,7 +928,7 @@ function subBlock(me){const sl=SLUG[me];if(!sl)return '';
   const row=(file,label)=>{const u=ICS_BASE+file;const w=u.replace(/^https:/,'webcal:');
     return `<tr><td data-l="Що"><b>${label}</b></td><td data-l="Посилання"><a href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(w)}">Google</a> · <a href="https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(u)}&name=${encodeURIComponent('CORE — '+I18N.tr(me))}">Outlook</a> · <a href="${w}">Apple</a> · <button class="btn" data-cp="${u}" style="padding:2px 8px">Копіювати адресу</button></td></tr>`};
   let seen='';try{seen=localStorage.getItem('corecal-subseen')||''}catch(e){}
-  return `<details class="mo2" id="subd" style="margin:0 0 16px"${seen?'':' open'}><summary>Додати мої задачі у свій Google Календар (один раз)</summary><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.55"><li>Натисніть <b>Google</b> у рядку «Мої задачі без щотижневих» і в Google Календарі підтвердіть «Додати». Не відкрилося — натисніть «Копіювати адресу», у Google Календарі зліва «Інші календарі +» → «З URL» → вставте адресу.</li><li>Увімкніть нагадування: у Google Календарі Налаштування → календар «CORE — ${esc(me)} (без щотижневих)» → «Сповіщення про події на весь день» (наприклад, о 9:00 того ж дня) і «Сповіщення про події» (для п’ятничного «Відмітити виконане» о 16:00). Без цього кроку Google нічого не нагадує.</li><li>Готово. Нові задачі і зміни дат з’являються самі, але із запізненням до кількох годин. Галочки «виконано» ставте тут, на сайті: у Google Календарі їх не видно.</li></ol><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}</tbody></table></div></details>`}
+  return `<details class="mo2" id="subd" style="margin:0 0 16px"${seen?'':' open'}><summary>Додати мої задачі у свій Google Календар (один раз)</summary><ol style="margin:8px 0 10px;padding-left:20px;line-height:1.55"><li>Натисніть <b>Google</b> у рядку «Мої задачі без щотижневих» і в Google Календарі підтвердіть «Додати». Не відкрилося — натисніть «Копіювати адресу», у Google Календарі зліва «Інші календарі +» → «З URL» → вставте адресу.</li><li>Увімкніть нагадування: у Google Календарі Налаштування → календар «CORE — ${esc(me)} (без щотижневих)» → «Сповіщення про події на весь день» (наприклад, о 9:00 того ж дня) і «Сповіщення про події» (для п’ятничного «Відмітити виконане» о 16:00). Без цього кроку Google нічого не нагадує.</li><li>Готово. Нові задачі і зміни дат з’являються самі, але із запізненням до кількох годин. Галочки «виконано» ставте тут, на сайті: у Google Календарі їх не видно.</li></ol><div class="tbl"><table class="stack"><tbody>${row(sl+'-key.ics','Мої задачі без щотижневих')}${row(sl+'.ics','Усі мої задачі')}${row('team-key.ics','Команда: запуски, Medicom, дедлайни, рішення')}${row('drops-key.ics','Дропи: розсилки і дедлайни')}</tbody></table></div></details>`}
 
 // ---------- team communication ----------
 const CHG_V='2026-12-13x';

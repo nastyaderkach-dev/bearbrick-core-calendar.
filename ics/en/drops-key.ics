@@ -1,0 +1,1698 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — drops: emails and deadlines
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:15cc31b1@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:To Medicom: Project Brief — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 18.01 (14 days + 10 days of Japanese holidays). Send 24.12\, after
+  decision 22.12 and approval with Pavlo.\nCalendar: https://nastyaderkach-
+ dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4759bc4f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:To Medicom: pair PDP\, posts\, email banner — Valentine’s
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 11.01 (a week\, agreed 15.12 + 10 days of Japanese holidays). Send
+  24.12\, after approval with Pavlo: Japanese holidays from 26.12. For Vale
+ ntine’s we allow a week of Medicom time (decision 15.12) — answer befo
+ re launch 13.01.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-
+ core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:636c91f0@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270108
+SUMMARY:⏱ Valentine emails: copy and design — launch 14.01 and reminder
+  28.01 (banner from the Medicom package 24.12)
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nHours: 2.5\nCalendar: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launch
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0118d10d@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:To Medicom: colour sample — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 19.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8baf99@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:⏱ Pair PDP build on the site — published 13.01\, after the Medi
+ com answer · Valentine’s
+DESCRIPTION:Who: Developer\nHours: 8.5\nCalendar: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:296e1bc4@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:To Medicom: art direction and press release — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 22.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ebb318c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Medicom approved: pair PDP\, posts\, email banner — Valentine’s
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ddd6aba@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:⏱ Schedule & test: email 14.01 — link to the pair PDP\, UTM\, s
+ egments US / HK / APAC (LNY) · Valentine’s
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 0.5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:227cdda6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:⏱ Apply Medicom fixes to the PDP and creatives (if any) — befor
+ e launch 13.01 · Valentine’s
+DESCRIPTION:Who: Oleh\, Developer\nHours: 6\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:PDP live + ads + post — Valentine’s
+DESCRIPTION:Who: Vlad\, Maria\nHours: 4\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfef8ffe@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:To Medicom: Product design — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 27.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e27873@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:✉ Email: Lunar New Year (APAC) / Valentine’s pair Black + White
+  — launch (other markets)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nPair launch email th
+ e day after 13.01. The email banner is in the Medicom package 24.12. No di
+ scount\, like all communication.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6b1809@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:⏱ Schedule & test: reminder email 28.01 — delivery date before 
+ 14.02 (from Yulia) · Valentine’s
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 0.5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48d478b7@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:✉ Email: Valentine’s — reminder\, delivery before the holiday
+  (US)
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ccbafc@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:To Medicom: colour sample — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 05.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c13ef6a6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:To Medicom: art direction and press release — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 10.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8a81ac@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Basquiat
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.03 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc278ba@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:⏱ Drop emails: copy and design — email 1 Teaser\, email 2 Revea
+ l Product: Sign-up Phase\, email 3 Available now · Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37e69860@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Medicom approved: PDP\, SMM plan and posts\, ad creatives\, press p
+ hotos\, email banners (EN + 繁中) — Basquiat
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbcbd95c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270318
+SUMMARY:⏱ PDP build on the site\, QA 1 · Basquiat
+DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc02a9@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Basquiat
+DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc66b3c6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — links\, UTM\, languages\, sign-up segment · Basquiat
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0a7fb1@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Basquiat
+DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nMoved 15.12.2026: with Mari
+ a’s operational work (site\, Shopify\, emails\, SMM) this week was over 
+ 36 h.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calend
+ ar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8b098c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+SUMMARY:⏱ QA of the 2 site\, checkout test · Basquiat
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6770018b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:⏱ Upload drop ads to Meta and Google (drafts): UTM\, links\, mark
+ ets\, languages · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52bc9dd3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:⏱ Drop ads QA + go-live sign-off: teaser to the profile (T−14) 
+ and sign-up ads (T−7) · Basquiat
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2a391b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b6e25b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:⏱ Teaser ads: start promoting the teaser post to the Instagram pr
+ ofile (T−14…T−8)\, then sign-up ads from T−7 · Basquiat
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07eb3cce@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:⏱ Teaser: post (sign-up and ads for it start from T−7\, togethe
+ r with the page and email 2) · Basquiat
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42a8e0a7@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:⏱ Reveal: post + media mailing under embargo · Basquiat
+DESCRIPTION:Who: SMM\, Maria\nHours: 3.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f14f553@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3da43677@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Basqui
+ at
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 2.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:759e25ad@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Basquiat
+DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45c67754@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 28.04 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:LAUNCH: site\, email\, post\, ads · Basquiat
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 6\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c85c53@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3fb094@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:⏱ Drop page: sales start (Go Live) · Basquiat
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.0\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62adcd63@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
+ · Basquiat
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9a2d4d@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:⏱ Drop emails: copy and design — email 1 Teaser\, email 2 Revea
+ l Product: Sign-up Phase\, email 3 Available now · Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7df9860@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Medicom approved: PDP\, SMM plan and posts\, ad creatives\, press p
+ hotos\, email banners (EN + 繁中) — Summer colour
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23000c28@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270506
+SUMMARY:⏱ PDP build on the site\, QA 1 · Summer colour
+DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1d09d9@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Summer colour
+DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c935d5@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — links\, UTM\, languages\, sign-up segment · Summer colour
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f97d7557@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:To Medicom: Project Brief — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 20.05 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c32bf4f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Summer colour
+DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0213b5ca@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:⏱ QA of the 2 site\, checkout test · Summer colour
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8de5a494@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:⏱ Upload drop ads to Meta and Google (drafts): UTM\, links\, mark
+ ets\, languages · Summer colour
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0b846e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:⏱ Drop ads QA + go-live sign-off: teaser to the profile (T−14) 
+ and sign-up ads (T−7) · Summer colour
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0af4eb1a@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bec89069@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:⏱ Teaser ads: start promoting the teaser post to the Instagram pr
+ ofile (T−14…T−8)\, then sign-up ads from T−7 · Summer colour
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7080642d@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:⏱ Teaser: post (sign-up and ads for it start from T−7\, togethe
+ r with the page and email 2) · Summer colour
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7ac0d83@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:⏱ Reveal: post + media mailing under embargo · Summer colour
+DESCRIPTION:Who: SMM\, Maria\nHours: 3.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70ff9d21@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63dc5ad5@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:To Medicom: Product design — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 08.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6c77856@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Summer
+  colour
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 2.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fb9980@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Summer colour
+DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:LAUNCH: site\, email\, post\, ads · Summer colour
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 6\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4390b995@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Summer col
+ our
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d82628c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:⏱ Drop page: sales start (Go Live) · Summer colour
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.0\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72caeb6e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:To Medicom: pair PDP\, posts\, email banner (EN + 繁中) — Qixi
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 17.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8c3f1b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
+ · Summer colour
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d22d4ae@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:To Medicom: Project Brief — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 28.06 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56414911@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Medicom approved: pair PDP\, posts\, email banner (EN + 繁中) —
+  Qixi
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6021efcf@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270701
+SUMMARY:⏱ Pair PDP build on the site · Qixi
+DESCRIPTION:Who: Developer\nHours: 8.5\nCalendar: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e840733@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:⏱ Upload event ads (drafts) + QA · Qixi
+DESCRIPTION:Who: Vlad\nHours: 2.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5a23d2@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:To Medicom: colour sample — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 15.07 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d2da602@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270706
+SUMMARY:⏱ Event email: copy and design (banner from the Medicom package) 
+ · Qixi
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nHours: 2.5\nCalendar: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launch
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1742bd6d@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:To Medicom: Product design — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 16.07 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da9cf21a@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:⏱ Schedule & test: event email — PDP link\, UTM\, market segmen
+ ts · Qixi
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 0.5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4bc70e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:⏱ Event teaser post · Qixi
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + ads + post · Qixi
+DESCRIPTION:Who: Vlad\, SMM\, Maria\nHours: 4.5\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc79c8b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:✉ Event email: launch (the day after PDP live) · Qixi
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70f3355a@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:✉ Email: reminder — delivery before the holiday · Qixi
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8a3c30@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:To Medicom: art direction and press release — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 06.08 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813181b0@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:To Medicom: Project Brief — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 17.08 (14 days + 4 days of Japanese holidays). 4 days earlier: oth
+ erwise\, because of Japanese holidays\, the brief approval would come afte
+ r the Product design is sent.\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efad60c3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:To Medicom: colour sample — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\, Japanese holidays\nAppr
+ oval by 27.08 (14 days + 4 days of Japanese holidays)\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b66c9ff0@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:To Medicom: Product design — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 03.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399dc7b9@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:To Medicom: page design\, all 24 advent windows + ad creatives · A
+ dvent
+DESCRIPTION:Who: Mina\nHours: 2.5\nFlags: Medicom\nApproval by 10.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d87a7bf7@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:To Medicom: art direction and press release — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 15.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56242484@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Halloween
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 24.09 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e710bd19@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:⏱ Drop emails: copy and design — email 1 Teaser\, email 2 Revea
+ l Product: Sign-up Phase\, email 3 Available now · Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88dbc2f0@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Medicom approved: PDP\, SMM plan and posts\, ad creatives\, press p
+ hotos\, email banners (EN + 繁中) — Halloween
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a83c914@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270929
+SUMMARY:⏱ PDP build on the site\, QA 1 · Halloween
+DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7812f132@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:To Medicom: colour sample — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.10 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06fc2a4b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Halloween
+DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b81db866@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — links\, UTM\, languages\, sign-up segment · Halloween
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97744500@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Halloween
+DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47e2d934@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:⏱ Upload drop ads to Meta and Google (drafts): UTM\, links\, mark
+ ets\, languages · Halloween
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71854052@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271012
+SUMMARY:⏱ QA of the 2 site\, checkout test · Halloween
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01900c94@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:⏱ Drop ads QA + go-live sign-off: teaser to the profile (T−14) 
+ and sign-up ads (T−7) · Halloween
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b310af@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95de7fa3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:⏱ Teaser ads: start promoting the teaser post to the Instagram pr
+ ofile (T−14…T−8)\, then sign-up ads from T−7 · Halloween
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a62b5442@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:⏱ Teaser: post (sign-up and ads for it start from T−7\, togethe
+ r with the page and email 2) · Halloween
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf229a3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — Reissue
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 03.11 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c880e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:To Medicom: art direction and press release — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 04.11 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5bb971f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:⏱ Reveal: post + media mailing under embargo · Halloween
+DESCRIPTION:Who: SMM\, Maria\nHours: 3.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0be0e9d5@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0de0c77c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Hallow
+ een
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 2.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815ba8f1@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Halloween
+DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:LAUNCH: site\, email\, post\, ads · Halloween
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 6\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:563bc7cc@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e265f93@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271103
+SUMMARY:⏱ Drop emails: copy and design — email 1 Teaser\, email 2 Revea
+ l Product: Sign-up Phase\, email 3 Available now · Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28df1d91@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:⏱ Drop page: sales start (Go Live) · Halloween
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.0\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc1f272@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:⏱ Advent QA\, test on a phone · Advent
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e3ece54@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Medicom approved: PDP\, SMM plan and posts\, ad creatives\, press p
+ hotos\, email banners (EN + 繁中) — Reissue
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70bfc290@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
+ · Halloween
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02b4e3d8@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271111
+SUMMARY:⏱ PDP build on the site\, QA 1 · Reissue
+DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:841389ce@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271110
+SUMMARY:⏱ Advent emails: teaser and «Advent is open» — copy and desig
+ n (from the advent design)
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nHours: 2.5\nCalendar: ht
+ tps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launch
+ es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd37324@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Reissue
+DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a88d9fa3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — links\, UTM\, languages\, sign-up segment · Reissue
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1eab5fcf@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:⏱ Upload advent ads (drafts): UTM\, link to the page · Advent
+DESCRIPTION:Who: Vlad\nHours: 4\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19db2340@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Reissue
+DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3301837@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:⏱ Schedule & test: advent teaser and «Advent is open» — links
+ \, UTM\, segments
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 0.5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:⏱ Advent ads QA + go-live sign-off · Advent
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nMoved 15.12.2026: with 
+ Maria’s operational work (site\, Shopify\, emails\, SMM) this week was o
+ ver 36 h.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-ca
+ lendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:842e1985@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:⏱ QA of the 2 site\, checkout test · Reissue
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f833f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:✉ Advent teaser: post + email · Advent
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 1.5\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd08157e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:⏱ Upload drop ads to Meta and Google (drafts): UTM\, links\, mark
+ ets\, languages · Reissue
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ec2985@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:⏱ Drop ads QA + go-live sign-off: teaser to the profile (T−14) 
+ and sign-up ads (T−7) · Reissue
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c663280@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2838a455@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:⏱ Teaser ads: start promoting the teaser post to the Instagram pr
+ ofile (T−14…T−8)\, then sign-up ads from T−7 · Reissue
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51d0813f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:⏱ Teaser: post (sign-up and ads for it start from T−7\, togethe
+ r with the page and email 2) · Reissue
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9330928e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:⏱ Reveal: post + media mailing under embargo · Reissue
+DESCRIPTION:Who: SMM\, Maria\nHours: 3.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f22456ee@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98d292c3@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Reissu
+ e
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 2.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Advent start: window 1 · Advent
+DESCRIPTION:Who: Maria\, Vlad\nHours: 3\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f63148b@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:✉ “Advent is open” email — to subscribers (the cheapest tra
+ ffic to the page)
+DESCRIPTION:Who: Maria\, Netpeak\nHours: 0.5\nThe email design comes from t
+ he advent design (James and Oleh)\, approved by Medicom together with the 
+ page. Links with UTM.\nCalendar: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e4e01a@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Reissue
+DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:LAUNCH: site\, email\, post\, ads · Reissue
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 6\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e602a6@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ff0a94@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:⏱ Drop page: sales start (Go Live) · Reissue
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.0\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d18bca26@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:To Medicom: PDP\, SMM plan and posts\, ad creatives\, press photos\
+ , email banners (EN + 繁中) — CNY 2028
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 23.12 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed32e733@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
+ · Reissue
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab312817@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:⏱ Drop emails: copy and design — email 1 Teaser\, email 2 Revea
+ l Product: Sign-up Phase\, email 3 Available now · CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ed2688@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Medicom approved: PDP\, SMM plan and posts\, ad creatives\, press p
+ hotos\, email banners (EN + 繁中) — CNY 2028
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:700bd02c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271231
+SUMMARY:⏱ PDP build on the site\, QA 1 · CNY 2028
+DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97586ae1@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271230
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · CNY 2028
+DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0b3ab7@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — links\, UTM\, languages\, sign-up segment · CNY 2028
+DESCRIPTION:Who: Maria\, Nastya\, Netpeak\nHours: 2.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e34d3c7@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · CNY 2028
+DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adbf7591@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280107
+SUMMARY:⏱ QA of the 2 site\, checkout test · CNY 2028
+DESCRIPTION:Who: Developer\, Maria\nHours: 8.0\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3582b39@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280111
+SUMMARY:⏱ Upload drop ads to Meta and Google (drafts): UTM\, links\, mark
+ ets\, languages · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 5\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e78bc4e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:⏱ Drop ads QA + go-live sign-off: teaser to the profile (T−14) 
+ and sign-up ads (T−7) · CNY 2028
+DESCRIPTION:Who: Vlad\, Nastya\, Maria\nHours: 4.5\nCalendar: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5111bc56@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:✉ (email 1) Teaser for existing subscribers · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ab271e@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:⏱ Teaser ads: start promoting the teaser post to the Instagram pr
+ ofile (T−14…T−8)\, then sign-up ads from T−7 · CNY 2028
+DESCRIPTION:Who: Vlad\nHours: 2\nCalendar: https://nastyaderkach-dev.github
+ .io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3a6066@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:⏱ Teaser: post (sign-up and ads for it start from T−7\, togethe
+ r with the page and email 2) · CNY 2028
+DESCRIPTION:Who: SMM\nHours: 1\nCalendar: https://nastyaderkach-dev.github.
+ io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37cbfdda@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:⏱ Reveal: post + media mailing under embargo · CNY 2028
+DESCRIPTION:Who: SMM\, Maria\nHours: 3.5\nCalendar: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2669c0@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d81b9c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · CNY 20
+ 28
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 2.5\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc19588c@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · CNY 2028
+DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
+ kach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:LAUNCH: site\, email\, post\, ads · CNY 2028
+DESCRIPTION:Who: Vlad\, SMM\, Maria\, Nastya\nHours: 6\nCalendar: https://n
+ astyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2add11@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
+ ar (Task List: Newsletter — email 1 T−14\, email 2 T−7\, email 3 T0)
+ . Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io
+ /bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:174c687f@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:⏱ Drop page: sales start (Go Live) · CNY 2028
+DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.0\nPer Maria’s cale
+ ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
+ −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e602c8d2@core-calendar
+DTSTAMP:20261216T092156Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
+ · CNY 2028
+DESCRIPTION:Who: Netpeak\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

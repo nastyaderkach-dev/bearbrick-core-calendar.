@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:c138e1fd@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261222
 SUMMARY:No site changes until 21.12: gift peak
@@ -19,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba9ae36f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261217
 SUMMARY:Site: update the warranty to 3 years — warranty page\, FAQ\, PDP\
@@ -32,18 +32,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d8baf99@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270109
-SUMMARY:Pair PDP build on the site — published 13.01\, after the Medicom 
- answer · Valentine’s
+SUMMARY:⏱ Pair PDP build on the site — published 13.01\, after the Medi
+ com answer · Valentine’s
 DESCRIPTION:Who: Developer\nHours: 8.5\nCalendar: https://nastyaderkach-dev
  .github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce4bd86@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270121
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Valentine’s
@@ -53,18 +53,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:227cdda6@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Apply Medicom fixes to the PDP and creatives (if any) — before la
- unch 13.01 · Valentine’s
+SUMMARY:⏱ Apply Medicom fixes to the PDP and creatives (if any) — befor
+ e launch 13.01 · Valentine’s
 DESCRIPTION:Who: Oleh\, Developer\nHours: 3\nCalendar: https://nastyaderkac
  h-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9e5b7dd@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270131
 SUMMARY:Implementing CRO hypotheses on the site
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d03be584@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270128
 SUMMARY:Pop-up and footer form: “early access to every drop”
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c361629@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270130
 SUMMARY:Implementing SEO technical spec M1 on the site (after the Valentine
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe5d428@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:Shipping and returns: one main page per topic\, the rest — 301
@@ -108,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a60155ae@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 SUMMARY:Content inventory: export from Translate & Adapt\, word count\, pag
@@ -119,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:61359f25@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: Shopify integration\, test order\, attribution check again
@@ -130,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8e0b0cc@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270220
 SUMMARY:Implementing CRO hypotheses on the site
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa09119@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270226
 SUMMARY:PDP: layout from the template and content (James — sign-off only)
@@ -151,7 +151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70158050@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:Implementing internal linking and SEO copy
@@ -161,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c4c9415@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270309
 SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
@@ -172,7 +172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2f0814c2@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270318
 SUMMARY:繁中 technical setup (language not yet published): HK/TW/MO marke
@@ -184,17 +184,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbcbd95c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270318
-SUMMARY:PDP build on the site\, QA 1 · Basquiat
+SUMMARY:⏱ PDP build on the site\, QA 1 · Basquiat
 DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
  github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4be7b4c8@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:Import of the drop PDP translation (Translate & Adapt) + check of t
@@ -205,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb1711b9@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:Import of translations and images\, layout check: mobile\, cart\, c
@@ -216,17 +216,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17cc02a9@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
-SUMMARY:Drop waitlist form + tag in Yespo · Basquiat
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Basquiat
 DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a9add58b@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Medicom fixes (if any) + final QA + hreflang check
@@ -236,11 +236,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e0a7fb1@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270321
-SUMMARY:Drop checkout: unit limit per customer\, bot and fraud protection\,
-  test · Basquiat
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Basquiat
 DESCRIPTION:Who: Developer\, Maria\nHours: 4\nMoved 15.12.2026: with Maria
  ’s operational work (site\, Shopify\, emails\, SMM) this week was over 3
  6 h.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
@@ -249,17 +249,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8b098c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
-SUMMARY:QA of the 2 site\, checkout test · Basquiat
+SUMMARY:⏱ QA of the 2 site\, checkout test · Basquiat
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb56a38@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Site before the drop: remove sold-out products\, update banners and
@@ -270,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:44ced1d2@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:繁體中文 site live: HK\, TW\, Macau
@@ -280,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:364fcc76@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270414
 SUMMARY:PDP: layout from the template and content (James — sign-off only)
@@ -291,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df7ce55f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270428
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Basquiat
@@ -301,10 +301,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3da43677@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:The drop page appears on the site: reveal and sign-up · Basquiat
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Basqui
+ at
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.5\nPer Maria’s cale
  ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
  −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
@@ -313,18 +314,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:759e25ad@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
-  agree) · Basquiat
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Basquiat
 DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10faa997@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Developer on call on launch day: site\, payment\, waitlist · Basqu
@@ -335,10 +336,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3fb094@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:Drop page: sales start (Go Live) · Basquiat
+SUMMARY:⏱ Drop page: sales start (Go Live) · Basquiat
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nPer Maria’s calendar (Task L
  ist: Website — Launch Go Live T0\, Reveal: Sign-up Phase T−7). Owners:
   Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
@@ -347,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3893bbd6@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
@@ -358,7 +359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ff3f8b7f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270508
 SUMMARY:Implementing CRO hypotheses on the site
@@ -369,27 +370,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23000c28@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270506
-SUMMARY:PDP build on the site\, QA 1 · Summer colour
+SUMMARY:⏱ PDP build on the site\, QA 1 · Summer colour
 DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
  github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1d09d9@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
-SUMMARY:Drop waitlist form + tag in Yespo · Summer colour
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Summer colour
 DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9f8f20@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
 SUMMARY:Import of the drop PDP translation (Translate & Adapt) + check of t
@@ -400,28 +401,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c32bf4f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
-SUMMARY:Drop checkout: unit limit per customer\, bot and fraud protection\,
-  test · Summer colour
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Summer colour
 DESCRIPTION:Who: Developer\, Maria\nHours: 4\nCalendar: https://nastyaderka
  ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0213b5ca@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
-SUMMARY:QA of the 2 site\, checkout test · Summer colour
+SUMMARY:⏱ QA of the 2 site\, checkout test · Summer colour
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef48511b@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270522
 SUMMARY:Implementing CRO hypotheses on the site
@@ -431,7 +432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd6cf30@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Site before the drop: remove sold-out products\, update banners and
@@ -442,7 +443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4deb35e3@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270612
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Summer colour
@@ -452,11 +453,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f6c77856@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
-SUMMARY:The drop page appears on the site: reveal and sign-up · Summer col
- our
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Summer
+  colour
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.5\nPer Maria’s cale
  ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
  −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
@@ -465,18 +466,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fb9980@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
-  agree) · Summer colour
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Summer colour
 DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:596ad943@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Developer on call on launch day: site\, payment\, waitlist · Summe
@@ -487,10 +488,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d82628c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Drop page: sales start (Go Live) · Summer colour
+SUMMARY:⏱ Drop page: sales start (Go Live) · Summer colour
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nPer Maria’s calendar (Task L
  ist: Website — Launch Go Live T0\, Reveal: Sign-up Phase T−7). Owners:
   Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
@@ -499,7 +500,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:74e43136@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270619
 SUMMARY:Technical solution: a calendar page on the site (how windows open\,
@@ -510,7 +511,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc932505@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270626
 SUMMARY:Implementing CRO hypotheses on the site
@@ -520,17 +521,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6021efcf@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270701
-SUMMARY:Pair PDP build on the site · Qixi
+SUMMARY:⏱ Pair PDP build on the site · Qixi
 DESCRIPTION:Who: Developer\nHours: 8.5\nCalendar: https://nastyaderkach-dev
  .github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7730a4ad@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Import of the event PDP translation + check of the 繁中 version 
@@ -541,7 +542,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e8af80@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270712
 SUMMARY:Implementing CRO hypotheses on the site
@@ -552,7 +553,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c827cd14@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270730
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Qixi
@@ -562,7 +563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ae358c3@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270821
 SUMMARY:Implementing CRO hypotheses on the site
@@ -572,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0674d5de@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270909
 SUMMARY:PDP: layout from the template and content (James — sign-off only)
@@ -583,7 +584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:21e09ed1@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270925
 SUMMARY:Implementing CRO hypotheses on the site
@@ -593,7 +594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0498c5c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
@@ -604,17 +605,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a83c914@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270929
-SUMMARY:PDP build on the site\, QA 1 · Halloween
+SUMMARY:⏱ PDP build on the site\, QA 1 · Halloween
 DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
  github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bab0424b@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270930
 SUMMARY:Import of the drop PDP translation (Translate & Adapt) + check of t
@@ -625,17 +626,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:06fc2a4b@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271002
-SUMMARY:Drop waitlist form + tag in Yespo · Halloween
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Halloween
 DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39a15b39@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271022
 SUMMARY:Building the advent page to the design (windows by date\, mobile ve
@@ -647,28 +648,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97744500@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271007
-SUMMARY:Drop checkout: unit limit per customer\, bot and fraud protection\,
-  test · Halloween
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Halloween
 DESCRIPTION:Who: Developer\, Maria\nHours: 4\nCalendar: https://nastyaderka
  ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71854052@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271012
-SUMMARY:QA of the 2 site\, checkout test · Halloween
+SUMMARY:⏱ QA of the 2 site\, checkout test · Halloween
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:91c1e33c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Site before the drop: remove sold-out products\, update banners and
@@ -679,7 +680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a110dce@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271022
 SUMMARY:Implementing CRO hypotheses on the site
@@ -690,7 +691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea051fbe@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271020
 SUMMARY:PDP: layout from the template and content (James — sign-off only)
@@ -701,7 +702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bf1108a@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271111
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Halloween
@@ -711,10 +712,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0de0c77c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
-SUMMARY:The drop page appears on the site: reveal and sign-up · Halloween
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Hallow
+ een
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.5\nPer Maria’s cale
  ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
  −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
@@ -723,7 +725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ceb11be@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
@@ -734,18 +736,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815ba8f1@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
-SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
-  agree) · Halloween
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Halloween
 DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b1da76a@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:Developer on call on launch day: site\, payment\, waitlist · Hallo
@@ -756,10 +758,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:28df1d91@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
-SUMMARY:Drop page: sales start (Go Live) · Halloween
+SUMMARY:⏱ Drop page: sales start (Go Live) · Halloween
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nPer Maria’s calendar (Task L
  ist: Website — Launch Go Live T0\, Reveal: Sign-up Phase T−7). Owners:
   Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
@@ -768,37 +770,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fc1f272@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271104
-SUMMARY:Advent QA\, test on a phone · Advent
+SUMMARY:⏱ Advent QA\, test on a phone · Advent
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02b4e3d8@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271111
-SUMMARY:PDP build on the site\, QA 1 · Reissue
+SUMMARY:⏱ PDP build on the site\, QA 1 · Reissue
 DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
  github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbd37324@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
-SUMMARY:Drop waitlist form + tag in Yespo · Reissue
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · Reissue
 DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e0aaef2@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271108
 SUMMARY:Import of the drop PDP translation (Translate & Adapt) + check of t
@@ -809,28 +811,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19db2340@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271115
-SUMMARY:Drop checkout: unit limit per customer\, bot and fraud protection\,
-  test · Reissue
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · Reissue
 DESCRIPTION:Who: Developer\, Maria\nHours: 4\nCalendar: https://nastyaderka
  ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842e1985@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
-SUMMARY:QA of the 2 site\, checkout test · Reissue
+SUMMARY:⏱ QA of the 2 site\, checkout test · Reissue
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d35f14d@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271127
 SUMMARY:Implementing CRO hypotheses on the site
@@ -841,7 +843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dd9dacd7@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Site before the drop: remove sold-out products\, update banners and
@@ -852,7 +854,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:112491e2@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271218
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · Reissue
@@ -862,10 +864,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98d292c3@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
-SUMMARY:The drop page appears on the site: reveal and sign-up · Reissue
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · Reissu
+ e
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.5\nPer Maria’s cale
  ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
  −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
@@ -874,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38767366@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271209
 SUMMARY:PDP: layout from the template and content (James — sign-off only)
@@ -885,18 +888,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15e4e01a@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271207
-SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
-  agree) · Reissue
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · Reissue
 DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97032357@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Developer on call on launch day: site\, payment\, waitlist · Reiss
@@ -907,10 +910,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ff0a94@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
-SUMMARY:Drop page: sales start (Go Live) · Reissue
+SUMMARY:⏱ Drop page: sales start (Go Live) · Reissue
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nPer Maria’s calendar (Task L
  ist: Website — Launch Go Live T0\, Reveal: Sign-up Phase T−7). Owners:
   Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
@@ -919,7 +922,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7368169f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271218
 SUMMARY:Drop tracking: GA4\, Meta Pixel / CAPI\, waitlist and purchase even
@@ -930,7 +933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfed2f3c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271230
 SUMMARY:Implementing CRO hypotheses on the site
@@ -941,7 +944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e0f16af0@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271226
 SUMMARY:Import of the drop PDP translation (Translate & Adapt) + check of t
@@ -952,48 +955,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:700bd02c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271231
-SUMMARY:PDP build on the site\, QA 1 · CNY 2028
+SUMMARY:⏱ PDP build on the site\, QA 1 · CNY 2028
 DESCRIPTION:Who: Developer\nHours: 11\nCalendar: https://nastyaderkach-dev.
  github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97586ae1@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271230
-SUMMARY:Drop waitlist form + tag in Yespo · CNY 2028
+SUMMARY:⏱ Drop waitlist form + tag in Yespo · CNY 2028
 DESCRIPTION:Who: Developer\, Netpeak\nHours: 4\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e34d3c7@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280102
-SUMMARY:Drop checkout: unit limit per customer\, bot and fraud protection\,
-  test · CNY 2028
+SUMMARY:⏱ Drop checkout: unit limit per customer\, bot and fraud protecti
+ on\, test · CNY 2028
 DESCRIPTION:Who: Developer\, Maria\nHours: 4\nCalendar: https://nastyaderka
  ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adbf7591@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280105
 DTEND;VALUE=DATE:20280107
-SUMMARY:QA of the 2 site\, checkout test · CNY 2028
+SUMMARY:⏱ QA of the 2 site\, checkout test · CNY 2028
 DESCRIPTION:Who: Developer\, Maria\nHours: 5.5\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7dbf1ea2@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280106
 DTEND;VALUE=DATE:20280107
 SUMMARY:Site before the drop: remove sold-out products\, update banners and
@@ -1004,7 +1007,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:33154b98@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280208
 SUMMARY:Site code freeze: no CRO changes (T−7…T+7) · CNY 2028
@@ -1014,10 +1017,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d81b9c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
-SUMMARY:The drop page appears on the site: reveal and sign-up · CNY 2028
+SUMMARY:⏱ The drop page appears on the site: reveal and sign-up · CNY 20
+ 28
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nHours: 1.5\nPer Maria’s cale
  ndar (Task List: Website — Launch Go Live T0\, Reveal: Sign-up Phase T
  −7). Owners: Nastya and Maria.\nCalendar: https://nastyaderkach-dev.gith
@@ -1026,18 +1030,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc19588c@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
-SUMMARY:24 h early access for subscribers (not in Maria’s calendar — to
-  agree) · CNY 2028
+SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
+ — to agree) · CNY 2028
 DESCRIPTION:Who: Netpeak\, Developer\nHours: 1\nCalendar: https://nastyader
  kach-dev.github.io/bearbrick-core-calendar./?lang=en#me-dev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57a27cb6@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:Developer on call on launch day: site\, payment\, waitlist · CNY 2
@@ -1048,10 +1052,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:174c687f@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
-SUMMARY:Drop page: sales start (Go Live) · CNY 2028
+SUMMARY:⏱ Drop page: sales start (Go Live) · CNY 2028
 DESCRIPTION:Who: Nastya\, Maria\, Developer\nPer Maria’s calendar (Task L
  ist: Website — Launch Go Live T0\, Reveal: Sign-up Phase T−7). Owners:
   Nastya and Maria.\nCalendar: https://nastyaderkach-dev.github.io/bearbric
@@ -1060,7 +1064,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-dev@core-calendar
-DTSTAMP:20261215T101529Z
+DTSTAMP:20261216T092156Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

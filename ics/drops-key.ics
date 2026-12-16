@@ -1,0 +1,1878 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CORE calendar//UA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CORE — дропи: розсилки і дедлайни
+X-WR-TIMEZONE:Europe/Kyiv
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:15cc31b1@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:У Medicom: Project Brief — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ , японські свята\nПогодження до 18.01 (14 дні
+ в + 10 дн. японських свят). Надіслати 24.12\, п
+ ісля рішення 22.12 і затвердження з Павлом.
+ \nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-cal
+ endar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4759bc4f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:У Medicom: PDP пари\, пости\, банер листа — 
+ Валентин
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ , японські свята\nПогодження до 11.01 (тижде
+ нь\, домовились 15.12 + 10 дн. японських свят).
+  Надіслати 24.12\, після затвердження з Пав
+ лом: з 26.12 японські свята. На Валентина за
+ кладаємо тиждень роботи Medicom (рішення 15.12
+ ) — відповідь до запуску 13.01.\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:636c91f0@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270108
+SUMMARY:⏱ Листи Валентина: тексти і дизайн —
+  запуск 14.01 і нагадування 28.01 (банер — з п
+ акета Medicom 24.12)
+DESCRIPTION:Хто: Саймон\, Netpeak\, Настя\, Марія\nГо
+ дини: 2.5\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0118d10d@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:У Medicom: зразок кольору — Basquiat
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 19.01 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8baf99@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270109
+SUMMARY:⏱ Збірка PDP пари на сайті — публікац
+ ія 13.01\, після відповіді Medicom · Валентин
+DESCRIPTION:Хто: Розробник\nГодини: 8.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:296e1bc4@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Basqui
+ at
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 22.01 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ebb318c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Medicom погодив: PDP пари\, пости\, банер ли
+ ста — Валентин
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ddd6aba@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:⏱ Schedule & test: лист 14.01 — посилання на PDP
+  пари\, UTM\, сегменти US / HK / APAC (LNY) · Валенти
+ н
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:227cdda6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:⏱ Внести правки Medicom у PDP і креативи (
+ якщо є) — до запуску 13.01 · Валентин
+DESCRIPTION:Хто: Олег\, Розробник\nГодини: 6\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af39502e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:PDP live + реклама + пост — Валентин
+DESCRIPTION:Хто: Влад\, Марія\nГодини: 4\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfef8ffe@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:У Medicom: Product design — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 27.01 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e27873@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:✉ Email: Lunar New Year (APAC) / пара Валентина Blac
+ k + White — запуск (інші ринки)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1.0\n
+ Лист запуску пари наступного дня після 13
+ .01. Банер листа — у пакеті Medicom 24.12. Без зн
+ ижки\, як і вся комунікація.\nКалендар: https
+ ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6b1809@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:⏱ Schedule & test: лист-нагадування 28.01 — да
+ та доставки до 14.02 (від Юлі) · Валентин
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48d478b7@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:✉ Email: Валентин — нагадування\, доста
+ вка до свята (US)
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ccbafc@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:У Medicom: зразок кольору — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 05.03 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c13ef6a6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Літ
+ ній колір
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 10.03 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8a81ac@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Basquiat
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 12.03 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc278ba@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:⏱ Листи дропу: тексти і дизайн — email 1
+  Teaser\, email 2 Reveal Product: Sign-up Phase\, email 3 Available now ·
+  Basquiat
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37e69860@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
+ амні креативи\, прес-фото\, банери листів 
+ (EN + 繁中) — Basquiat
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbcbd95c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270318
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Basquiat
+DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc02a9@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Basquiat
+DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc66b3c6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — посилання\, UTM\, мови\, сегмент реє
+ страцій · Basquiat
+DESCRIPTION:Хто: Марія\, Настя\, Netpeak\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0a7fb1@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Basquiat
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nП
+ еренесено 15.12.2026: у Марії з операційною р
+ оботою (сайт\, Shopify\, листи\, SMM) цей тиждень
+  був понад 36 год.\nКалендар: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8b098c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Basquiat
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6770018b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:⏱ Завантажити оголошення дропу в Meta 
+ і Google (чернетки): UTM\, посилання\, ринки\, мо
+ ви · Basquiat
+DESCRIPTION:Хто: Влад\nГодини: 5\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52bc9dd3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:⏱ QA реклами дропу + апрув старту: тиз
+ ер у профіль (T−14) і реклама на реєстраці
+ ю (T−7) · Basquiat
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2a391b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3b6e25b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:⏱ Тизерна реклама: запуск просуванн
+ я тизер-посту в профіль Instagram (T−14…T−8)\, д
+ алі — реклама на реєстрацію з T−7 · Basquiat
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07eb3cce@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:⏱ Тизер: пост (реєстрація і реклама н
+ а неї стартують з T−7\, разом зі сторінкою
+  і email 2) · Basquiat
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42a8e0a7@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:⏱ Reveal: пост + розсилка медіа під емба
+ рго · Basquiat
+DESCRIPTION:Хто: SMM\, Марія\nГодини: 3.5\nКалендар: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f14f553@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3da43677@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 2.5\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:759e25ad@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · B
+ asquiat
+DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45c67754@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Літній колір
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 28.04 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3021a@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ba
+ squiat
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c85c53@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3fb094@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Basquiat
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 1.0\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62adcd63@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:✉ Останнє нагадування (лист) (немає в
+  календарі Марії — погодити) · Basquiat
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9a2d4d@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270428
+SUMMARY:⏱ Листи дропу: тексти і дизайн — email 1
+  Teaser\, email 2 Reveal Product: Sign-up Phase\, email 3 Available now ·
+  Літній колір
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7df9860@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
+ амні креативи\, прес-фото\, банери листів 
+ (EN + 繁中) — Літній колір
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23000c28@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270506
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Літній кол
+ ір
+DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1d09d9@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Літні
+ й колір
+DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94c935d5@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — посилання\, UTM\, мови\, сегмент реє
+ страцій · Літній колір
+DESCRIPTION:Хто: Марія\, Настя\, Netpeak\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f97d7557@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:У Medicom: Project Brief — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 20.05 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c32bf4f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Літній колір
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0213b5ca@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Літній колір
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8de5a494@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:⏱ Завантажити оголошення дропу в Meta 
+ і Google (чернетки): UTM\, посилання\, ринки\, мо
+ ви · Літній колір
+DESCRIPTION:Хто: Влад\nГодини: 5\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0b846e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:⏱ QA реклами дропу + апрув старту: тиз
+ ер у профіль (T−14) і реклама на реєстраці
+ ю (T−7) · Літній колір
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0af4eb1a@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Літній ко
+ лір
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bec89069@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:⏱ Тизерна реклама: запуск просуванн
+ я тизер-посту в профіль Instagram (T−14…T−8)\, д
+ алі — реклама на реєстрацію з T−7 · Літні
+ й колір
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7080642d@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:⏱ Тизер: пост (реєстрація і реклама н
+ а неї стартують з T−7\, разом зі сторінкою
+  і email 2) · Літній колір
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7ac0d83@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:⏱ Reveal: пост + розсилка медіа під емба
+ рго · Літній колір
+DESCRIPTION:Хто: SMM\, Марія\nГодини: 3.5\nКалендар: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70ff9d21@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Літній кол
+ ір
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63dc5ad5@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:У Medicom: Product design — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 08.06 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6c77856@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 2.5\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fb9980@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · 
+ Літній колір
+DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1195ee72@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Л
+ ітній колір
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4390b995@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Літні
+ й колір
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d82628c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Літній колір
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 1.0\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72caeb6e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:У Medicom: PDP пари\, пости\, банер листа (EN +
+  繁中) — Qixi
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 17.06 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8c3f1b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:✉ Останнє нагадування (лист) (немає в
+  календарі Марії — погодити) · Літній ко
+ лір
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d22d4ae@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:У Medicom: Project Brief — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 28.06 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56414911@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Medicom погодив: PDP пари\, пости\, банер ли
+ ста (EN + 繁中) — Qixi
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6021efcf@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270701
+SUMMARY:⏱ Збірка PDP пари на сайті · Qixi
+DESCRIPTION:Хто: Розробник\nГодини: 8.5\nКалендар
+ : https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e840733@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:⏱ Завантажити оголошення події (чер
+ нетки) + QA · Qixi
+DESCRIPTION:Хто: Влад\nГодини: 2.5\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5a23d2@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:У Medicom: зразок кольору — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 15.07 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d2da602@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270706
+SUMMARY:⏱ Лист під подію: тексти і дизайн (ба
+ нер — з пакета Medicom) · Qixi
+DESCRIPTION:Хто: Саймон\, Netpeak\, Настя\, Марія\nГо
+ дини: 2.5\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1742bd6d@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:У Medicom: Product design — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 16.07 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da9cf21a@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:⏱ Schedule & test: лист під подію — посилан
+ ня на PDP\, UTM\, сегменти ринків · Qixi
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4bc70e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:⏱ Пост-тизер події · Qixi
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8474d6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:PDP live + реклама + пост · Qixi
+DESCRIPTION:Хто: Влад\, SMM\, Марія\nГодини: 4.5\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc79c8b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:✉ Лист під подію: запуск (наступного 
+ дня після PDP live) · Qixi
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70f3355a@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:✉ Лист: нагадування — доставка до св
+ ята · Qixi
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 1.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8a3c30@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Hallow
+ een
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 06.08 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813181b0@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:У Medicom: Project Brief — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ , японські свята\nПогодження до 17.08 (14 дні
+ в + 4 дн. японських свят). На 4 дн. раніше: ін
+ акше через японські свята погодження бр
+ ифу прийде після відправки Product design.\nКал
+ ендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#
+ launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efad60c3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:У Medicom: зразок кольору — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ , японські свята\nПогодження до 27.08 (14 дні
+ в + 4 дн. японських свят)\nКалендар: https://nasty
+ aderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b66c9ff0@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:У Medicom: Product design — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 03.09 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399dc7b9@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:У Medicom: дизайн сторінки\, усі 24 вікна а
+ двента + рекламні креативи · Адвент
+DESCRIPTION:Хто: Міна\nГодини: 2.5\nПозначки: Medicom\
+ nПогодження до 10.09 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d87a7bf7@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — Пер
+ евипуск
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 15.09 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56242484@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Halloween
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 24.09 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e710bd19@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270925
+SUMMARY:⏱ Листи дропу: тексти і дизайн — email 1
+  Teaser\, email 2 Reveal Product: Sign-up Phase\, email 3 Available now ·
+  Halloween
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88dbc2f0@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
+ амні креативи\, прес-фото\, банери листів 
+ (EN + 繁中) — Halloween
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a83c914@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270929
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Halloween
+DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7812f132@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:У Medicom: зразок кольору — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 12.10 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06fc2a4b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271002
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Halloween
+DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b81db866@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — посилання\, UTM\, мови\, сегмент реє
+ страцій · Halloween
+DESCRIPTION:Хто: Марія\, Настя\, Netpeak\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97744500@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Halloween
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47e2d934@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271010
+SUMMARY:⏱ Завантажити оголошення дропу в Meta 
+ і Google (чернетки): UTM\, посилання\, ринки\, мо
+ ви · Halloween
+DESCRIPTION:Хто: Влад\nГодини: 5\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71854052@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271012
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Halloween
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01900c94@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:⏱ QA реклами дропу + апрув старту: тиз
+ ер у профіль (T−14) і реклама на реєстраці
+ ю (T−7) · Halloween
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b310af@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95de7fa3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:⏱ Тизерна реклама: запуск просуванн
+ я тизер-посту в профіль Instagram (T−14…T−8)\, д
+ алі — реклама на реєстрацію з T−7 · Halloween
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a62b5442@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:⏱ Тизер: пост (реєстрація і реклама н
+ а неї стартують з T−7\, разом зі сторінкою
+  і email 2) · Halloween
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf229a3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — Перевипуск
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 03.11 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c880e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:У Medicom: арт-дирекшн і прес-реліз — CNY 20
+ 28
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 04.11 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5bb971f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:⏱ Reveal: пост + розсилка медіа під емба
+ рго · Halloween
+DESCRIPTION:Хто: SMM\, Марія\nГодини: 3.5\nКалендар: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0be0e9d5@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0de0c77c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 2.5\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815ba8f1@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · H
+ alloween
+DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb66ab6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · Ha
+ lloween
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:563bc7cc@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e265f93@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271103
+SUMMARY:⏱ Листи дропу: тексти і дизайн — email 1
+  Teaser\, email 2 Reveal Product: Sign-up Phase\, email 3 Available now ·
+  Перевипуск
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28df1d91@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Halloween
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 1.0\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc1f272@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:⏱ QA адвента\, тест на телефоні · Адве
+ нт
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e3ece54@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
+ амні креативи\, прес-фото\, банери листів 
+ (EN + 繁中) — Перевипуск
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70bfc290@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:✉ Останнє нагадування (лист) (немає в
+  календарі Марії — погодити) · Halloween
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02b4e3d8@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271111
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · Перевипуск
+DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:841389ce@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271110
+SUMMARY:⏱ Листи адвента: тизер і «Адвент від
+ крито» — тексти і дизайн (з дизайну адве
+ нта)
+DESCRIPTION:Хто: Саймон\, Netpeak\, Настя\, Марія\nГо
+ дини: 2.5\nКалендар: https://nastyaderkach-dev.github.io/bearb
+ rick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd37324@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271108
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · Перев
+ ипуск
+DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a88d9fa3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — посилання\, UTM\, мови\, сегмент реє
+ страцій · Перевипуск
+DESCRIPTION:Хто: Марія\, Настя\, Netpeak\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1eab5fcf@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271114
+SUMMARY:⏱ Завантажити оголошення адвента (ч
+ ернетки): UTM\, посилання на сторінку · Адв
+ ент
+DESCRIPTION:Хто: Влад\nГодини: 4\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19db2340@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ Перевипуск
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3301837@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:⏱ Schedule & test: тизер адвента і «Адвент в
+ ідкрито» — посилання\, UTM\, сегменти
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f76e83e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:⏱ QA реклами адвента + апрув старту · 
+ Адвент
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Перенесено 15.12.2026: у Марії з операційною 
+ роботою (сайт\, Shopify\, листи\, SMM) цей тижден
+ ь був понад 36 год.\nКалендар: https://nastyaderkach-d
+ ev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:842e1985@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · Перевипуск
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f833f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:✉ Тизер адвента: пост + лист · Адвент
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 1.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd08157e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:⏱ Завантажити оголошення дропу в Meta 
+ і Google (чернетки): UTM\, посилання\, ринки\, мо
+ ви · Перевипуск
+DESCRIPTION:Хто: Влад\nГодини: 5\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ec2985@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:⏱ QA реклами дропу + апрув старту: тиз
+ ер у профіль (T−14) і реклама на реєстраці
+ ю (T−7) · Перевипуск
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c663280@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:✉ (email 1) Teaser for existing subscribers · Перевипус
+ к
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2838a455@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:⏱ Тизерна реклама: запуск просуванн
+ я тизер-посту в профіль Instagram (T−14…T−8)\, д
+ алі — реклама на реєстрацію з T−7 · Перев
+ ипуск
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51d0813f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:⏱ Тизер: пост (реєстрація і реклама н
+ а неї стартують з T−7\, разом зі сторінкою
+  і email 2) · Перевипуск
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9330928e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:⏱ Reveal: пост + розсилка медіа під емба
+ рго · Перевипуск
+DESCRIPTION:Хто: SMM\, Марія\nГодини: 3.5\nКалендар: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f22456ee@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98d292c3@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 2.5\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e967e198@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Старт адвента: вікно 1 · Адвент
+DESCRIPTION:Хто: Марія\, Влад\nГодини: 3\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f63148b@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:✉ Лист «Адвент відкрито» — підписни
+ кам (найдешевший трафік на сторінку)
+DESCRIPTION:Хто: Марія\, Netpeak\nГодини: 0.5\nДизайн 
+ листа — з дизайну адвента (Джеймс і Олег)
+ \, погоджено Medicom разом зі сторінкою. Поси
+ лання з UTM.\nКалендар: https://nastyaderkach-dev.github.io/
+ bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e4e01a@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · 
+ Перевипуск
+DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb83df2@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · П
+ еревипуск
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15e602a6@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · Перев
+ ипуск
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ff0a94@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · Перевипуск
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 1.0\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d18bca26@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:У Medicom: PDP\, план і пости SMM\, рекламні к
+ реативи\, прес-фото\, банери листів (EN + 繁
+ 中) — CNY 2028
+DESCRIPTION:Хто: Міна\nГодини: 1.5\nПозначки: Medicom\
+ nПогодження до 23.12 (14 днів)\nКалендар: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed32e733@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:✉ Останнє нагадування (лист) (немає в
+  календарі Марії — погодити) · Перевипус
+ к
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab312817@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:⏱ Листи дропу: тексти і дизайн — email 1
+  Teaser\, email 2 Reveal Product: Sign-up Phase\, email 3 Available now ·
+  CNY 2028
+DESCRIPTION:Хто: Netpeak\, Настя\, Марія\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ed2688@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Medicom погодив: PDP\, план і пости SMM\, рекл
+ амні креативи\, прес-фото\, банери листів 
+ (EN + 繁中) — CNY 2028
+DESCRIPTION:Хто: Medicom\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:700bd02c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271231
+SUMMARY:⏱ Збірка PDP на сайті\, QA 1 · CNY 2028
+DESCRIPTION:Хто: Розробник\nГодини: 11\nКалендар:
+  https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97586ae1@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271230
+SUMMARY:⏱ Форма waitlist дропу + тег у Yespo · CNY 2028
+DESCRIPTION:Хто: Розробник\, Netpeak\nГодини: 4\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0b3ab7@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:⏱ Schedule & test emails: email 1 (T−14)\, email 2 (T−7)\, em
+ ail 3 (T0) — посилання\, UTM\, мови\, сегмент реє
+ страцій · CNY 2028
+DESCRIPTION:Хто: Марія\, Настя\, Netpeak\nГодини: 2.0\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e34d3c7@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
+SUMMARY:⏱ Чекаут дропу: ліміт штук на покупц
+ я\, захист від ботів і шахрайства\, тест · 
+ CNY 2028
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 5.5\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adbf7591@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280107
+SUMMARY:⏱ QA 2 сайту\, тест оформлення замовле
+ ння · CNY 2028
+DESCRIPTION:Хто: Розробник\, Марія\nГодини: 8.0\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3582b39@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280111
+SUMMARY:⏱ Завантажити оголошення дропу в Meta 
+ і Google (чернетки): UTM\, посилання\, ринки\, мо
+ ви · CNY 2028
+DESCRIPTION:Хто: Влад\nГодини: 5\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e78bc4e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:⏱ QA реклами дропу + апрув старту: тиз
+ ер у профіль (T−14) і реклама на реєстраці
+ ю (T−7) · CNY 2028
+DESCRIPTION:Хто: Влад\, Настя\, Марія\nГодини: 4.5\n
+ Календар: https://nastyaderkach-dev.github.io/bearbrick-core-calen
+ dar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5111bc56@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:✉ (email 1) Teaser for existing subscribers · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ab271e@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:⏱ Тизерна реклама: запуск просуванн
+ я тизер-посту в профіль Instagram (T−14…T−8)\, д
+ алі — реклама на реєстрацію з T−7 · CNY 2028
+DESCRIPTION:Хто: Влад\nГодини: 2\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3a6066@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:⏱ Тизер: пост (реєстрація і реклама н
+ а неї стартують з T−7\, разом зі сторінкою
+  і email 2) · CNY 2028
+DESCRIPTION:Хто: SMM\nГодини: 1\nКалендар: https://nastyad
+ erkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37cbfdda@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:⏱ Reveal: пост + розсилка медіа під емба
+ рго · CNY 2028
+DESCRIPTION:Хто: SMM\, Марія\nГодини: 3.5\nКалендар: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e2669c0@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d81b9c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:⏱ Сторінка дропу з’являється на сай
+ ті: reveal і реєстрація (sign-up) · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 2.5\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc19588c@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:✉ Ранній доступ 24 год для підписникі
+ в (немає в календарі Марії — погодити) · C
+ NY 2028
+DESCRIPTION:Хто: Netpeak\, Розробник\nГодини: 1\nКале
+ ндар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#la
+ unches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b6a2b8@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:ЗАПУСК: сайт\, лист\, пост\, реклама · CN
+ Y 2028
+DESCRIPTION:Хто: Влад\, SMM\, Марія\, Настя\nГодини:
+  6\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea2add11@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:✉ (email 3) Available now CTA: take me to the store · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Netpeak\nГодини: 1.0\n
+ За календарем Марії (Task List: Newsletter — email 1 T
+ −14\, email 2 T−7\, email 3 T0). Відповідальні: Наст
+ я і Марія.\nКалендар: https://nastyaderkach-dev.github.io/b
+ earbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:174c687f@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:⏱ Сторінка дропу: старт продажу (Go Live
+ ) · CNY 2028
+DESCRIPTION:Хто: Настя\, Марія\, Розробник\nГоди
+ ни: 1.0\nЗа календарем Марії (Task List: Website — La
+ unch Go Live T0\, Reveal: Sign-up Phase T−7). Відповідальні
+ : Настя і Марія.\nКалендар: https://nastyaderkach-dev.g
+ ithub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e602c8d2@core-calendar
+DTSTAMP:20261216T092144Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:✉ Останнє нагадування (лист) (немає в
+  календарі Марії — погодити) · CNY 2028
+DESCRIPTION:Хто: Netpeak\nКалендар: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./#launches
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
