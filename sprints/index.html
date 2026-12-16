@@ -87,6 +87,9 @@ details.ppl>summary{cursor:pointer;font-weight:800;font-stretch:112%;padding:10p
 .tb .ok{color:var(--ok);font-weight:800}.tb .bad{color:var(--red)}
 .tb tr.dn td{color:var(--mut)}.tb tr.dn td:nth-child(2){text-decoration:line-through}
 .tb tr.gr td{font-weight:800;font-stretch:112%;padding-top:14px;border-bottom:1px solid var(--ink)}.tb tr.gr.bad td{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.chip{border:1px solid var(--line);padding:1px 7px;font-size:12px;color:var(--mut);white-space:nowrap}
+.chip.ok{color:var(--ok);border-color:var(--ok)}.chip.bad{color:var(--red);border-color:var(--red);font-weight:700}.chip.miss{border-style:dashed}
 .rules{margin:0;padding-left:18px;font-size:14px}
 .sp span{min-height:0!important}
 @media(max-width:640px){.tb .mm{display:none}}
@@ -282,6 +285,23 @@ function roadmap(){
 }
 
 
+// ---------- «Листи і сторінки»: every drop e-mail and page with its preparation steps in one row ----------
+const MSTEP=[['тексти і дизайн',t=>/тексти і дизайн/i.test(t.t)&&/[Лл]ист/.test(t.t)],['Medicom',t=>/^Medicom погодив/.test(t.t)],['schedule & test',t=>/^Schedule & test/.test(t.t)]];
+const PSTEP=[['бриф / тексти',t=>/^(Бриф PDP|Тексти: PDP|Концепція адвента: ідея)/.test(t.t)],['макет',t=>/^(PDP: макет|Дизайн адвента: сторінка)/.test(t.t)],['Medicom',t=>/^Medicom погодив/.test(t.t)],['збірка',t=>/^(Збірка PDP|Форма waitlist|Програмування сторінки)/.test(t.t)]];
+function prepRows(from,to){
+  const ev=D.tasks.filter(t=>(t.f.includes('send')||t.f.includes('page'))&&dropOf(t)&&P(t.e)>=from&&P(t.e)<=to&&(!S.L||dropOf(t)===S.L)).sort((x,y)=>P(x.e)-P(y.e));
+  const chip=(name,t,req)=>{if(!t)return req?`<span class="chip miss">${name}: немає</span>`:'';const dn=done(t),lt=!dn&&P(t.e)<TODAY;
+    return `<span class="chip${dn?' ok':lt?' bad':''}" title="${esc(t.t)}">${name} ${t.e!==t.d?fmt(P(t.d))+'–':''}${fmt(P(t.e))}${dn?' ✓':lt?' !':''}</span>`};
+  return ev.map(e=>{const L=dropOf(e),isP=e.f.includes('page');
+    const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id);
+    const last=f=>pool.filter(f).sort((x,y)=>P(y.e)-P(x.e))[0];
+    const steps=(isP?PSTEP:MSTEP).map(([n,f])=>chip(n,last(f)));
+    const prep=D.tasks.find(t=>t.f.includes(isP?'pageprep':'mailprep')&&dropOf(t)===L&&t.t.includes((isP?'(сторінка ':'(розсилка ')+fmt(P(e.e))+')'));
+    steps.push(chip(isP?'підготовка сторінки':'підготовка листа',prep,1));
+    const name=isP?'Сторінка: '+e.t.replace(/ — .*$/,'').replace(/^Сторінка дропу з’являється на сайті: /,''):'Лист: '+e.t.replace(/^Email: /,'').replace(/ \(немає в календарі Марії — погодити\)/,' (погодити з Марією)');
+    return `<tr><td class="dd">${fmt(P(e.e))}</td><td><b>${esc(LN(L))}</b> · ${esc(name.slice(0,90))}${done(e)?' <span class="ok">✓</span>':''}<div class="chips">${steps.join('')}</div></td></tr>`}).join('');
+}
+
 // ---------- «Мої задачі»: one person, one sprint, by week — the default view for the team ----------
 function renderMe(cur){
   const ppl=D.people.filter(p=>p!=='Medicom');
@@ -362,6 +382,7 @@ function render(){
    for(const c of (D.closures||[]).filter(c=>P(c.d)<=b&&P(c.e)>=a))w.push('Medicom не відповідає '+fmt(P(c.d))+'–'+fmt(P(c.e)));
    if(a<=CREA_PAUSE[1]&&b>=CREA_PAUSE[0])w.push('нових креативів не робимо 21.12–03.01 (крім Валентина)');
    if(w.length)h+=`<p class="alert">⚠ ${w.map(esc).join(' · ')}</p>`}
+  {const rows=prepRows(a,spB(Math.min(i+2,NS-1)));h+=`<h3 class="sh">Листи і сторінки дропів · ${fmt(a)}–${fmt(spB(Math.min(i+2,NS-1)))}</h3>${rows?`<table class="tb"><tbody>${rows}</tbody></table>`:'<p class="empty">У ці 6 тижнів листів і сторінок дропів немає.</p>'}`}
   // checkpoints
   const cell=t=>done(t)?'<span class="ok">✓</span>':P(t.e)<TODAY?'<b class="bad">прострочено</b>':(ST[t.id]||{}).s==='doing'?'в роботі':'';
   if(gs.length){h+=`<h3 class="sh">Контрольні точки</h3><table class="tb"><tbody>${[...gs].sort((x,y)=>P(x.t.e)-P(y.t.e)).map(g=>{const t=g.t;const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
