@@ -215,6 +215,16 @@ td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
 .lc[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .lc b{display:block;font-stretch:112%;font-weight:800;font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
 .lc span{font-size:13px}
+.pass{display:grid;grid-template-columns:minmax(9em,13em) 1fr;border-top:2px solid var(--ink);margin:6px 0 4px}
+.pass>div{padding:7px 10px 7px 0;border-bottom:1px solid var(--line)}
+.pass>div:nth-child(odd){font-weight:700}
+.ph{border-top:1px solid var(--line)}
+.ph>summary{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:10px 0;cursor:pointer;font-weight:700}
+.ph .bar{flex:0 0 120px;height:8px;background:var(--line);align-self:center}
+.ph .bar i{display:block;height:100%;background:var(--ink)}
+.ph .sm{font-weight:400;font-size:13px;color:var(--mut)}
+.ph .od{color:var(--red);font-weight:700}
+@media(max-width:640px){.pass{grid-template-columns:1fr}.pass>div:nth-child(odd){padding-bottom:0;border-bottom:0}}
 .mails td.snd{color:#a35200;font-weight:700}
 .mails tr.snd td{background:color-mix(in srgb,#e07a00 9%,var(--bg))}
 .mails tr.lch td{font-weight:800}
@@ -414,6 +424,7 @@ function budDays(){
     else if(l.type==='pdp'){const ev=l.ev?P(l.ev):t0+21*DAY;let dl=ev-7*DAY;const gw=(new Date(dl).getUTCDay()+6)%7;if(gw>4)dl-=(gw-4)*DAY;
       over.push({n:`${l.short}: кампанія до свята (до дедлайну доставки ${fmt(dl)})`,k:'drop',a:t0,b:dl,v:l.id==='qixi'?100:150,L:l.id})}
     else if(l.type==='adv'){over.push({n:`${l.short}: трафік на сторінку адвента, 24 дні (окремий бюджет)`,k:'adv',a:t0,b:t0+23*DAY,v:+BUD.advDay,L:l.id})}}
+  window.__OVER=over;
   for(let d=S;d<=E;d+=DAY){const dt=new Date(d);const key=dt.getUTCFullYear()+'-'+String(dt.getUTCMonth()+1).padStart(2,'0');
     let base=+BUD.base[key]||0;
     if(d>=P('2026-12-21')&&d<=P('2026-12-31'))base=Math.round(base*0.9);
@@ -610,6 +621,42 @@ function mailsOne(L){
    T.map(t=>{const snd=t.f.includes('send'),lch=t.f.includes('launch');const off=Math.round((P(t.e)-P(L.t0))/DAY);
     return `<tr class="${snd?'snd':''}${lch?' lch':''}"><td class="d${snd?' snd':''}" data-l="Дата">${snd?'✉ ':''}${t.e!==t.d&&!snd?'до ':''}${fmt(P(t.e))}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Що"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td></tr>`}).join('')+'</tbody></table></div>';
 }
+function passport(L){
+  const pp=L.pass;const ov=(window.__OVER||[]).filter(o=>o.L===L.id);
+  const ads=ov.reduce((a,o)=>a+o.v*(Math.round((o.b-o.a)/DAY)+1),0);
+  const T=D.tasks.filter(t=>t.L===L.id&&visible(t));const today=P(D.today);
+  const dn=T.filter(t=>isDone(t.id)).length,od=T.filter(t=>!isDone(t.id)&&P(t.e)<today&&t.k!=='freeze').length;
+  const nx=T.filter(t=>!isDone(t.id)&&P(t.e)>=today&&t.k!=='freeze').sort((a,b)=>P(a.e)-P(b.e))[0];
+  const days=Math.round((P(L.t0)-today)/DAY);
+  let h=`<h3 style="margin:16px 0 4px">Паспорт дропу</h3><p class="note"><span>${days>0?'До запуску '+days+' дн.':days===0?'Запуск сьогодні':'Запуск минув'}</span> · <span>виконано ${dn} з ${T.length} задач</span>${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${nx?` · <span>найближчий дедлайн: ${fmt(P(nx.e))}</span> — <span>${esc(nx.t)}</span>`:''}</p>`;
+  const rows=(pp?pp.rows:[]).slice();
+  if(ads)rows.push(['Бюджет реклами в календарі',`≈$${Math.round(ads).toLocaleString('uk-UA')} понад базу Core (вкладка «Бюджет»)`]);
+  if(rows.length)h+=`<div class="pass">${rows.map(r=>`<div>${esc(r[0])}</div><div>${esc(r[1])}</div>`).join('')}</div>`;
+  if(pp&&pp.open&&pp.open.length)h+=`<div class="risk"><b>Відкриті питання:</b> ${pp.open.map(esc).join(' · ')}</div>`;
+  if(pp&&pp.src)h+=`<p class="note">Джерело: ${esc(pp.src)}.</p>`;
+  return h;
+}
+const PHASES=[['prep','Продукт, бриф і рішення'],['cont','Контент і креативи'],['mt','Погодження Medicom'],['site','Сайт і листи'],['ads','Реклама'],['pr','PR і креатори'],['go','Тизер → reveal → запуск (T−14…T0)'],['after','Після запуску']];
+function phaseOf(t,L){const t0=P(L.t0),d=P(t.d);
+  if(t.s==='mt')return 'mt';
+  if(d>t0||t.s==='rep')return 'after';
+  if(d>=t0-14*DAY)return 'go';
+  if(t.s==='prod'||t.f.includes('decision')||/^(Цілі дропу|Затвердити|Початковий бриф|Бриф:|Механіка|Ідеї і референси|Концепція)/.test(t.t))return 'prep';
+  if(['smm','drop','crea'].includes(t.s))return 'cont';
+  if(['site','email','loc'].includes(t.s))return 'site';
+  if(['meta','gads','bud'].includes(t.s))return 'ads';
+  if(t.s==='pr')return 'pr';
+  return 'prep';}
+function phases(L){
+  const T=D.tasks.filter(t=>t.L===L.id&&visible(t)&&t.k!=='freeze').sort((a,b)=>P(a.e)-P(b.e)||P(a.d)-P(b.d));const today=P(D.today);
+  let h=`<h3 style="margin:18px 0 4px">Етапи і чек-листи</h3><p class="note">Галочка біля задачі — «виконано», вона ж рахується у відсотку етапу. Етап розгорнутий, якщо в ньому є прострочене або дедлайн у найближчі 3 тижні.</p>`;
+  for(const [k,n] of PHASES){const ts=T.filter(t=>phaseOf(t,L)===k);if(!ts.length)continue;
+    const dn=ts.filter(t=>isDone(t.id)).length,od=ts.filter(t=>!isDone(t.id)&&P(t.e)<today).length;
+    const last=ts.reduce((m,t)=>Math.max(m,P(t.e)),0),first=ts.reduce((m,t)=>Math.min(m,P(t.d)),Infinity);
+    const soon=ts.some(t=>!isDone(t.id)&&P(t.e)<today+21*DAY);
+    h+=`<details class="ph" ${od||soon?'open':''}><summary>${esc(n)}<span class="bar"><i style="width:${Math.round(dn/ts.length*100)}%"></i></span><span class="sm"><span>${dn} з ${ts.length}</span> · <span>${fmt(first)}–${fmt(last)}</span></span>${od?`<span class="od">прострочено ${od}</span>`:''}</summary>${ts.map(t=>card(t).replace('<div class="tt">',`<div class="tt"><span class="tm" style="font-weight:400">${t.f.includes('send')?'✉ ':''}${t.e!==t.d?'до ':''}${fmt(P(t.e))} · </span>`)).join('')}</details>`}
+  return h;
+}
 function vLaunches(){
   const ls=D.launches.filter(l=>!(state.o==='A'&&l.id==='optB')&&!(state.o==='B'&&l.id==='optA'));
   if(!ls.find(l=>l.id===state.L))state.L=ls[0].id;
@@ -618,10 +665,10 @@ function vLaunches(){
   ls.map(l=>`<button class="lc${l.grey?' gr':''}" data-l="${l.id}" aria-pressed="${l.id===state.L}"><b>${l.t0?fmt(P(l.t0)):'без дати'}</b><span>${esc(l.short)}${l.tbd?' · дата TBD':''}${l.grey?' · немає даних':(()=>{const c=launchChecks(l);return c.some(x=>x[0]==='🔴')?' · 🔴':c.length?' · 🟠':''})()}</span></button>`).join('')+'</div>';
   h+=mailsAll(ls);
   h+=`<h2 style="font-size:24px">${esc(L.name)}</h2><p class="note">${L.t0?'Запуск '+fmt(P(L.t0),1):''}${L.ev?' · подія '+fmt(P(L.ev),1):''} · ринки: ${esc(L.mk)} · ${({full:'нова версія, 6 місяців',pdp:'лише сторінка товару, 2 місяці',adv:'онлайн-формат',sep:'окремий план',opt:'опція'})[L.type]}</p><p>${esc(L.note)}</p>${L.risk&&!L.grey?`<div class="risk">${esc(L.risk)}</div>`:''}`;
-  if(L.t0&&!L.grey)h+=mailsOne(L);
+  if(L.t0&&!L.grey){h+=passport(L)+mailsOne(L)+phases(L)}
   const T=D.tasks.filter(t=>t.L===L.id&&visible(t)).sort((a,b)=>P(a.d)-P(b.d));
-  if(T.length){h+=`<div class="tbl"><table class="stack"><thead><tr><th>Дата</th><th class="n">T−</th><th>Задача</th><th>Хто</th><th class="n">Год</th><th>Примітка</th></tr></thead><tbody>`+
-    T.map(t=>{const off=L.t0?Math.round((P(t.d)-P(L.t0))/DAY):'';return `<tr${t.k==='ms'?' class="ms"':''}><td class="d" data-l="Дата">${fmt(P(t.d))}${t.e!==t.d?'–'+fmt(P(t.e)):''}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Задача"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td><td class="n" data-l="Год">${hlab(t)}</td><td data-l="Примітка">${badges(t)}${esc(t.n)}</td></tr>`}).join('')+'</tbody></table></div>'}
+  if(T.length){h+=`<details class="mo2" style="margin-top:14px"${L.t0&&!L.grey?'':' open'}><summary>Повний план таблицею (${T.length} задач)</summary><div class="tbl"><table class="stack"><thead><tr><th>Дата</th><th class="n">T−</th><th>Задача</th><th>Хто</th><th class="n">Год</th><th>Примітка</th></tr></thead><tbody>`+
+    T.map(t=>{const off=L.t0?Math.round((P(t.d)-P(L.t0))/DAY):'';return `<tr${t.k==='ms'?' class="ms"':''}><td class="d" data-l="Дата">${fmt(P(t.d))}${t.e!==t.d?'–'+fmt(P(t.e)):''}</td><td class="n" data-l="T−">${off===0?'T0':off>0?'+'+off:off}</td><td data-l="Задача"><span class="dot" style="background:${COL[t.s]}"></span>${esc(t.t)}</td><td data-l="Хто">${esc(t.o.join(', '))}</td><td class="n" data-l="Год">${hlab(t)}</td><td data-l="Примітка">${badges(t)}${esc(t.n)}</td></tr>`}).join('')+'</tbody></table></div></details>'}
   $('#main').innerHTML=h;
   $('#main').querySelector('.lgrid').onclick=e=>{const b=e.target.closest('.lc');if(!b)return;state.L=b.dataset.l;save();vLaunches()};
 }
