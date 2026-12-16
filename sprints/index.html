@@ -174,6 +174,50 @@ function capOf(i){const a=spA(i),b=spB(i),cap={};for(const t of D.tasks){if(t.k=
 const tue=i=>{let d=spA(i);while(new Date(d).getUTCDay()!==2)d+=DAY;return d};
 const thu2=i=>{let d=spA(i)+7*DAY;while(new Date(d).getUTCDay()!==4)d+=DAY;return d};
 
+// ---------- planning ahead: lead-time rules, look-ahead, roadmap (16.12.2026, PM/CMO review) ----------
+const wdBetween=(a,b)=>{let n=0;for(let d=a+DAY;d<=b;d+=DAY)if(wd(d))n++;return n};
+const firstOf=(L,re,f)=>D.tasks.filter(t=>t.L===L&&re.test(t.t)&&(!f||t.f.includes(f))).sort((x,y)=>P(x.d)-P(y.d))[0];
+function leadRisks(){
+  const out=[];
+  for(const l of live()){
+    const t0=P(l.t0),L=l.id,nm=l.short;
+    const reply=firstOf(L,/^Medicom погодив: (PDP|пакет)/),page=D.tasks.find(t=>t.L===L&&t.f.includes('page'));
+    if(reply&&page){const g=wdBetween(P(reply.e),P(page.d));if(g<5)out.push({L,lvl:'r',at:P(reply.e),txt:`${nm}: відповідь Medicom ${fmt(P(reply.e))}, а сторінка ${fmt(P(page.d))} — запас ${g} роб. дн. (треба ≥ 5). Якщо Medicom затримає, сторінка не вийде вчасно.`,fix:'надіслати пакет раніше або мати план Б на дату запуску'})}
+    const smp=firstOf(L,/^Маркетингові зразки для зйомки/),sh=firstOf(L,/^Зйомка: студія/);
+    if(smp&&sh&&wdBetween(P(smp.e),P(sh.d))<3)out.push({L,lvl:'r',at:P(sh.d),txt:`${nm}: маркетингові зразки ${fmt(P(smp.e))}, а зйомка ${fmt(P(sh.d))}${P(smp.e)>P(sh.d)?' — зразки приходять після зйомки':''}. Треба ≥ 3 роб. дні між ними.`,fix:'перенести зйомку або прискорити зразки — рішення з Міною'});
+    const st=firstOf(L,/^Відвантаження на склад/);
+    if(st&&(t0-P(st.e))/DAY<7)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, лонч ${fmt(t0)} — лише ${Math.round((t0-P(st.e))/DAY)} дн. на приймання і відправку перших замовлень (треба ≥ 7).`,fix:'раніше відвантаження або старт продажів як передзамовлення з датою відправки'});
+    const pr=firstOf(L,/^Медіа-лист/);
+    if(pr&&(t0-P(pr.d))/DAY<56)out.push({L,lvl:'y',at:P(pr.d),txt:`${nm}: робота з медіа стартує ${fmt(P(pr.d))} — за ${Math.round((t0-P(pr.d))/(7*DAY))} тижн. до лонча. Для гайдів і друкованих медіа потрібно 8–12 тижнів.`,fix:`почати медіа-лист до ${fmt(t0-56*DAY)} (Нора)`});
+    const sd=firstOf(L,/^Дедлайн замовлення зразків для сидингу/);
+    if(sd&&(t0-P(sd.e))/DAY<42)out.push({L,lvl:'y',at:P(sd.e),txt:`${nm}: зразки для сидингу замовляємо ${fmt(P(sd.e))} — менше ніж за 6 тижнів до лонча.`,fix:'замовити раніше'});
+  }
+  return out.sort((a,b)=>a.at-b.at);
+}
+function lookAhead(i){
+  const spans=[i+1,i+2,i+3].filter(k=>k<spOf(P(D.end))+1);
+  let h=`<details class="ppl" open><summary>Погляд наперед: наступні 6 тижнів</summary><p class="note">Що буде в наступних трьох спринтах і що треба почати вже зараз, щоб устигнути. «Почати до» — найраніший старт задачі, яка веде до цієї контрольної точки і ще не виконана.</p><table class="rm"><thead><tr><th>Спринт</th><th>Контрольна точка</th><th>Готовність</th><th>Почати до</th></tr></thead><tbody>`;
+  let n=0;
+  for(const k of spans){const gs=gatesIn(k).filter(g=>g.g!=='decision');for(const g of gs){const t=g.t;n++;
+    const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
+    const pre=t.L?D.tasks.filter(x=>dropOf(x)===t.L&&P(x.e)<=P(t.e)&&P(x.e)>prev&&x.id!==t.id&&x.k!=='hol'):[];
+    const open=pre.filter(x=>!done(x));const st=open.reduce((m,x)=>Math.min(m,P(x.d)),Infinity);
+    const late=st<TODAY;
+    h+=`<tr><td>${fmt(spA(k))}–${fmt(spB(k))}</td><td><b>${esc(GATE_NAME[g.g])}${t.L?' · '+esc(LN(t.L)):''}</b> — ${fmt(P(t.e))}</td><td>${pre.length?`${pre.length-open.length} з ${pre.length}`:'—'}</td><td>${open.length?`<b style="color:${late?'var(--red)':'inherit'}">${fmt(st)}${late?' — вже мало початися':''}</b>`:'усе готово'}</td></tr>`}}
+  h+=n?'':`<tr><td colspan="4" class="empty">У наступних 6 тижнях контрольних точок немає.</td></tr>`;
+  const dec=D.tasks.filter(t=>t.f.includes('decision')&&P(t.e)>=spA(i)&&P(t.e)<=spB(Math.min(i+3,spOf(P(D.end))))&&!done(t)).sort((x,y)=>P(x.e)-P(y.e));
+  h+=`</tbody></table>${dec.length?`<h4 style="margin:14px 0 4px">Рішення, які треба прийняти в ці 6 тижнів</h4>${list(dec,'')}`:''}</details>`;
+  return h;
+}
+function roadmap(){
+  const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));const SYM={brief:'B',pkg:'M',ready:'Г',teaser:'Т',page:'R',launch:'★',after:'П'};
+  let h=`<details class="ppl"><summary>Дорожня карта дропів по спринтах</summary><p class="note">Рядок — дроп, колонка — спринт. B — Project Brief, M — пакет у Medicom, Г — сторінка і листи готові, Т — тизер, R — reveal, ★ — лонч, П — після лонча. Видно, де контрольні точки різних дропів збігаються.</p><div style="overflow-x:auto"><table class="rm" style="white-space:nowrap"><thead><tr><th>Дроп</th>`;
+  for(let i=0;i<NS;i++)h+=`<th style="text-align:center;${i===cur?'color:var(--red)':''}">${fmt(spA(i))}</th>`;
+  h+='</tr></thead><tbody>';
+  for(const l of live()){h+=`<tr><td><b>${esc(l.short)}</b></td>`;for(let i=0;i<NS;i++){const gs=GATES.filter(g=>g.t.L===l.id&&spOf(P(g.t.e))===i&&SYM[g.g]);h+=`<td style="text-align:center;${gs.some(g=>g.g==='launch')?'color:var(--red);font-weight:800':''}">${[...new Set(gs.map(g=>SYM[g.g]))].join(' ')}</td>`}h+='</tr>'}
+  return h+'</tbody></table></div></details>';
+}
+
 function render(){
   GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
@@ -189,6 +233,8 @@ function render(){
    <select id="fL" aria-label="Дроп"><option value="">Усі дропи</option>${live().map(l=>`<option value="${l.id}" ${l.id===S.L?'selected':''}>${esc(l.short)} · ${fmt(P(l.t0))}</option>`).join('')}</select>
    <label><input type="checkbox" id="fa" ${S.all?'checked':''}> показати підтримку (щотижневі задачі і Core)</label>
    <button class="btn" id="fnow" type="button">Поточний спринт</button></div>`;
+  {const rk=leadRisks().filter(r=>!S.L||r.L===S.L);if(rk.length)h+=`<details class="ppl" open style="border-top:3px solid var(--red)"><summary style="color:var(--red)">Ризики завчасного планування (${rk.length})</summary><p class="note">Перевірка запасу часу для кожного дропу: Medicom → сторінка ≥ 5 роб. днів, зразки → зйомка ≥ 3 роб. дні, склад → лонч ≥ 7 днів, медіа ≥ 8 тижнів до лонча, сидинг ≥ 6 тижнів. Червоне — зірве дату, жовте — втратимо охоплення.</p><table class="rm"><thead><tr><th>Коли</th><th>Ризик</th><th>Що зробити</th></tr></thead><tbody>${rk.map(r=>`<tr><td>${fmt(r.at)}</td><td style="${r.lvl==='r'?'color:var(--red)':''}">${esc(r.txt)}</td><td>${esc(r.fix)}</td></tr>`).join('')}</tbody></table></details>`}
+  h+=roadmap();
   const i=S.sp,a=spA(i),b=spB(i);
   const gs=gatesIn(i);
   const inSp=T.filter(t=>spOf(P(t.e))===i).sort((x,y)=>P(x.e)-P(y.e)||P(x.d)-P(y.d));
@@ -222,6 +268,7 @@ function render(){
    <div class="col"><h3>Почати в цьому спринті <span class="cnt">${early.length}</span></h3><p class="note" style="margin:6px 0 0">Стартують зараз, а дедлайн — у наступних спринтах.</p>${list(early,'Нічого не треба починати заздалегідь.')}</div>
    ${carried.length?`<div class="col"><h3 style="color:var(--red)">Перенесено з минулих спринтів <span class="cnt">${carried.length}</span></h3><p class="note" style="margin:6px 0 0">Дедлайн минув, галочки немає. Закрити або перепланувати на плануванні.</p>${list(carried,'')}</div>`:''}
   </div>`;
+  h+=lookAhead(i);
   if(support.length)h+=`<details class="ppl"><summary>Підтримка: рутина і Core (${support.length})</summary>${list(support,'')}</details>`;
   // capacity
   const cap=capOf(i);
@@ -240,6 +287,7 @@ function render(){
     <li><b>Робота до контрольних точок</b> — задачі, що ведуть до контрольних точок спринту, і всі дедлайни, листи, сторінки й погодження Medicom цього спринту. Рутина — окремо, у «Підтримці».</li>
     <li><b>Готово, коли</b> — під кожною контрольною точкою є критерії. Точка пройдена, коли критерії виконані і стоїть галочка.</li>
     <li><b>Планування</b> (вт, 1-й тиждень): перевіряємо ціль, навантаження і «Почати в цьому спринті». <b>Рев’ю</b> (чт, 2-й тиждень, з Павлом): що закрито, що переносимо. Дату контрольної точки без Павла не рухаємо.</li>
+    <li><b>Завчасне планування.</b> На кожному плануванні дивимось «Погляд наперед» на 6 тижнів і «Ризики завчасного планування». Задача, яку треба почати в наступному спринті, має бути готова до старту: бриф, доступи, матеріали, бюджет. Великі рішення приймаємо щонайменше за спринт до контрольної точки.</li>
     <li><b>Перенесене</b> — незакриті задачі з минулих спринтів показуються в поточному червоним, поки їх не закриють або не перепланують.</li>
    </ul>
    <h2 style="font-size:22px;margin-top:18px">Як працюють нагадування</h2>
