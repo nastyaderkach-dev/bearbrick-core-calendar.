@@ -1129,7 +1129,8 @@ for t in tasks:
                          f=['dl', 'mailprep'], k='task', off=None))
     if t['t'].startswith('Сторінка дропу з’являється') or (L['type'] in ('pdp', 'adv') and 'launch' in t['f']):
         t['f'].append('page')
-        pd = D(t['d']); d = prev_work(pd - dt.timedelta(12)); e = prev_work(pd - dt.timedelta(3))
+        pd = D(t['d']); d = prev_work(pd - dt.timedelta(12)); e = pd
+        for _ in range(3): e = prev_work(e - dt.timedelta(1))  # ready 3 working days before the page
         _ok = [D(x['d']) for x in tasks if x['L'] == t['L'] and x['t'].startswith('Medicom погодив') and D(x['d']) < pd and D(x['d']) > pd - dt.timedelta(40)]
         if _ok and max(_ok) >= e: e = min(prev_work(pd - dt.timedelta(1)), next_work(max(_ok)))
         _new.append(dict(d=ISO(d), e=ISO(e), t=f'Підготовка сторінки — {L["short"]}: фінальні тексти, банери, форма, мобільна версія, QA (сторінка {pd.strftime("%d.%m")})',

@@ -416,7 +416,8 @@ function renderMe(cur){
 const plz=n=>n%10===1&&n%100!==11?'задача':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'задачі':'задач';
 const TYPE=t=>t.f.includes('launch')?'запуск':t.f.includes('decision')?'рішення':({'Листи':'лист','Сторінки і сайт':'сайт','Реклама':'реклама','Креативи і контент':'контент','Medicom і продукт':'Medicom','PR і медіа':'PR','Звіти':'звіт'})[actOf(t)]||'';
 function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id&&t.k!=='hol');
-  const extra=L0.what==='запуск'?[]:[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)]];
+  // the Medicom answer that matters: the page for a page, the main package (posts, banners) for e-mails; ads do not go to Medicom
+  const extra=L0.what==='сторінка'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/сторінк|PDP/.test(t.t)]]:L0.what==='лист'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/банер/.test(t.t)]]:[];
   return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
 const evName=(L0,e)=>({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what]+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
 // 16.12.2026: «За напрямами» — one direction (листи, сторінки, реклама…) across all sprints
