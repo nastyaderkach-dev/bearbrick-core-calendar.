@@ -160,7 +160,6 @@ function gateOf(t){
 }
 const HOL=[P('2026-12-21'),P('2027-01-03')];
 const spLabel=i=>{const gs=gatesIn(i).filter(g=>g.g!=='decision');if(gs.length){const g=gs[0];return GATE_NAME[g.g]+(g.t.L?' · '+LN(g.t.L):'')}
-  const a=spA(i),b=spB(i);if(a<=HOL[1]&&b>=HOL[0])return 'Свята: сайт без змін';
   const nx=nextGate(i);return nx?'Підготовка: '+GATE_NAME[nx.g]+(nx.t.L?' · '+LN(nx.t.L):''):'Підтримка'};
 let GATES=[];
 const gatesIn=i=>GATES.filter(g=>spOf(P(g.t.e))===i&&(!S.L||g.t.L===S.L)).sort((x,y)=>GATE_ORDER.indexOf(x.g)-GATE_ORDER.indexOf(y.g)||P(x.t.e)-P(y.t.e));
@@ -168,6 +167,8 @@ const nextGate=i=>GATES.filter(g=>spOf(P(g.t.e))>i&&(!S.L||g.t.L===S.L)&&g.g!=='
 // hours of a task inside a period: spread over its working days
 function hrsIn(t,a,b,p){const d0=P(t.d),d1=P(t.e);let n=0,k=0;for(let d=d0;d<=d1;d+=DAY)if(wd(d)){n++;if(d>=a&&d<=b)k++}if(!n)return 0;
   const tot=p?(t.h[p]||0):Object.values(t.h).reduce((x,y)=>x+y,0);return tot*k/n}
+const inHol=ms=>ms>=HOL[0]&&ms<=HOL[1];
+function capOf(i){const a=spA(i),b=spB(i),cap={};for(const t of D.tasks){if(t.k==='hol')continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}return cap}
 const tue=i=>{let d=spA(i);while(new Date(d).getUTCDay()!==2)d+=DAY;return d};
 const thu2=i=>{let d=spA(i)+7*DAY;while(new Date(d).getUTCDay()!==4)d+=DAY;return d};
 
@@ -179,7 +180,7 @@ function render(){
   let h=`<p class="note">Спринт — 2 тижні (пн–нд). Його ціль — контрольні точки дропу, які на нього припадають: пакет у Medicom → сторінка і листи готові → тизер → reveal → лонч → після лонча, а також великі рішення з Павлом. Планування — у вівторок на креативній зустрічі, рев’ю — у четвер другого тижня на загальній зустрічі. Галочки і фактичні дати ставимо в <a href="../#launches">календарі</a>.</p><div class="strip" role="tablist">`;
   for(let i=0;i<NS;i++){const a=spA(i),b=spB(i);const gs=gatesIn(i);const drops=new Set(gs.filter(g=>g.t.L&&g.g!=='after').map(g=>g.t.L));
     const od=T.filter(t=>spOf(P(t.e))===i&&!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;
-    h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}" title="${esc(spLabel(i))}"><b>${fmt(a)}–${fmt(b)}</b><span>${esc(spLabel(i))}</span><i>${gs.filter(g=>g.g==='launch').length?'★ ':''}${drops.size>1?'<span class="od">⚠ '+drops.size+' дропи</span> ':''}${od?`<span class="od">! ${od}</span>`:''}&nbsp;</i></button>`}
+    h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}" title="${esc(spLabel(i))}"><b>${fmt(a)}–${fmt(b)}</b><span>${esc(spLabel(i))}</span><i>${gs.filter(g=>g.g!=='decision').length>1?'+'+(gs.filter(g=>g.g!=='decision').length-1)+' точ. ':''}${gs.filter(g=>g.g==='launch').length?'★ ':''}${drops.size>1?'<span class="od">⚠ '+drops.size+' дропи</span> ':''}${od?`<span class="od">! ${od}</span> `:''}${Object.values(capOf(i)).some(v=>v>72)?'<span class="od">перевантаження</span>':''}&nbsp;</i></button>`}
   h+='</div>';
   const ppl=D.people.filter(p=>p!=='Medicom');
   h+=`<div class="flt"><select id="fp" aria-label="Людина"><option value="">Уся команда</option>${ppl.map(p=>`<option ${p===S.p?'selected':''}>${esc(p)}</option>`).join('')}</select>
@@ -198,7 +199,8 @@ function render(){
   const all=inSp;const dn=all.filter(done).length,od=all.filter(t=>!done(t)&&P(t.e)<TODAY).length;
   const nx=nextGate(i);
   h+=`<div class="head"><h2>${esc(spLabel(i))}</h2><span class="bar"><i style="width:${all.length?Math.round(dn/all.length*100):0}%"></i></span><span class="note" style="margin:0">${fmt(a)}–${fmtY(b)} · спринт ${i+1} · виконано ${dn} з ${all.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
-   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч) · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)</p>`;
+   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч)${inHol(tue(i))?' <b style="color:var(--red)">— свята, перенести на останній робочий день до 21.12 або на 05.01</b>':''} · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)${inHol(thu2(i))?' <b style="color:var(--red)">— свята, уточнити, чи буде зустріч</b>':''}</p>`;
+  {const ov=Object.entries(capOf(i)).filter(([,v])=>v>72).sort((x,y)=>y[1]-x[1]);if(ov.length)h+=`<div class="warn"><b>Перевантаження:</b> ${ov.map(([p,v])=>esc(p)+' ≈'+Math.round(v)+' год').join(', ')} за 2 тижні (норма до ~66). На плануванні перенесіть частину задач раніше або розділіть між людьми.</div>`}
   if(gDrops.size>1)h+=`<div class="warn"><b>У спринті контрольні точки ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
   if(a<=HOL[1]&&b>=HOL[0])h+=`<div class="warn"><b>Частина спринту — свята (21.12–03.01).</b> У ці дні сайт не змінюємо, нових креативів не робимо, реклама крутить найкращі з уже запущених. Плануємо лише те, що не можна посунути.</div>`;
   // goal with DoD
@@ -217,7 +219,7 @@ function render(){
   </div>`;
   if(support.length)h+=`<details class="ppl"><summary>Підтримка: рутина і Core (${support.length})</summary>${list(support,'')}</details>`;
   // capacity
-  const cap={};for(const t of D.tasks){if(t.k==='hol')continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}
+  const cap=capOf(i);
   const ps=Object.entries(cap).filter(([,v])=>v>=0.5).sort((x,y)=>y[1]-x[1]);
   h+=`<details class="ppl" ${ps.some(([,v])=>v>72)?'open':''}><summary>Навантаження на спринт (год)</summary><p class="note">Години всіх задач людини, що припадають на ці 2 тижні (зокрема щотижневі). Норма — до ~66 год на 2 тижні; понад 72 — червоне, треба переносити.</p>
    <table class="rm"><tbody>${ps.map(([p,v])=>`<tr><td style="width:9em"><b>${esc(p)}</b></td><td><span style="display:inline-block;height:10px;width:${Math.min(100,v/80*100)}%;max-width:420px;background:${v>72?'var(--red)':v>66?'#e0a800':'var(--ink)'}"></span> ${Math.round(v)}</td></tr>`).join('')}</tbody></table></details>`;
