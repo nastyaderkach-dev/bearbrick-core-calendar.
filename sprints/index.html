@@ -158,7 +158,8 @@ function gateOf(t){
   if(L&&(f.includes('send')||kind(t)==='send')&&P(t.d)>P(((D.launches.find(l=>l.id===L)||{}).t0)||'2100-01-01'))return 'after';
   return '';
 }
-const HOL=[P('2026-12-21'),P('2027-01-03')];
+const HOL=[P('2026-12-24'),P('2027-01-02')];  // Christmas–New Year week: check whether the meeting happens
+const CREA_PAUSE=[P('2026-12-21'),P('2027-01-03')]; // creative strategy 18.11: no new creatives, winners keep running
 const spLabel=i=>{const gs=gatesIn(i).filter(g=>g.g!=='decision');if(gs.length){const g=gs[0];return GATE_NAME[g.g]+(g.t.L?' · '+LN(g.t.L):'')}
   const nx=nextGate(i);return nx?'Підготовка: '+GATE_NAME[nx.g]+(nx.t.L?' · '+LN(nx.t.L):''):'Підтримка'};
 let GATES=[];
@@ -199,10 +200,13 @@ function render(){
   const all=inSp;const dn=all.filter(done).length,od=all.filter(t=>!done(t)&&P(t.e)<TODAY).length;
   const nx=nextGate(i);
   h+=`<div class="head"><h2>${esc(spLabel(i))}</h2><span class="bar"><i style="width:${all.length?Math.round(dn/all.length*100):0}%"></i></span><span class="note" style="margin:0">${fmt(a)}–${fmtY(b)} · спринт ${i+1} · виконано ${dn} з ${all.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
-   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч)${inHol(tue(i))?' <b style="color:var(--red)">— свята, перенести на останній робочий день до 21.12 або на 05.01</b>':''} · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)${inHol(thu2(i))?' <b style="color:var(--red)">— свята, уточнити, чи буде зустріч</b>':''}</p>`;
+   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч)${inHol(tue(i))?' <b style="color:var(--red)">— святковий тиждень, уточнити, чи буде зустріч</b>':''} · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)${inHol(thu2(i))?' <b style="color:var(--red)">— свята, уточнити, чи буде зустріч</b>':''}</p>`;
   {const ov=Object.entries(capOf(i)).filter(([,v])=>v>72).sort((x,y)=>y[1]-x[1]);if(ov.length)h+=`<div class="warn"><b>Перевантаження:</b> ${ov.map(([p,v])=>esc(p)+' ≈'+Math.round(v)+' год').join(', ')} за 2 тижні (норма до ~66). На плануванні перенесіть частину задач раніше або розділіть між людьми.</div>`}
   if(gDrops.size>1)h+=`<div class="warn"><b>У спринті контрольні точки ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
-  if(a<=HOL[1]&&b>=HOL[0])h+=`<div class="warn"><b>Частина спринту — свята (21.12–03.01).</b> У ці дні сайт не змінюємо, нових креативів не робимо, реклама крутить найкращі з уже запущених. Плануємо лише те, що не можна посунути.</div>`;
+  {const hol=D.tasks.filter(t=>t.k==='hol'&&/Різдво|Новий рік/.test(t.t)&&P(t.d)>=a&&P(t.d)<=b);
+   const mc=(D.closures||[]).filter(c=>P(c.d)<=b&&P(c.e)>=a);
+   const cp=a<=CREA_PAUSE[1]&&b>=CREA_PAUSE[0];
+   if(hol.length||mc.length||cp)h+=`<div class="warn"><b>Свята в цьому спринті:</b> ${[...hol.map(t=>esc(t.t)+' '+fmt(P(t.d))),...mc.map(c=>esc(c.t)+' '+fmt(P(c.d))+'–'+fmt(P(c.e))+' — Medicom не відповідає')].join(' · ')}${cp?`${hol.length||mc.length?' · ':''}за креативною стратегією 21.12–03.01 нових рекламних креативів не робимо, крутяться найкращі з запущених (виняток — креативи Валентина 28–30.12)`:''}.</div>`}
   // goal with DoD
   h+=`<h3 style="margin:16px 0 6px;font-size:18px">Ціль спринту — контрольні точки</h3>`;
   if(gs.length){h+='<div class="grid" style="margin-top:4px">'+gs.map(g=>{const t=g.t;const dn=done(t);const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
