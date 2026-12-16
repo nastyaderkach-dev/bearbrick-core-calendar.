@@ -234,7 +234,7 @@ const CREA_PAUSE=[P('2026-12-21'),P('2027-01-03')]; // creative strategy 18.11: 
 // 16.12.2026: sprint name = drop + what we do in it + Core work of the same two weeks
 const DO={brief:'бриф у Medicom',pkg:'матеріали на погодження в Medicom',ready:'сторінка і листи готові',teaser:'тизери',page:'відкриваємо реєстрацію',launch:'у продажу',after:'нагадування і підсумки'};
 const PREP={brief:'готуємо бриф для Medicom',pkg:'готуємо матеріали для Medicom',ready:'готуємо сторінку і листи',teaser:'готуємо тизери',page:'готуємо реєстрацію',launch:'готуємо запуск',after:'готуємо підсумки'};
-const dropPhrase=g=>{const n=g.t.L?LN(g.t.L):'';return g.g==='launch'?`${n} у продажу`:`${n}: ${DO[g.g]}`};
+const dropPhrase=g=>{const n=g.t.L?LN(g.t.L):'';const pre=(D.launches.find(l=>l.id===g.t.L)||{}).preorder;return g.g==='launch'?(pre?`${n}: анонс і передзамовлення`:`${n} у продажу`):`${n}: ${DO[g.g]}`};
 const MON={'січень':'січень','лютий':'лютий','березень':'березень','квітень':'квітень','травень':'травень','червень':'червень','липень':'липень','серпень':'серпень','вересень':'вересень','жовтень':'жовтень','листопад':'листопад','грудень':'грудень'};
 const CORE_RULES=[
  [/^Запуск Google Ads/,()=>'запуск Google Ads'],
@@ -286,9 +286,10 @@ function leadRisks(){
     const reply=firstOf(L,/^Medicom погодив: (PDP|пакет)/),page=D.tasks.find(t=>t.L===L&&t.f.includes('page'));
     if(reply&&page){const g=wdBetween(P(reply.e),P(page.d));if(g<5)out.push({L,lvl:'r',at:P(reply.e),txt:`${nm}: відповідь Medicom ${fmt(P(reply.e))}, а сторінка ${fmt(P(page.d))} — запас ${g} роб. дн. (треба ≥ 5). Якщо Medicom затримає, сторінка не вийде вчасно.`,fix:'надіслати пакет раніше або мати план Б на дату запуску'})}
     const smp=firstOf(L,/^Маркетингові зразки для зйомки/),sh=firstOf(L,/^Зйомка: студія/);
-    if(smp&&sh&&wdBetween(P(smp.e),P(sh.d))<3)out.push({L,lvl:'r',at:P(sh.d),txt:`${nm}: маркетингові зразки ${fmt(P(smp.e))}, а зйомка ${fmt(P(sh.d))}${P(smp.e)>P(sh.d)?' — зразки приходять після зйомки':''}. Треба ≥ 3 роб. дні між ними.`,fix:'перенести зйомку або прискорити зразки — рішення з Міною'});
+    if(smp&&sh&&!/зразку 1/.test(sh.n||'')&&wdBetween(P(smp.e),P(sh.d))<3)out.push({L,lvl:'r',at:P(sh.d),txt:`${nm}: маркетингові зразки ${fmt(P(smp.e))}, а зйомка ${fmt(P(sh.d))}${P(smp.e)>P(sh.d)?' — зразки приходять після зйомки':''}. Треба ≥ 3 роб. дні між ними.`,fix:'перенести зйомку або прискорити зразки — рішення з Міною'});
     const st=firstOf(L,/^Відвантаження на склад/);
-    if(st&&(t0-P(st.e))/DAY<7)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, лонч ${fmt(t0)} — лише ${Math.round((t0-P(st.e))/DAY)} дн. на приймання і відправку перших замовлень (треба ≥ 7).`,fix:'раніше відвантаження або старт продажів як передзамовлення з датою відправки'});
+    if(st&&l.preorder&&(P(l.preorder)-P(st.e))/DAY<2)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, а відправка передзамовлень ${fmt(P(l.preorder))}.`,fix:'уточнити з Міною дату відвантаження'});
+    if(st&&!l.preorder&&(t0-P(st.e))/DAY<7)out.push({L,lvl:'r',at:P(st.e),txt:`${nm}: товар на складі ${fmt(P(st.e))}, лонч ${fmt(t0)} — лише ${Math.round((t0-P(st.e))/DAY)} дн. на приймання і відправку перших замовлень (треба ≥ 7).`,fix:'раніше відвантаження або старт продажів як передзамовлення з датою відправки'});
     const pr=firstOf(L,/^Медіа-лист/);
     if(pr&&(t0-P(pr.d))/DAY<56)out.push({L,lvl:'y',at:P(pr.d),txt:`${nm}: робота з медіа стартує ${fmt(P(pr.d))} — за ${Math.round((t0-P(pr.d))/(7*DAY))} тижн. до лонча. Для гайдів і друкованих медіа потрібно 8–12 тижнів.`,fix:`почати медіа-лист до ${fmt(t0-56*DAY)} (Нора)`});
     const sd=firstOf(L,/^Дедлайн замовлення зразків для сидингу/);
@@ -419,7 +420,8 @@ function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)==
   // the Medicom answer that matters: the page for a page, the main package (posts, banners) for e-mails; ads do not go to Medicom
   const extra=L0.what==='сторінка'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/сторінк|PDP/.test(t.t)]]:L0.what==='лист'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/банер/.test(t.t)]]:[];
   return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
-const evName=(L0,e)=>({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what]+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
+const LO=id=>D.launches.find(l=>l.id===id)||{};
+const evName=(L0,e)=>(L0.what==='запуск'&&LO(dropOf(e)).preorder?`Анонс і передзамовлення · відправка з ${fmt(P(LO(dropOf(e)).preorder))}`:({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what])+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
 // 16.12.2026: «За напрямами» — one direction (листи, сторінки, реклама…) across all sprints
 const DIRS=['Бриф і планування дропів','Листи','Сторінки і сайт','Реклама','Креативи і контент','Medicom і продукт','PR і медіа','Запуски і рішення','Звіти','Інше'];
 function renderDir(NS,cur,modeRow,whoRow,sel){
@@ -479,7 +481,8 @@ function render(){
   else h+='<table class="tb"><tbody>'+evs.map(([L0,e])=>{const st=prepOf(L0,e);const last=st.reduce((m,[,t])=>Math.max(m,P(t.e)),0);
       const open=st.filter(([,t])=>!done(t)),ready=st.length&&!open.length;const buf=last?wdBetween(last,P(e.e)):null;
       const lvl=!st.length?'':buf<1?'bad':buf<2?'wn':'';
-      return `<tr><td class="dd">${fmt(P(e.e))}</td><td><b>${esc(LN(dropOf(e)))}</b> · ${esc(evName(L0,e))}</td>
+      const why=L0.what==='запуск'&&LO(dropOf(e)).why;
+      return `<tr><td class="dd">${fmt(P(e.e))}</td><td><b>${esc(LN(dropOf(e)))}</b> · ${esc(evName(L0,e))}${why?`<div class="note" style="margin:3px 0 0">Чому: ${esc(why)}</div>`:''}</td>
         <td class="mm ${lvl}">${!st.length?'':ready?'<span class="ok">усе готово ✓</span>':`підготовка до ${fmt(last)}${buf!=null?` · запас ${buf} роб. дн.`:''}`}</td></tr>`}).join('')+'</tbody></table>';
   // 2) the work of the sprint — as tasks by week, or by people
   const sel=sel0;

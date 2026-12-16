@@ -1016,7 +1016,7 @@ function syncGoals(){try{const r=budMonthly().filter(x=>x.k.startsWith('2027-'))
 
 // ---------------- Overview (collapsible, under the year ribbon): computed from dates only ----------------
 function launchChecks(l){const out=[];if(!l.t0)return out;const t0=P(l.t0);const ts=D.tasks.filter(t=>t.L===l.id);
-  const sh=ts.find(t=>t.t.startsWith('Відвантаження'));if(sh){const g=Math.round((t0-P(sh.e))/DAY);if(g<14)out.push(['🔴',g<0?`товар на складі після запуску (${fmt(P(sh.e))})`:`товар на складі за ${g} дн. до запуску (${fmt(P(sh.e))}), треба ≥14`])}
+  const sh=ts.find(t=>t.t.startsWith('Відвантаження'));if(sh&&l.preorder){const g=Math.round((P(l.preorder)-P(sh.e))/DAY);out.push([g<2?'🔴':'🟠',`передзамовлення з ${fmt(t0)}: товар на складі ≈${fmt(P(sh.e))}, відправка з ${fmt(P(l.preorder))}`])}else if(sh){const g=Math.round((t0-P(sh.e))/DAY);if(g<14)out.push(['🔴',g<0?`товар на складі після запуску (${fmt(P(sh.e))})`:`товар на складі за ${g} дн. до запуску (${fmt(P(sh.e))}), треба ≥14`])}
   const shoot=ts.find(t=>t.t.startsWith('Зйомка: студія'));const ms=ts.find(t=>t.t.startsWith('Маркетингові зразки'));if(shoot&&ms&&P(shoot.d)<P(ms.d))out.push(['🟠',`зйомка ${fmt(P(shoot.d))} раніше за маркетингові зразки ${fmt(P(ms.d))} — на зразку 1`]);
   const rep=ts.filter(t=>t.f.includes('mtok')&&P(t.d)<=t0).sort((a,b)=>P(b.d)-P(a.d))[0];
   if(rep){let n=0;for(let d=P(rep.d)+DAY;d<t0;d+=DAY)if((new Date(d).getUTCDay()+6)%7<5)n++;if(n<3)out.push(['🔴',`після погодження Medicom (${fmt(P(rep.d))}) лише ${n} роб. дн. до запуску — немає резерву на правки`])}
