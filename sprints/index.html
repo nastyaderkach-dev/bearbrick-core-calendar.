@@ -311,7 +311,7 @@ function render(){
   GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
-  const tabs=`<div class="tabs" role="tablist"><button type="button" role="tab" data-m="me" aria-selected="${S.m!=='plan'}">Мої задачі</button><button type="button" role="tab" data-m="plan" aria-selected="${S.m==='plan'}">Планування (Настя, Марія)</button></div>`;
+  const tabs=`<div class="tabs" role="tablist"><button type="button" role="tab" data-m="me" aria-selected="${S.m!=='plan'}">Мої задачі</button><button type="button" role="tab" data-m="plan" aria-selected="${S.m==='plan'}">Планування</button></div>`;
   const M=document.getElementById('main');
   const bindTabs=()=>M.querySelectorAll('.tabs button').forEach(x=>x.onclick=()=>{S.m=x.dataset.m;save();render()});
   if(S.m!=='plan'){
