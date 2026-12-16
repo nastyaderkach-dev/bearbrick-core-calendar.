@@ -168,7 +168,8 @@ const nextGate=i=>GATES.filter(g=>spOf(P(g.t.e))>i&&(!S.L||g.t.L===S.L)&&g.g!=='
 // hours of a task inside a period: spread over its working days
 function hrsIn(t,a,b,p){const d0=P(t.d),d1=P(t.e);let n=0,k=0;for(let d=d0;d<=d1;d+=DAY)if(wd(d)){n++;if(d>=a&&d<=b)k++}if(!n)return 0;
   const tot=p?(t.h[p]||0):Object.values(t.h).reduce((x,y)=>x+y,0);return tot*k/n}
-const inHol=ms=>ms>=HOL[0]&&ms<=HOL[1];
+// 16.12.2026: meetings are skipped only on the public holidays themselves (Christmas, New Year)
+const inHol=ms=>D.tasks.some(t=>t.k==='hol'&&/^(Різдво|Новий рік)/.test(t.t)&&P(t.d)===ms);
 function capOf(i){const a=spA(i),b=spB(i),cap={};for(const t of D.tasks){if(t.k==='hol')continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}return cap}
 const tue=i=>{let d=spA(i);while(new Date(d).getUTCDay()!==2)d+=DAY;return d};
 const thu2=i=>{let d=spA(i)+7*DAY;while(new Date(d).getUTCDay()!==4)d+=DAY;return d};
@@ -200,7 +201,7 @@ function render(){
   const all=inSp;const dn=all.filter(done).length,od=all.filter(t=>!done(t)&&P(t.e)<TODAY).length;
   const nx=nextGate(i);
   h+=`<div class="head"><h2>${esc(spLabel(i))}</h2><span class="bar"><i style="width:${all.length?Math.round(dn/all.length*100):0}%"></i></span><span class="note" style="margin:0">${fmt(a)}–${fmtY(b)} · спринт ${i+1} · виконано ${dn} з ${all.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
-   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч)${inHol(tue(i))?' <b style="color:var(--red)">— святковий тиждень, уточнити, чи буде зустріч</b>':''} · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)${inHol(thu2(i))?' <b style="color:var(--red)">— свята, уточнити, чи буде зустріч</b>':''}</p>`;
+   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч)${inHol(tue(i))?' <b style="color:var(--red)">— свято, зустрічі немає: провести напередодні</b>':''} · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)${inHol(thu2(i))?' <b style="color:var(--red)">— свято, зустрічі немає: провести напередодні</b>':''}</p>`;
   {const ov=Object.entries(capOf(i)).filter(([,v])=>v>72).sort((x,y)=>y[1]-x[1]);if(ov.length)h+=`<div class="warn"><b>Перевантаження:</b> ${ov.map(([p,v])=>esc(p)+' ≈'+Math.round(v)+' год').join(', ')} за 2 тижні (норма до ~66). На плануванні перенесіть частину задач раніше або розділіть між людьми.</div>`}
   if(gDrops.size>1)h+=`<div class="warn"><b>У спринті контрольні точки ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
   {const hol=D.tasks.filter(t=>t.k==='hol'&&/Різдво|Новий рік/.test(t.t)&&P(t.d)>=a&&P(t.d)<=b);
