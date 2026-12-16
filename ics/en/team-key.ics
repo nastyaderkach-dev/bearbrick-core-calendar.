@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:4bae3e9e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Google Ads launch
@@ -19,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae97aa9c@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Ad budget for January and the year 2027: agree — Meta base\, drop
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:619bd258@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Ad budget for January and the year 2027: final approval with Pavlo 
@@ -47,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:296e1bc4@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:To Medicom: art direction and press release — Basquiat
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:949eca6b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:To Medicom: SMM posts for week +2
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:676ec7b0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day to order for Christmas
@@ -80,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f9880b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Stereo pair mechanics: bundle or a page with two products — decid
@@ -91,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15cc31b1@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:To Medicom: Project Brief — Summer colour
@@ -103,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:784500a0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:To Medicom: stereo pair page\, posts\, email banner — Valentine's
@@ -118,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9aa4737@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Sample 1 ready · Basquiat
@@ -128,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0118d10d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:To Medicom: colour sample — Basquiat
@@ -138,176 +138,10 @@ DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 19.01 (14 da
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4aeed82f@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Medicom approved: art direction and press release — Basquiat
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f270d0f9@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Medicom approved: stereo pair page\, posts\, email banner — Valen
- tine's Day
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b8735414@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Stereo pair PDP live + ads + post — Valentine's Day
-DESCRIPTION:Who: Vlad\, Maria\nHours: 4\nCalendar: https://nastyaderkach-de
- v.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dfef8ffe@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:To Medicom: Product design — Summer colour
-DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 27.01 (14 da
- ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
- ./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f2e27873@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:✉ Email: Lunar New Year (APAC) / Valentine’s pair Black + White
-  — launch (other markets) · Valentine’s Day
-DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nPair launch email th
- e day after 13.01. The email banner is in the Medicom package 24.12. No di
- scount\, like all communication.\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:226ef5b0@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Medicom approved: Project Brief — Summer colour
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:713d9281@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Ad budget for February: agree — Meta base\, drops\, gifting\, Goo
- gle (at the meeting with Vlad)
-DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 3\nFlags: decision\nVlad pre
- pares the figures from the “Budget” tab and last month’s actuals\; N
- astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
- brick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f749f01c@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Medicom approved: colour sample — Basquiat
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:60b91c1a@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Decision: close Mailchimp before renewal 27.01
-DESCRIPTION:Who: Nastya\, Maria\nHours: 1.0\nFlags: decision\nCalendar: htt
- ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:10977a8a@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Ad budget for February: final approval with Pavlo (at the general m
- eeting)
-DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1.5\nFlags: decision\nAfter
-  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
- nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
- ang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:82655d9a@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:To Medicom: Core press release and press photos (evergreen press ki
- t)
-DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 08.02 (14 da
- ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
- ./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9445cc57@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Medicom approved: Product design — Summer colour
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:48d478b7@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:✉ Email: Valentine’s — reminder\, delivery before the holiday
-  (US) · Valentine’s Day
-DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nCalendar: https://na
- styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d5584005@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:“Delivery for LNY 2027” deadline in ads and emails (≈a week b
- efore the holiday — confirm with Yulia)
-DESCRIPTION:Flags: delivery deadline\, to confirm\nHK\, SG\, MY\nCalendar: 
- https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9b9b3690@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:To Medicom: showreel and ad cut-downs
-DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.02 (14 da
- ys). Medicom approves all product images.\nCalendar: https://nastyaderkach
- -dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:225d8207@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:Localisation start: phase 1 language — 繁體中文 for HK\, TW\,
   Macau\; page volume\, budget\, contractor
 DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 6.0\nFlags: decision\nShopi
@@ -320,8 +154,185 @@ DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 6.0\nFlags: decision\nShopi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:681786a9@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Legal pages (terms\, privacy): translate or keep EN with a note —
+  decision
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.0\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4aeed82f@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Medicom approved: art direction and press release — Basquiat
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f270d0f9@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Medicom approved: stereo pair page\, posts\, email banner — Valen
+ tine's Day
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b8735414@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Stereo pair PDP live + ads + post — Valentine's Day
+DESCRIPTION:Who: Vlad\, Maria\nHours: 4\nCalendar: https://nastyaderkach-de
+ v.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfef8ffe@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:To Medicom: Product design — Summer colour
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 27.01 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e27873@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:✉ Email: Lunar New Year (APAC) / Valentine’s pair Black + White
+  — launch (other markets) · Valentine’s Day
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nPair launch email th
+ e day after 13.01. The email banner is in the Medicom package 24.12. No di
+ scount\, like all communication.\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:226ef5b0@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Medicom approved: Project Brief — Summer colour
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:713d9281@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ad budget for February: agree — Meta base\, drops\, gifting\, Goo
+ gle (at the meeting with Vlad)
+DESCRIPTION:Who: Nastya\, Maria\, Vlad\nHours: 3\nFlags: decision\nVlad pre
+ pares the figures from the “Budget” tab and last month’s actuals\; N
+ astya and Maria agree.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f749f01c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Medicom approved: colour sample — Basquiat
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60b91c1a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Decision: close Mailchimp before renewal 27.01
+DESCRIPTION:Who: Nastya\, Maria\nHours: 1.0\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10977a8a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Ad budget for February: final approval with Pavlo (at the general m
+ eeting)
+DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1.5\nFlags: decision\nAfter
+  approval Vlad sets the budgets following the “Budget ↑/↓” tasks.\
+ nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?l
+ ang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82655d9a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:To Medicom: Core press release and press photos (evergreen press ki
+ t)
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 08.02 (14 da
+ ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9445cc57@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Medicom approved: Product design — Summer colour
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48d478b7@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:✉ Email: Valentine’s — reminder\, delivery before the holiday
+  (US) · Valentine’s Day
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nHours: 1.0\nCalendar: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5584005@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:“Delivery for LNY 2027” deadline in ads and emails (≈a week b
+ efore the holiday — confirm with Yulia)
+DESCRIPTION:Flags: delivery deadline\, to confirm\nHK\, SG\, MY\nCalendar: 
+ https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9b3690@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:To Medicom: showreel and ad cut-downs
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 12.02 (14 da
+ ys). Medicom approves all product images.\nCalendar: https://nastyaderkach
+ -dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:92645824@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Levanta: start — contract and plan\, goals (sales via creators\, 
@@ -336,8 +347,20 @@ DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 4.5\nFlags: decision\nLevan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0bd97000@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:To Medicom: 繁中 translation: Core PDP and key pages
+DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 18.02 (14 da
+ ys). Only if Medicom confirms it approves translations (request 01.02).\nC
+ alendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lan
+ g=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:47dcd239@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:“Delivery for Valentine’s Day” deadline in ads and emails (
@@ -348,12 +371,12 @@ DESCRIPTION:Flags: delivery deadline\, to confirm\nUS\, HK (+ TH\, SG — p
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:73d7e9c9@core-calendar
-DTSTAMP:20261216T201626Z
+UID:dcdbedc4@core-calendar
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners — B
- asquiat
+SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners (EN +
+  繁中) — Basquiat
 DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 26.03. After
   post-production: the package has press photos\, posts and email banners f
  rom the shoot.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-co
@@ -361,19 +384,8 @@ DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 26.03. After
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:681786a9@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Legal pages (terms\, privacy): translate or keep EN with a note —
-  decision
-DESCRIPTION:Who: Nastya\, Maria\nHours: 1.0\nFlags: decision\nCalendar: htt
- ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:8ed01d46@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Medicom approved: Core press release and press photos (evergreen pr
@@ -384,7 +396,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ccf6b4d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:To Medicom: Levanta creator guideline (how we show the product)
@@ -396,7 +408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85e48fd9@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Medicom approved: showreel and ad cut-downs
@@ -406,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814ad428@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Sample 1 ready · Summer colour
@@ -416,7 +428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc9980cf@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Ad budget for March: agree — Meta base\, drops\, gifting\, Google
@@ -429,7 +441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:638ee68a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Ad budget for March: final approval with Pavlo (at the general meet
@@ -441,8 +453,18 @@ DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1.5\nFlags: decision\nAfter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:eb754363@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Medicom approved: 繁中 translation: Core PDP and key pages
+DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
+ rbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e7a30cbf@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Marketing samples for the shoot · Basquiat
@@ -452,19 +474,19 @@ DESCRIPTION:Who: Mina\nHours: 1\nFlags: risk\nProduct chain moved: it start
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cb81dfdf@core-calendar
-DTSTAMP:20261216T201626Z
+UID:2157906f@core-calendar
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Medicom approved: SMM plan and posts\, press photos\, email banners
-  — Basquiat
+  (EN + 繁中) — Basquiat
 DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
  rbrick-core-calendar./?lang=en#open
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ccbafc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:To Medicom: colour sample — Summer colour
@@ -474,8 +496,18 @@ DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 05.03 (14 da
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:9462178e@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Go / no-go: 繁中 publication 25.02
+DESCRIPTION:Who: Nastya\, Maria\nHours: 2.0\nFlags: decision\nCalendar: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c13ef6a6@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:To Medicom: art direction and press release — Summer colour
@@ -485,8 +517,18 @@ DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 10.03 (14 da
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:44ced1d2@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:繁體中文 site live: HK\, TW\, Macau
+DESCRIPTION:Who: Developer\, Nastya\nHours: 2\nCalendar: https://nastyaderk
+ ach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6dfaa41c@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Medicom approved: Levanta creator guideline (how we show the produc
@@ -496,11 +538,11 @@ DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:75984607@core-calendar
-DTSTAMP:20261216T201626Z
+UID:93b55214@core-calendar
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:To Medicom: drop page (PDP) — Basquiat
+SUMMARY:To Medicom: drop page (PDP) (EN + 繁中) — Basquiat
 DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 11.03 (14 da
  ys)\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
  ./?lang=en#open
@@ -508,7 +550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5e36ac@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Levanta: programme launch\, sending the first samples
@@ -517,20 +559,8 @@ DESCRIPTION:Who: Nora\, Maria\, Yulia\nHours: 5\nCalendar: https://nastyade
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0bd97000@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:To Medicom: 繁中 translation: Core PDP and key pages
-DESCRIPTION:Who: Mina\nHours: 1.5\nFlags: Medicom\nApproval by 18.03 (14 da
- ys). Only if Medicom confirms it approves translations (request 01.02).\nC
- alendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lan
- g=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5d05a057@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Medicom approved: colour sample — Summer colour
@@ -540,7 +570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ac8dd5f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:CRO in March — no implementation: developer is on 繁中 and the 
@@ -551,7 +581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c5960d6@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Medicom approved: art direction and press release — Summer colour
@@ -561,7 +591,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fb2a391b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:✉ (email 1) Teaser for existing subscribers · Basquiat
@@ -572,18 +602,18 @@ DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1eb244c1@core-calendar
-DTSTAMP:20261216T201626Z
+UID:3e76cef2@core-calendar
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Medicom approved: drop page (PDP) — Basquiat
+SUMMARY:Medicom approved: drop page (PDP) (EN + 繁中) — Basquiat
 DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
  rbrick-core-calendar./?lang=en#open
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1f14f553@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Basquiat
@@ -594,18 +624,8 @@ DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:eb754363@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
-SUMMARY:Medicom approved: 繁中 translation: Core PDP and key pages
-DESCRIPTION:Who: Medicom\nCalendar: https://nastyaderkach-dev.github.io/bea
- rbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:4931d00b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Ad budget for April: agree — Meta base\, drops\, gifting\, Google
@@ -618,7 +638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:759e25ad@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
@@ -629,7 +649,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80a3021a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:ANNOUNCEMENT AND PRE-ORDER: site\, email\, post\, ads · Basquiat
@@ -644,7 +664,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3c85c53@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:✉ (email 3) Available now CTA: take me to the store · Basquiat
@@ -655,18 +675,8 @@ DESCRIPTION:Who: Nastya\, Maria\, Netpeak\nHours: 1.0\nPer Maria’s calend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:138cc1e4@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
-SUMMARY:Go / no-go: 繁中 publication 29.03
-DESCRIPTION:Who: Nastya\, Maria\nHours: 2.0\nFlags: decision\nCalendar: htt
- ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5c0c5c46@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Ad budget for April: final approval with Pavlo (at the general meet
@@ -678,18 +688,8 @@ DESCRIPTION:Who: Pavlo\, Nastya\, Maria\nHours: 1.5\nFlags: decision\nAfter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:44ced1d2@core-calendar
-DTSTAMP:20261216T201626Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-SUMMARY:繁體中文 site live: HK\, TW\, Macau
-DESCRIPTION:Who: Developer\, Nastya\nHours: 2\nCalendar: https://nastyaderk
- ach-dev.github.io/bearbrick-core-calendar./?lang=en#open
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:32916e33@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Decision: continue SEO after the pilot? KPI vs baseline
@@ -701,7 +701,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:62adcd63@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
@@ -712,7 +712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:51429d2e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Marketing samples for the shoot · Summer colour
@@ -723,7 +723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9e01ae0d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners (EN +
@@ -736,7 +736,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4c7eebaf@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Ad budget for May: agree — Meta base\, drops\, gifting\, Google (
@@ -749,7 +749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e2a6b5c@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Ad budget for May: final approval with Pavlo (at the general meetin
@@ -762,7 +762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6fa7996@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Medicom approved: SMM plan and posts\, press photos\, email banners
@@ -773,7 +773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d952bcc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:To Medicom: drop page (PDP) (EN + 繁中) — Summer colour
@@ -785,7 +785,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0475ca3@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:“Delivery for Mother’s Day” deadline in ads and emails (≈a 
@@ -796,7 +796,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f97d7557@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:To Medicom: Project Brief — Halloween
@@ -807,7 +807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0af4eb1a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:✉ (email 1) Teaser for existing subscribers · Summer colour
@@ -819,7 +819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81eec9a0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Ad budget for June: agree — Meta base\, drops\, gifting\, Google 
@@ -832,7 +832,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:77472943@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Medicom approved: drop page (PDP) (EN + 繁中) — Summer colour
@@ -842,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c479113@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Ad budget for June: final approval with Pavlo (at the general meeti
@@ -855,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f4f84069@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Medicom approved: Project Brief — Halloween
@@ -865,7 +865,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70ff9d21@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Summer colour
@@ -877,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:63dc5ad5@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:To Medicom: Product design — Halloween
@@ -888,7 +888,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fb9980@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
@@ -899,7 +899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:883fb7b3@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Levanta: decision after 3 months — scale or not (sales\, cost per
@@ -912,7 +912,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1195ee72@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:LAUNCH: site\, email\, post\, ads · Summer colour
@@ -922,7 +922,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4390b995@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:✉ (email 3) Available now CTA: take me to the store · Summer col
@@ -935,7 +935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1fc43ed8@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:To Medicom: posts\, email banner (EN + 繁中) — Qixi
@@ -946,7 +946,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:385495b5@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Advent concept: approve (Nastya\, Maria) · Advent
@@ -956,7 +956,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8c3f1b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
@@ -967,7 +967,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c14e9df7@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Medicom approved: Product design — Halloween
@@ -977,7 +977,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:975d1536@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:“Delivery for Father’s Day” deadline in ads and emails (≈a 
@@ -988,7 +988,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c13cf47@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:Phase 2 decision: 繁中 results and the next language — 简体
@@ -1004,7 +1004,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d22d4ae@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:To Medicom: Project Brief — Reissue
@@ -1015,7 +1015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9d9ee282@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Medicom approved: posts\, email banner (EN + 繁中) — Qixi
@@ -1025,7 +1025,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b8a20d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Ad budget for July: agree — Meta base\, drops\, gifting\, Google 
@@ -1038,7 +1038,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e76adbb4@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:Ad budget for July: final approval with Pavlo (at the general meeti
@@ -1051,7 +1051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b327be2f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:To Medicom: page (PDP) (EN + 繁中) — Qixi
@@ -1062,7 +1062,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cebc59ed@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Sample 1 ready · Halloween
@@ -1072,7 +1072,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd81edda@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Medicom approved: Project Brief — Reissue
@@ -1082,7 +1082,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b5a23d2@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:To Medicom: colour sample — Halloween
@@ -1093,7 +1093,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1742bd6d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:To Medicom: Product design — Reissue
@@ -1104,7 +1104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7a316162@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Medicom approved: page (PDP) (EN + 繁中) — Qixi
@@ -1114,7 +1114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ffdfafd4@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Medicom approved: colour sample — Halloween
@@ -1124,7 +1124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9cbb97d@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Medicom approved: Product design — Reissue
@@ -1134,7 +1134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb8474d6@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:PDP live + ads + post · Qixi
@@ -1144,7 +1144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7bc79c8b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:✉ Event email: launch (the day after PDP live) · Qixi
@@ -1154,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a30aadc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:Ad budget for August: agree — Meta base\, drops\, gifting\, Googl
@@ -1167,7 +1167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:46438c68@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Ad budget for August: final approval with Pavlo (at the general mee
@@ -1180,7 +1180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70f3355a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:✉ Email: reminder — delivery before the holiday · Qixi
@@ -1190,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e8a3c30@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:To Medicom: art direction and press release — Halloween
@@ -1201,7 +1201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:924ffa24@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:“Delivery for Qixi” deadline in ads and emails (≈a week befor
@@ -1213,7 +1213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:813181b0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:To Medicom: Project Brief — CNY 2028
@@ -1226,7 +1226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04bd8e38@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:Sample 1 ready · Reissue
@@ -1236,7 +1236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:428ca510@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Medicom approved: art direction and press release — Halloween
@@ -1246,7 +1246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:efad60c3@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:To Medicom: colour sample — Reissue
@@ -1257,7 +1257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:049c9f62@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Marketing samples for the shoot · Halloween
@@ -1267,7 +1267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:46cf7a84@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Ad budget for September: agree — Meta base\, drops\, gifting\, Go
@@ -1280,7 +1280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3424973@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:Ad budget for September: final approval with Pavlo (at the general 
@@ -1293,7 +1293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b66c9ff0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:To Medicom: Product design — CNY 2028
@@ -1304,7 +1304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20d67dd3@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Medicom approved: Project Brief — CNY 2028
@@ -1314,7 +1314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dde69e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Medicom approved: colour sample — Reissue
@@ -1324,7 +1324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a831fd56@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:To Medicom: page design and all 24 advent windows · Advent
@@ -1335,7 +1335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d87a7bf7@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:To Medicom: art direction and press release — Reissue
@@ -1346,7 +1346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32e3a3f5@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Medicom approved: Product design — CNY 2028
@@ -1356,7 +1356,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d87a2a7@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Medicom approved: page design and all 24 advent windows · Advent
@@ -1366,7 +1366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a53471ac@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners (EN +
@@ -1378,7 +1378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e7c10f2@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Medicom approved: art direction and press release — Reissue
@@ -1388,7 +1388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f778a604@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Ad budget for October: agree — Meta base\, drops\, gifting\, Goog
@@ -1401,7 +1401,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:204659fd@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Marketing samples for the shoot · Reissue
@@ -1411,7 +1411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3045dd19@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Ad budget for October: final approval with Pavlo (at the general me
@@ -1424,7 +1424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1fc518@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Medicom approved: SMM plan and posts\, press photos\, email banners
@@ -1435,7 +1435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fab07e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Sample 1 ready · CNY 2028
@@ -1445,7 +1445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7812f132@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:To Medicom: colour sample — CNY 2028
@@ -1456,7 +1456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:94541629@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:To Medicom: drop page (PDP) (EN + 繁中) — Halloween
@@ -1467,7 +1467,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5300cf86@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Medicom approved: colour sample — CNY 2028
@@ -1477,7 +1477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8b310af@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:✉ (email 1) Teaser for existing subscribers · Halloween
@@ -1489,7 +1489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2853b620@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Medicom approved: drop page (PDP) (EN + 繁中) — Halloween
@@ -1499,7 +1499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be92d3dc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Ad budget for November: agree — Meta base\, drops\, gifting\, Goo
@@ -1512,7 +1512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c67b5a86@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners (EN +
@@ -1524,7 +1524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f9de635@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Ad budget for November: final approval with Pavlo (at the general m
@@ -1537,7 +1537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f99c880e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:To Medicom: art direction and press release — CNY 2028
@@ -1548,7 +1548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a910b16@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:“Delivery for Halloween” deadline in ads and emails (≈a week 
@@ -1559,7 +1559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0be0e9d5@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Halloween
@@ -1571,7 +1571,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815ba8f1@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
@@ -1582,7 +1582,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb66ab6@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:LAUNCH: site\, email\, post\, ads · Halloween
@@ -1592,7 +1592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:563bc7cc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:✉ (email 3) Available now CTA: take me to the store · Halloween
@@ -1604,7 +1604,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70a7c0a7@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Medicom approved: SMM plan and posts\, press photos\, email banners
@@ -1615,7 +1615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:70bfc290@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
@@ -1626,7 +1626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e780281@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Medicom approved: art direction and press release — CNY 2028
@@ -1636,7 +1636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae1be45@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:To Medicom: drop page (PDP) (EN + 繁中) — Reissue
@@ -1647,7 +1647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:731f50e7@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:Marketing samples for the shoot · CNY 2028
@@ -1657,7 +1657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7ce82563@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Ad budget for December: agree — Meta base\, drops\, gifting\, Goo
@@ -1670,7 +1670,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae490834@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271126
 SUMMARY:Ad budget and goals for 2028: draft — base\, drops\, Google\, cos
@@ -1684,7 +1684,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0f833f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:✉ Advent teaser: post + email · Advent
@@ -1694,7 +1694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d44b2ce3@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Ad budget for December: final approval with Pavlo (at the general m
@@ -1707,7 +1707,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c663280@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:✉ (email 1) Teaser for existing subscribers · Reissue
@@ -1719,7 +1719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86f2fcff@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Medicom approved: drop page (PDP) (EN + 繁中) — Reissue
@@ -1729,7 +1729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fcbfa563@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:Ad budget and goals for 2028: approve with Pavlo (at the general me
@@ -1741,7 +1741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f22456ee@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · Reissue
@@ -1753,7 +1753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e967e198@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Advent start: window 1 · Advent
@@ -1763,7 +1763,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9f63148b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:✉ “Advent is open” email — to subscribers (the cheapest tra
@@ -1776,7 +1776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15e4e01a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271207
 SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
@@ -1787,7 +1787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb83df2@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:LAUNCH: site\, email\, post\, ads · Reissue
@@ -1797,7 +1797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15e602a6@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:✉ (email 3) Available now CTA: take me to the store · Reissue
@@ -1809,7 +1809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b1a08090@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:To Medicom: SMM plan and posts\, press photos\, email banners (EN +
@@ -1821,7 +1821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ed32e733@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
@@ -1832,7 +1832,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:19d0fc69@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY:“Delivery for Christmas” deadline in ads and emails (≈a week 
@@ -1843,7 +1843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89bbf113@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271221
 DTEND;VALUE=DATE:20271222
 SUMMARY:Ad budget for January: agree — Meta base\, drops\, gifting\, Goog
@@ -1856,7 +1856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e19ebfb@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Ad budget for January: final approval with Pavlo (at the general me
@@ -1869,7 +1869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:897bf094@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Medicom approved: SMM plan and posts\, press photos\, email banners
@@ -1880,7 +1880,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad6ef775@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:To Medicom: drop page (PDP) (EN + 繁中) — CNY 2028
@@ -1892,7 +1892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5111bc56@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280113
 SUMMARY:✉ (email 1) Teaser for existing subscribers · CNY 2028
@@ -1904,7 +1904,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37743bdb@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Medicom approved: drop page (PDP) (EN + 繁中) — CNY 2028
@@ -1914,7 +1914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:284b595f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
 SUMMARY:“Delivery for CNY 2028” deadline in ads and emails (≈a week b
@@ -1925,7 +1925,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e2669c0@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280119
 DTEND;VALUE=DATE:20280120
 SUMMARY:✉ (email 2) Reveal Product: Sign-up Phase · CNY 2028
@@ -1937,7 +1937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc19588c@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:✉ 24 h early access for subscribers (not in Maria’s calendar 
@@ -1948,7 +1948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b6a2b8@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:LAUNCH: site\, email\, post\, ads · CNY 2028
@@ -1958,7 +1958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea2add11@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280126
 DTEND;VALUE=DATE:20280127
 SUMMARY:✉ (email 3) Available now CTA: take me to the store · CNY 2028
@@ -1970,7 +1970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e602c8d2@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20280201
 DTEND;VALUE=DATE:20280202
 SUMMARY:✉ Last reminder (email) (not in Maria’s calendar — to agree) 
@@ -1981,7 +1981,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7c79cd2e@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Summer colour: agree the drop (colour\, markets\, date 01.06) — a
@@ -1995,7 +1995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0c9777@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Google Ads after 3 months: continue? KPI — +7…15 orders a month
@@ -2009,7 +2009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81f17977@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:CRO after the contract: continue? KPI — payment from ≈21% to 23
@@ -2023,7 +2023,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76d23a1a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Email / retention after 3 months: continue? KPI — 5–8% of site 
@@ -2037,7 +2037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5849700a@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SMM agency after 3 months: continue? KPI — +5 orders a month (UTM
@@ -2051,7 +2051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26aa373f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Approve the Basquiat drop with Pavlo: launch date\, markets\, price
@@ -2065,7 +2065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:209916cc@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Approve the Summer colour drop with Pavlo: launch date\, markets\, 
@@ -2078,7 +2078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d12dac3b@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270723
 SUMMARY:Approve the Halloween drop with Pavlo: launch date\, markets\, pric
@@ -2091,7 +2091,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:deb43173@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Approve the Reissue drop with Pavlo: launch date\, markets\, price\
@@ -2104,7 +2104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e4cbef4@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:Approve the CNY 2028 drop with Pavlo: launch date\, markets\, price
@@ -2117,7 +2117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ef99900@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Approve with Pavlo: Valentine's Day (stereo pair\, markets\, date 1
@@ -2131,7 +2131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9e2c2772@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Approve with Pavlo: advent calendar — concept\, traffic budget\, 
@@ -2143,7 +2143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3326b55@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Approve with Pavlo: Qixi — the pair\, markets HK/SG/MY/TW\, budge
@@ -2155,7 +2155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e690ec2@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
@@ -2167,7 +2167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9301990@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
@@ -2179,7 +2179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab5ad113@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
@@ -2191,7 +2191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2eb2323f@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
 SUMMARY:Quarterly review: approve with Pavlo — drop calendar\, markets\, 
@@ -2203,7 +2203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef6df7fa@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:SMM agency: volume and contract — agree with Pavlo (≈110 h a mo
@@ -2219,8 +2219,704 @@ DESCRIPTION:Who: Nastya\, Maria\, Pavlo\nHours: 2.5\nFlags: decision\nPer t
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2c080236@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:▶ Start: ad creatives — Valentine's Day
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 30.12.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbaa3721@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:▶ Start: email «Stereo pair launch / LNY» — Valentine's Day
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nWork starts today. The 
+ «email «Stereo pair launch / LNY»» task runs until 06.01.\nCalendar: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e04eb3@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:▶ Start: email «Reminder: delivery before the holiday» — Vale
+ ntine's Day
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nWork starts today. The 
+ «email «Reminder: delivery before the holiday»» task runs until 19.01.
+ \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
+ lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acf4cf08@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:▶ Start: page — Valentine's Day
+DESCRIPTION:Who: Simon\nWork starts today. The «page» task runs until 23.
+ 12.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar
+ ./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ce5c1c6@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:▶ Start: shoot — Basquiat
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nWork starts today. The «shoot» tas
+ k runs until 17.02.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:820dbabb@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:▶ Start: ad creatives — Basquiat
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 03.03.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:086e103b@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:▶ Start: email 1 «Teaser» — Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 1
+  «Teaser»» task runs until 09.03.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e13f0e3@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:▶ Start: email 2 «Reveal + sign-up» — Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 2
+  «Reveal + sign-up»» task runs until 09.03.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f743828@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:▶ Start: email 3 «Available now» — Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 3
+  «Available now»» task runs until 11.03.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2ad9c0@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:▶ Start: email «Early access 24 h» — Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Early access 24 h»» task runs until 12.03.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7930c5fb@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:▶ Start: email «Last reminder» — Basquiat
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Last reminder»» task runs until 19.03.\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f173819a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:▶ Start: page — Basquiat
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 16.02.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:635550a4@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:▶ Start: SMM posts — Basquiat
+DESCRIPTION:Who: SMM\, Simon\, Maria\nWork starts today. The «SMM posts» 
+ task runs until 08.03.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce12e88b@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:▶ Start: media and PR — Basquiat
+DESCRIPTION:Who: Nora\nWork starts today. The «media and PR» task runs un
+ til 24.02.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9236269b@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:▶ Start: shoot — Summer colour
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nWork starts today. The «shoot» tas
+ k runs until 01.04.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4301745c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:▶ Start: ad creatives — Summer colour
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 10.05.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d699ba07@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:▶ Start: email 1 «Teaser» — Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 1
+  «Teaser»» task runs until 21.04.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cfdc9d6@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:▶ Start: email 2 «Reveal + sign-up» — Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 2
+  «Reveal + sign-up»» task runs until 21.04.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fda10e24@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:▶ Start: email 3 «Available now» — Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 3
+  «Available now»» task runs until 23.04.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac78299@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:▶ Start: email «Early access 24 h» — Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Early access 24 h»» task runs until 20.05.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa1eaa3a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:▶ Start: email «Last reminder» — Summer colour
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Last reminder»» task runs until 27.05.\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e2367d8c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:▶ Start: page — Summer colour
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 16.04.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f9c69a7@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:▶ Start: SMM posts — Summer colour
+DESCRIPTION:Who: SMM\, Simon\, Maria\nWork starts today. The «SMM posts» 
+ task runs until 20.04.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e5660fa@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:▶ Start: media and PR — Summer colour
+DESCRIPTION:Who: Nora\nWork starts today. The «media and PR» task runs un
+ til 05.05.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48fe796d@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:▶ Start: ad creatives — Qixi
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 01.07.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3533154@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:▶ Start: email «Launch» — Qixi
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nWork starts today. The 
+ «email «Launch»» task runs until 05.07.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:771878b4@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:▶ Start: email «Reminder: delivery before the holiday» — Qixi
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Reminder: delivery before the holiday»» task runs until 16.07.\nCalend
+ ar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#
+ open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71f833cf@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:▶ Start: page — Qixi
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 18.06.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:145ed48c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:▶ Start: SMM posts — Qixi
+DESCRIPTION:Who: SMM\, Simon\nWork starts today. The «SMM posts» task run
+ s until 31.05.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-co
+ re-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c18e52d@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:▶ Start: shoot — Halloween
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nWork starts today. The «shoot» tas
+ k runs until 12.08.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5daabb@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:▶ Start: ad creatives — Halloween
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 07.10.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85548e1a@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:▶ Start: email 1 «Teaser» — Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 1
+  «Teaser»» task runs until 01.09.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff41f5fb@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:▶ Start: email 2 «Reveal + sign-up» — Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 2
+  «Reveal + sign-up»» task runs until 01.09.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac9cfb7d@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:▶ Start: email 3 «Available now» — Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 3
+  «Available now»» task runs until 03.09.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2bc0f2c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:▶ Start: email «Early access 24 h» — Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Early access 24 h»» task runs until 15.10.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c471704@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:▶ Start: email «Last reminder» — Halloween
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Last reminder»» task runs until 22.10.\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05196674@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:▶ Start: page — Halloween
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 22.09.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31fce19d@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:▶ Start: SMM posts — Halloween
+DESCRIPTION:Who: SMM\, Simon\, Maria\nWork starts today. The «SMM posts» 
+ task runs until 31.08.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:502f0983@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:▶ Start: media and PR — Halloween
+DESCRIPTION:Who: Nora\nWork starts today. The «media and PR» task runs un
+ til 30.09.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13c841ed@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:▶ Start: ad creatives — Advent
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 25.08.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8abac985@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:▶ Start: email «Advent teaser» — Advent
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nWork starts today. The 
+ «email «Advent teaser»» task runs until 06.11.\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:507a397c@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:▶ Start: email «Advent is open» — Advent
+DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nWork starts today. The 
+ «email «Advent is open»» task runs until 07.11.\nCalendar: https://nas
+ tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0eb866e@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:▶ Start: page — Advent
+DESCRIPTION:Who: James\, Oleh\nWork starts today. The «page» task runs un
+ til 09.08.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b683167@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:▶ Start: shoot — Reissue
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nWork starts today. The «shoot» tas
+ k runs until 21.09.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cbcc528@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:▶ Start: ad creatives — Reissue
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 15.11.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9741801@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:▶ Start: email 1 «Teaser» — Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 1
+  «Teaser»» task runs until 11.10.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5f186c2@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:▶ Start: email 2 «Reveal + sign-up» — Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 2
+  «Reveal + sign-up»» task runs until 11.10.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a4f4ae7@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:▶ Start: email 3 «Available now» — Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 3
+  «Available now»» task runs until 13.10.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832cc4e6@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:▶ Start: email «Early access 24 h» — Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Early access 24 h»» task runs until 25.11.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28f698e6@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:▶ Start: email «Last reminder» — Reissue
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Last reminder»» task runs until 02.12.\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:201d61cc@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:▶ Start: page — Reissue
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 29.10.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:944ba0aa@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:▶ Start: SMM posts — Reissue
+DESCRIPTION:Who: SMM\, Simon\, Maria\nWork starts today. The «SMM posts» 
+ task runs until 08.10.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:655a3cef@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:▶ Start: media and PR — Reissue
+DESCRIPTION:Who: Nora\nWork starts today. The «media and PR» task runs un
+ til 10.11.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:525a8a5f@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:▶ Start: shoot — CNY 2028
+DESCRIPTION:Who: SMM\, Nastya\, Maria\nWork starts today. The «shoot» tas
+ k runs until 10.11.\nCalendar: https://nastyaderkach-dev.github.io/bearbri
+ ck-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b8e567@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:▶ Start: ad creatives — CNY 2028
+DESCRIPTION:Who: Oleh\nWork starts today. The «ad creatives» task runs un
+ til 04.01.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16a8fccc@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:▶ Start: email 1 «Teaser» — CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 1
+  «Teaser»» task runs until 30.11.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22754885@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:▶ Start: email 2 «Reveal + sign-up» — CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 2
+  «Reveal + sign-up»» task runs until 30.11.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b5662d3@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:▶ Start: email 3 «Available now» — CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 3
+  «Available now»» task runs until 02.12.\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f18dfa0@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:▶ Start: email «Early access 24 h» — CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Early access 24 h»» task runs until 14.01.\nCalendar: https://nastyade
+ rkach-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:146d3235@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:▶ Start: email «Last reminder» — CNY 2028
+DESCRIPTION:Who: Netpeak\, Nastya\, Maria\nWork starts today. The «email 
+ «Last reminder»» task runs until 21.01.\nCalendar: https://nastyaderkac
+ h-dev.github.io/bearbrick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9363bc78@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:▶ Start: page — CNY 2028
+DESCRIPTION:Who: Maria\, Nastya\nWork starts today. The «page» task runs 
+ until 30.11.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core
+ -calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38534b33@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:▶ Start: SMM posts — CNY 2028
+DESCRIPTION:Who: SMM\, Simon\, Maria\nWork starts today. The «SMM posts» 
+ task runs until 29.11.\nCalendar: https://nastyaderkach-dev.github.io/bear
+ brick-core-calendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b56485@core-calendar
+DTSTAMP:20261216T202512Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:▶ Start: media and PR — CNY 2028
+DESCRIPTION:Who: Nora\nWork starts today. The «media and PR» task runs un
+ til 29.12.\nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-c
+ alendar./?lang=en#open
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:smm-2027-02-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:To Medicom: SMM posts for the week 01.02–07.02
@@ -2231,7 +2927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Medicom approved: SMM posts for the week 01.02–07.02
@@ -2241,7 +2937,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-08m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:To Medicom: SMM posts for the week 08.02–14.02
@@ -2252,7 +2948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-08k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Medicom approved: SMM posts for the week 08.02–14.02
@@ -2262,7 +2958,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-15m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:To Medicom: SMM posts for the week 15.02–21.02
@@ -2273,7 +2969,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-15k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Medicom approved: SMM posts for the week 15.02–21.02
@@ -2283,7 +2979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-22m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:To Medicom: SMM posts for the week 22.02–28.02
@@ -2294,7 +2990,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-02-22k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Medicom approved: SMM posts for the week 22.02–28.02
@@ -2304,7 +3000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:To Medicom: SMM posts for the week 01.03–07.03
@@ -2315,7 +3011,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Medicom approved: SMM posts for the week 01.03–07.03
@@ -2325,7 +3021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-08m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:To Medicom: SMM posts for the week 08.03–14.03
@@ -2336,7 +3032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-08k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Medicom approved: SMM posts for the week 08.03–14.03
@@ -2346,7 +3042,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-15m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:To Medicom: SMM posts for the week 15.03–21.03
@@ -2357,7 +3053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-15k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Medicom approved: SMM posts for the week 15.03–21.03
@@ -2367,7 +3063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-22m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:To Medicom: SMM posts for the week 22.03–28.03
@@ -2378,7 +3074,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-22k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Medicom approved: SMM posts for the week 22.03–28.03
@@ -2388,7 +3084,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-29m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:To Medicom: SMM posts for the week 29.03–04.04
@@ -2399,7 +3095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-03-29k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Medicom approved: SMM posts for the week 29.03–04.04
@@ -2409,7 +3105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-05m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:To Medicom: SMM posts for April
@@ -2420,7 +3116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-04-05k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Medicom approved: SMM posts for April
@@ -2430,7 +3126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:To Medicom: SMM posts for May
@@ -2442,7 +3138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-05-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Medicom approved: SMM posts for May
@@ -2452,7 +3148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:To Medicom: SMM posts for June
@@ -2463,7 +3159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-06-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Medicom approved: SMM posts for June
@@ -2473,7 +3169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:To Medicom: SMM posts for July
@@ -2484,7 +3180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-07-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Medicom approved: SMM posts for July
@@ -2494,7 +3190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:To Medicom: SMM posts for August
@@ -2505,7 +3201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-08-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Medicom approved: SMM posts for August
@@ -2515,7 +3211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:To Medicom: SMM posts for September
@@ -2526,7 +3222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-09-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Medicom approved: SMM posts for September
@@ -2536,7 +3232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:To Medicom: SMM posts for October
@@ -2547,7 +3243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-10-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Medicom approved: SMM posts for October
@@ -2557,7 +3253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:To Medicom: SMM posts for November
@@ -2568,7 +3264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-11-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Medicom approved: SMM posts for November
@@ -2578,7 +3274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:To Medicom: SMM posts for December
@@ -2589,7 +3285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2027-12-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Medicom approved: SMM posts for December
@@ -2599,7 +3295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01m@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:To Medicom: SMM posts for January
@@ -2611,7 +3307,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smm-2028-01-01k@core-calendar
-DTSTAMP:20261216T201626Z
+DTSTAMP:20261216T202512Z
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
 SUMMARY:Medicom approved: SMM posts for January
