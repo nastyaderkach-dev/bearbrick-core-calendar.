@@ -272,7 +272,9 @@ function hrsIn(t,a,b,p){const d0=P(t.d),d1=P(t.e);let n=0,k=0;for(let d=d0;d<=d1
   const tot=p?(t.h[p]||0):Object.values(t.h).reduce((x,y)=>x+y,0);return tot*k/n}
 // 16.12.2026: meetings are skipped only on the public holidays themselves (Christmas, New Year)
 const inHol=ms=>D.tasks.some(t=>t.k==='hol'&&/^(Різдво|Новий рік)/.test(t.t)&&P(t.d)===ms);
-function capOf(i){const a=spA(i),b=spB(i),cap={};for(const t of D.tasks){if(t.k==='hol')continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}return cap}
+// tasks of drops «під питанням» (grey: BB1, Fortnite) do not count in the load, as in the main calendar
+const isGrey=t=>t.L&&(D.launches.find(l=>l.id===t.L)||{}).grey;
+function capOf(i){const a=spA(i),b=spB(i),cap={};for(const t of D.tasks){if(t.k==='hol'||isGrey(t))continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}return cap}
 const tue=i=>{let d=spA(i);while(new Date(d).getUTCDay()!==2)d+=DAY;return d};
 const thu2=i=>{let d=spA(i)+7*DAY;while(new Date(d).getUTCDay()!==4)d+=DAY;return d};
 
@@ -496,7 +498,7 @@ function render(){
       <div>${cell(ts.filter(t=>P(t.e)<w2),!sel)}</div><div>${cell(ts.filter(t=>P(t.e)>=w2),!sel)}</div></div>`;
   }else{
     const ppl=D.people.filter(p=>p!=='Medicom'&&T.some(t=>t.o.includes(p))&&(!sel||p===sel));
-    h+=`<h3 class="sh">Люди</h3>${ppl.map(p=>{const mine=T.filter(t=>t.o.includes(p)&&!t.f.includes('weekly'));const hr=Math.round(T.filter(t=>t.o.includes(p)).reduce((x,t)=>x+hrsIn(t,a,b,p),0));
+    h+=`<h3 class="sh">Люди</h3>${ppl.map(p=>{const mine=T.filter(t=>t.o.includes(p)&&!t.f.includes('weekly'));const hr=Math.round(T.filter(t=>t.o.includes(p)&&!isGrey(t)).reduce((x,t)=>x+hrsIn(t,a,b,p),0));
       const od=mine.filter(t=>!done(t)&&P(t.e)<TODAY).length,dn=mine.filter(done).length;
       return `<details class="per"${sel?' open':''}><summary><b>${esc(p)}</b><span>${mine.length} ${plz(mine.length)}${dn?` · готово ${dn}`:''}${od?` · <em>прострочено ${od}</em>`:''} · ≈${hr} год${hr>72?' · <em>перевантаження</em>':''}</span></summary>
         <div class="pg"><div class="hd">Тиждень 1</div><div class="hd">Тиждень 2</div><div>${cell(T.filter(t=>t.o.includes(p)&&P(t.e)<w2))}</div><div>${cell(T.filter(t=>t.o.includes(p)&&P(t.e)>=w2))}</div></div></details>`}).join('')}`;
