@@ -105,6 +105,16 @@ details.ppl>summary{cursor:pointer;font-weight:800;font-stretch:112%;padding:10p
 .spnav select{padding:6px 8px;border:1px solid var(--line);background:var(--bg)}
 .spnav .btn{width:auto;height:auto;font-size:14px}
 @media(max-width:900px){.board{grid-template-columns:1fr 1fr}}@media(max-width:560px){.board{grid-template-columns:1fr}}
+.goal{font-size:17px;margin:6px 0 0}
+.tb td.mm.wn{color:#a35200;font-weight:700;background:none}.tb td.mm.bad{color:var(--red);font-weight:700;background:none}
+details.per{border-top:1px solid var(--line)}details.per>summary{cursor:pointer;padding:10px 0;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}details.per>summary b{font-weight:800;font-stretch:112%;font-size:16px;min-width:7em}details.per>summary span{color:var(--mut);font-size:13.5px}details.per>summary em{font-style:normal;color:var(--red);font-weight:700}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px;align-items:start;font-size:13.5px}
+.pg .hd{font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--ink);padding-bottom:4px}
+.pg .pn{font-weight:800;font-stretch:112%;padding-top:6px;border-top:1px solid var(--line)}.pg .pn a{color:inherit;text-decoration:none}
+.pg>div:not(.hd){padding-top:6px}@media(max-width:640px){.pg{grid-template-columns:1fr}}
+.pg .t{background:var(--soft);border-left:3px solid var(--line);padding:5px 8px;margin-bottom:5px;line-height:1.35}
+.pg .t.ok{border-left-color:var(--ok);color:var(--mut)}.pg .t.bad{border-left-color:var(--red)}
+.pg .tg{font-size:12px;color:var(--mut);margin-top:2px}.pg .tg.bad{color:var(--red);font-weight:700}
 .rules{margin:0;padding-left:18px;font-size:14px}
 .sp span{min-height:0!important}
 @media(max-width:640px){.tb .mm{display:none}.tb.lanes thead{display:none}.tb .nx{width:auto}}
@@ -388,56 +398,65 @@ function renderMe(cur){
   h+=`<p class="link">Посилання, яке відкриває одразу ваші задачі: <a href="${esc(url)}">${esc(url)}</a></p>`;
   return h;
 }
+// 16.12.2026 (v4): one simple sprint screen for the whole team —
+// 1) what we launch and whether its preparation is finished in advance, 2) who does what by week, 3) what to start now for later launches
+const plz=n=>n%10===1&&n%100!==11?'задача':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'задачі':'задач';
+const TYPE=t=>t.f.includes('launch')?'запуск':t.f.includes('decision')?'рішення':({'Листи':'лист','Сторінки і сайт':'сайт','Реклама':'реклама','Креативи і контент':'контент','Medicom і продукт':'Medicom','PR і медіа':'PR','Звіти':'звіт'})[actOf(t)]||'';
+function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id&&t.k!=='hol');
+  const extra=L0.what==='запуск'?[]:[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)]];
+  return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
+const evName=(L0,e)=>({'лист':'Лист','сторінка':'Сторінка на сайті','реклама':'Старт реклами','запуск':'Старт продажу'})[L0.what]+(L0.what==='реклама'?': '+evShort(L0,e):L0.what==='лист'?': '+e.t.replace(/^Email: /,'').replace(/ \(немає.*$/,'').slice(0,60):'');
 function render(){
-  GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);
+  GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);S.L='';
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
-  const tabs=`<div class="tabs" role="tablist"><button type="button" role="tab" data-m="me" aria-selected="${S.m!=='plan'}">Мої задачі</button><button type="button" role="tab" data-m="plan" aria-selected="${S.m==='plan'}">Планування</button></div>`;
+  const i=S.sp,a=spA(i),b=spB(i),w2=a+7*DAY;
   const M=document.getElementById('main');
-  const bindTabs=()=>M.querySelectorAll('.tabs button').forEach(x=>x.onclick=()=>{S.m=x.dataset.m;save();render()});
-  if(S.m!=='plan'){
-    M.innerHTML=tabs+renderMe(cur);bindTabs();
-    M.querySelectorAll('.who button').forEach(x=>x.onclick=()=>{S.p=S.p===x.dataset.p?'':x.dataset.p;save();render()});
-    const go=n=>{S.sp=Math.max(0,Math.min(NS-1,n));history.replaceState(null,'','#s'+(S.sp+1));render()};
-    M.querySelector('#prev').onclick=()=>go(S.sp-1);M.querySelector('#next').onclick=()=>go(S.sp+1);
-    const fn=M.querySelector('#fnow');if(fn)fn.onclick=()=>go(cur);
-    return;
-  }
-  // 16.12.2026 (v3): planning = one question — what do we work on in these two weeks, by action
-  const i=S.sp,a=spA(i),b=spB(i);
-  let h=tabs+`<div class="spnav"><button type="button" id="prev" aria-label="Попередній спринт" ${i<=0?'disabled':''}>‹</button><h2>Спринт ${i+1} · ${fmt(a)}–${fmt(b)}</h2><button type="button" id="next" aria-label="Наступний спринт">›</button>${i!==cur?'<button type="button" class="btn" id="fnow">До поточного</button>':'<span class="note" style="margin:0"><b>поточний</b></span>'}
-   <select id="fL" aria-label="Дроп" style="margin-left:auto"><option value="">Усі дропи</option>${live().map(l=>`<option value="${l.id}" ${l.id===S.L?'selected':''}>${esc(l.short)}</option>`).join('')}</select></div>
-   <p class="meta">${esc(spLabel(i))}</p>`;
-  {const w=[];const ov=Object.entries(capOf(i)).filter(([,v])=>v>72);if(ov.length)w.push('перевантаження: '+ov.map(([p,v])=>p+' '+Math.round(v)+' год').join(', '));
-   for(const t of D.tasks.filter(t=>t.k==='hol'&&/Різдво|Новий рік/.test(t.t)&&P(t.d)>=a&&P(t.d)<=b))w.push(t.t+' '+fmt(P(t.d)));
+  let h=`<div class="spnav"><button type="button" id="prev" aria-label="Попередній спринт" ${i<=0?'disabled':''}>‹</button><h2>Спринт ${i+1} · ${fmt(a)}–${fmt(b)}</h2><button type="button" id="next" aria-label="Наступний спринт">›</button>${i!==cur?'<button type="button" class="btn" id="fnow">До поточного</button>':'<span class="note" style="margin:0"><b>поточний</b></span>'}</div>
+   <p class="goal"><b>Ціль:</b> ${esc(spName(i).main)}${spName(i).more.length?' + '+esc(spName(i).more.join(' + ')):''}</p>`;
+  {const w=[];for(const t of D.tasks.filter(t=>t.k==='hol'&&/Різдво|Новий рік/.test(t.t)&&P(t.d)>=a&&P(t.d)<=b))w.push(t.t+' '+fmt(P(t.d)));
    for(const c of (D.closures||[]).filter(c=>P(c.d)<=b&&P(c.e)>=a))w.push('Medicom не відповідає '+fmt(P(c.d))+'–'+fmt(P(c.e)));
    if(w.length)h+=`<p class="alert">⚠ ${w.map(esc).join(' · ')}</p>`}
-  // the board
-  const used=new Set();
-  h+='<div class="board">'+LANES.map(L0=>{const r=laneCards(L0,a,b);r.used.forEach(x=>used.add(x));
-    return `<section class="kol"><h3>${L0.name}</h3>${r.list.length?r.list.map(c=>kcard(c,L0)).join(''):'<p class="empty">У цьому спринті нічого.</p>'}${r.next?`<p class="knext">Далі: ${r.next}</p>`:''}</section>`}).join('')+'</div>';
-  // everything else of the sprint, folded
-  const rest=D.tasks.filter(t=>t.k!=='hol'&&!t.f.includes('weekly')&&!used.has(t.id)&&P(t.d)<=b&&P(t.e)>=a&&(!S.L||dropOf(t)===S.L)).sort((x,y)=>P(x.e)-P(y.e));
-  const cell=t=>done(t)?'<span class="ok">✓</span>':P(t.e)<TODAY?'<b class="bad">прострочено</b>':'';
-  const row=t=>{const L=dropOf(t);return `<tr class="${done(t)?'dn':''}"><td class="dd">${t.e!==t.d?'до ':''}${fmt(P(t.e))}</td><td>${L?`<span class="dl">${esc(LN(L))}</span> `:''}${esc(t.t)}</td><td class="mm">${esc(t.o.filter(o=>o!=='Medicom').join(', ')||'Medicom')}</td><td class="st">${cell(t)}</td></tr>`};
-  const byA={};for(const t of rest)(byA[actOf(t)]=byA[actOf(t)]||[]).push(t);
-  h+=`<details class="ppl"><summary>Інші задачі спринту · ${rest.length}</summary><table class="tb"><tbody>${ACT_ORDER.map(k=>(byA[k]||[]).length?`<tr class="gr"><td colspan="4">${k} · ${byA[k].length}</td></tr>${byA[k].map(row).join('')}`:'').join('')}</tbody></table></details>`;
-  const cap=Object.entries(capOf(i)).filter(([,v])=>v>=0.5).sort((x,y)=>y[1]-x[1]);
-  h+=`<details class="ppl"><summary>Навантаження</summary><table class="rm"><tbody>${cap.map(([p,v])=>`<tr><td style="width:9em">${esc(p)}</td><td><span style="display:inline-block;height:8px;width:${Math.min(100,v/80*100)}%;max-width:380px;background:${v>72?'var(--red)':v>66?'#e0a800':'var(--ink)'}"></span> ${Math.round(v)} год</td></tr>`).join('')}</tbody></table><p class="note">Норма до ~66 год на 2 тижні.</p></details>`;
-  {const rk=leadRisks().filter(r=>!S.L||r.L===S.L);if(rk.length)h+=`<details class="ppl"><summary>Ризики <span style="color:var(--red)">${rk.length}</span></summary><table class="rm"><tbody>${rk.map(r=>`<tr><td class="dd">${fmt(r.at)}</td><td style="${r.lvl==='r'?'color:var(--red)':''}">${esc(r.txt)}</td><td>${esc(r.fix)}</td></tr>`).join('')}</tbody></table></details>`}
+  // 1) launches of this sprint and their readiness in advance
+  const evs=[];for(const L0 of LANES)for(const e of D.tasks.filter(t=>L0.ev(t)&&dropOf(t)&&P(t.e)>=a&&P(t.e)<=b))evs.push([L0,e]);
+  evs.sort((x,y)=>P(x[1].e)-P(y[1].e));
+  h+=`<h3 class="sh">Що запускаємо</h3>`;
+  if(!evs.length)h+='<p class="empty">У цьому спринті запусків немає — готуємо наступні (нижче).</p>';
+  else h+='<table class="tb"><tbody>'+evs.map(([L0,e])=>{const st=prepOf(L0,e);const last=st.reduce((m,[,t])=>Math.max(m,P(t.e)),0);
+      const open=st.filter(([,t])=>!done(t)),ready=st.length&&!open.length;const buf=last?wdBetween(last,P(e.e)):null;
+      const lvl=!st.length?'':buf<1?'bad':buf<2?'wn':'';
+      return `<tr><td class="dd">${fmt(P(e.e))}</td><td><b>${esc(LN(dropOf(e)))}</b> · ${esc(evName(L0,e))}</td>
+        <td class="mm ${lvl}">${!st.length?'':ready?'<span class="ok">усе готово ✓</span>':`підготовка до ${fmt(last)}${buf!=null?` · запас ${buf} роб. дн.`:''}`}</td></tr>`}).join('')+'</tbody></table>';
+  // 2) who does what, by week
+  const sel=S.p&&D.people.includes(S.p)?S.p:'';
+  const T=D.tasks.filter(t=>t.k!=='hol'&&P(t.e)>=a&&P(t.e)<=b);
+  const ppl=D.people.filter(p=>p!=='Medicom'&&T.some(t=>t.o.includes(p))&&(!sel||p===sel));
+  const cell=(p,lo,hi)=>{const ts=T.filter(t=>t.o.includes(p)&&P(t.e)>=lo&&P(t.e)<=hi).sort((x,y)=>P(x.e)-P(y.e));
+    const one=ts.filter(t=>!t.f.includes('weekly')),wk=ts.length-one.length;
+    return one.map(t=>{const dn=done(t),lt=!dn&&P(t.e)<TODAY;return `<div class="t${dn?' ok':lt?' bad':''}" title="${esc(t.t)}">${esc(t.t.length>70?t.t.slice(0,68)+'…':t.t)}<div class="tg">${dropOf(t)?esc(LN(dropOf(t)))+' · ':''}${TYPE(t)?TYPE(t)+' · ':''}${t.e!==t.d?'до ':''}${fmt(P(t.e))}${dn?' · ✓':lt?' · прострочено':''}</div></div>`}).join('')+(wk?`<div class="tg" style="padding:2px 0">+ щотижневе: ${wk}</div>`:'')};
+  h+=`<h3 class="sh">Хто що робить</h3><p class="note" style="margin-top:0">Натисніть своє ім’я.${sel?` Показано: ${esc(sel)} · <a href="?" id="all">усі люди</a>`:''}</p>
+   ${ppl.map(p=>{const mine=T.filter(t=>t.o.includes(p)&&!t.f.includes('weekly'));const hr=Math.round(T.filter(t=>t.o.includes(p)).reduce((x,t)=>x+hrsIn(t,a,b,p),0));
+     const od=mine.filter(t=>!done(t)&&P(t.e)<TODAY).length,dn=mine.filter(done).length;
+     return `<details class="per"${sel?' open':''}><summary><b>${esc(p)}</b><span>${mine.length} ${plz(mine.length)}${dn?` · готово ${dn}`:''}${od?` · <em>прострочено ${od}</em>`:''} · ≈${hr} год${hr>72?' · <em>перевантаження</em>':''}</span></summary>
+       <div class="pg"><div class="hd">Тиждень 1 · ${fmt(a)}–${fmt(w2-DAY)}</div><div class="hd">Тиждень 2 · ${fmt(w2)}–${fmt(b)}</div><div>${cell(p,a,w2-DAY)||'<p class="empty">—</p>'}</div><div>${cell(p,w2,b)||'<p class="empty">—</p>'}</div></div>
+       <p class="note"><a href="?who=${encodeURIComponent(p)}">Посилання тільки на задачі ${esc(p)}</a></p></details>`}).join('')}`;
+  // 3) start now for later launches
+  const early=D.tasks.filter(t=>t.k!=='hol'&&!t.f.includes('weekly')&&P(t.d)<=b&&P(t.e)>b&&!done(t)&&(!sel||t.o.includes(sel))).sort((x,y)=>P(x.d)-P(y.d));
+  h+=`<h3 class="sh">Почати заздалегідь</h3><p class="note" style="margin-top:0">Стартують у цьому спринті, а здати — пізніше.</p>${early.length?'<table class="tb"><tbody>'+early.map(t=>`<tr><td class="dd">з ${fmt(P(t.d))}</td><td>${dropOf(t)?`<b>${esc(LN(dropOf(t)))}</b> · `:''}${esc(t.t)}</td><td class="mm">${esc(t.o.filter(o=>o!=='Medicom').join(', '))} · до ${fmt(P(t.e))}</td></tr>`).join('')+'</tbody></table>':'<p class="empty">Нічого.</p>'}`;
+  {const rk=leadRisks();if(rk.length)h+=`<details class="ppl"><summary>Ризики по датах <span style="color:var(--red)">${rk.length}</span></summary><table class="rm"><tbody>${rk.map(r=>`<tr><td class="dd">${fmt(r.at)}</td><td style="${r.lvl==='r'?'color:var(--red)':''}">${esc(r.txt)}</td><td>${esc(r.fix)}</td></tr>`).join('')}</tbody></table></details>`}
   h+=roadmap();
-  M.innerHTML=h;bindTabs();
-  const go=n=>{S.sp=Math.max(0,Math.min(NS-1,n));history.replaceState(null,'','#s'+(S.sp+1));render()};
+  M.innerHTML=h;
+  const go=n=>{S.sp=Math.max(0,Math.min(NS-1,n));history.replaceState(null,'',location.search+'#s'+(S.sp+1));render()};
   M.querySelector('#prev').onclick=()=>go(S.sp-1);M.querySelector('#next').onclick=()=>go(S.sp+1);
   {const fn=M.querySelector('#fnow');if(fn)fn.onclick=()=>go(cur)}
-  M.querySelector('#fL').onchange=e=>{S.L=e.target.value;save();render()};
+  {const al=M.querySelector('#all');if(al)al.onclick=e=>{e.preventDefault();S.p='';save();history.replaceState(null,'',location.pathname+'#s'+(S.sp+1));render()}}
 }
 
 (async()=>{
   try{D=await fetch('../ics_src/full_data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json())}catch(e){document.getElementById('main').innerHTML='<p class="warn">Не вдалося завантажити задачі. Оновіть сторінку.</p>';return}
   const now=new Date();TODAY=Math.max(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),P(D.start));
   const h=location.hash.match(/^#s(\d+)$/);if(h)S.sp=+h[1]-1;
-  {const w=new URLSearchParams(location.search).get('who');if(w&&D.people.includes(w)){S.p=w;S.m='me';save()}}
+  {const w=new URLSearchParams(location.search).get('who');if(w&&D.people.includes(w)){S.p=w;save()}else S.p=''}
   document.addEventListener('click',e=>{const a=e.target.closest('a[href="#rules"]');if(!a)return;e.preventDefault();S.m='plan';save();render();const r=document.getElementById('rules');if(r){r.open=true;r.scrollIntoView({block:'start'})}});
   window.addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/);if(m){S.sp=+m[1]-1;render()}});
   render();
