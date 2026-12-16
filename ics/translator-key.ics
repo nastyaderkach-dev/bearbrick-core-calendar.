@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:803769a8@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:Глосарій і tone of voice 繁中: назви\, термін
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f6288b4d@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270227
 SUMMARY:Переклад фази 1: головна\, навігація\, 
@@ -39,32 +39,20 @@ DESCRIPTION:Хто: Перекладач\nГодини: 33.5\nГарант
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a486e235@core-calendar
-DTSTAMP:20261216T142830Z
+UID:bcbf3107@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
-SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
-  тексти реклами HK/TW\, мета-теги · Basquiat
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 7\nКа
+SUMMARY:Переклад дропу на 繁體中文: банери\, те
+ ксти реклами HK/TW · Basquiat
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4be7b4c8@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270317
-SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
- + перевірка версії 繁中 · Basquiat
-DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
- : 1.5\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
- e-calendar./#me-translator
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:eb1711b9@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:Імпорт перекладів і зображень\, пере
@@ -76,8 +64,33 @@ DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:067acf4b@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Переклад сторінки дропу на 繁體中文: PDP
+ \, мета-теги · Basquiat
+DESCRIPTION:Хто: Перекладач\nГодини: 3\nРаніше н
+ а 1 дн.: сторінка має піти в Medicom до японсь
+ ких свят.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4be7b4c8@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
+ + перевірка версії 繁中 · Basquiat
+DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
+ : 1.5\nКалендар: https://nastyaderkach-dev.github.io/bearbrick-cor
+ e-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:36be7998@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270403
 SUMMARY:Реклама HK/TW: тексти 繁中\, тест EN vs 繁中\,
@@ -89,23 +102,35 @@ DESCRIPTION:Хто: Влад\, Перекладач\nГодини: 4\nКа
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:31426b8b@core-calendar
-DTSTAMP:20261216T142830Z
+UID:47023f79@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270414
-SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
-  тексти реклами HK/TW\, мета-теги · Літній к
- олір
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 7\nКа
+SUMMARY:Переклад дропу на 繁體中文: банери\, те
+ ксти реклами HK/TW · Літній колір
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6635b37d@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:Переклад сторінки дропу на 繁體中文: PDP
+ \, мета-теги · Літній колір
+DESCRIPTION:Хто: Перекладач\nГодини: 3\nРаніше н
+ а 7 дн.: сторінка має піти в Medicom до японсь
+ ких свят.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8b9f8f20@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
  + перевірка версії 繁中 · Літній колір
 DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
@@ -114,20 +139,32 @@ DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c4790251@core-calendar
-DTSTAMP:20261216T142830Z
+UID:9582cdf7@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
-SUMMARY:Переклад події на 繁體中文: PDP\, банер\, 
- тексти реклами · Qixi
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
+SUMMARY:Переклад події на 繁體中文: банер\, тек
+ сти реклами · Qixi
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 3\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6a37e934@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Переклад сторінки події на 繁體中文 · Q
+ ixi
+DESCRIPTION:Хто: Перекладач\nГодини: 1.5\nКаленда
+ р: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-trans
+ lator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7730a4ad@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Імпорт перекладу PDP події + перевірка
@@ -138,22 +175,35 @@ DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5fb62330@core-calendar
-DTSTAMP:20261216T142830Z
+UID:575df3ed@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270909
-SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
-  тексти реклами HK/TW\, мета-теги · Halloween
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 7\nКа
+SUMMARY:Переклад дропу на 繁體中文: банери\, те
+ ксти реклами HK/TW · Halloween
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1da28526@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Переклад сторінки дропу на 繁體中文: PDP
+ \, мета-теги · Halloween
+DESCRIPTION:Хто: Перекладач\nГодини: 3\nРаніше н
+ а 1 дн.: сторінка має піти в Medicom до японсь
+ ких свят.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bab0424b@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270928
-DTEND;VALUE=DATE:20270930
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
  + перевірка версії 繁中 · Halloween
 DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
@@ -162,23 +212,35 @@ DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:51c0fbff@core-calendar
-DTSTAMP:20261216T142830Z
+UID:ae7d25c4@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
-SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
-  тексти реклами HK/TW\, мета-теги · Перевипу
- ск
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 7\nКа
+SUMMARY:Переклад дропу на 繁體中文: банери\, те
+ ксти реклами HK/TW · Перевипуск
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6e0aaef2@core-calendar
-DTSTAMP:20261216T142830Z
+UID:c7c33074@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271105
-DTEND;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Переклад сторінки дропу на 繁體中文: PDP
+ \, мета-теги · Перевипуск
+DESCRIPTION:Хто: Перекладач\nГодини: 3\nРаніше н
+ а 1 дн.: сторінка має піти в Medicom до японсь
+ ких свят.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e0aaef2@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
  + перевірка версії 繁中 · Перевипуск
 DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
@@ -187,22 +249,35 @@ DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:da9bb29d@core-calendar
-DTSTAMP:20261216T142830Z
+UID:9cfe1036@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271207
-SUMMARY:Переклад дропу на 繁體中文: PDP\, банери\,
-  тексти реклами HK/TW\, мета-теги · CNY 2028
-DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 7\nКа
+SUMMARY:Переклад дропу на 繁體中文: банери\, те
+ ксти реклами HK/TW · CNY 2028
+DESCRIPTION:Хто: Перекладач\, Олег\nГодини: 4\nКа
  лендар: https://nastyaderkach-dev.github.io/bearbrick-core-calendar.
  /#me-translator
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:eab8785b@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271209
+SUMMARY:Переклад сторінки дропу на 繁體中文: PDP
+ \, мета-теги · CNY 2028
+DESCRIPTION:Хто: Перекладач\nГодини: 3\nРаніше н
+ а 21 дн.: сторінка має піти в Medicom до японсь
+ ких свят.\nКалендар: https://nastyaderkach-dev.github.io/be
+ arbrick-core-calendar./#me-translator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e0f16af0@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20271224
-DTEND;VALUE=DATE:20271226
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280102
 SUMMARY:Імпорт перекладу PDP дропу (Translate & Adapt) 
  + перевірка версії 繁中 · CNY 2028
 DESCRIPTION:Хто: Розробник\, Перекладач\nГодини
@@ -212,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -226,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -240,7 +315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -254,7 +329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -268,7 +343,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -282,7 +357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -296,7 +371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -310,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -324,7 +399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -338,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-z@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:Переклад на 繁中: тексти реклами HK/TW і 
@@ -352,7 +427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-translator@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

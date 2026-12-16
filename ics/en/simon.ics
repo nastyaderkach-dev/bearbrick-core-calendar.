@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:be4cab6a@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Copy for Core creatives
@@ -19,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a379ede@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Post: brand birthday (from already-approved photos)
@@ -31,7 +31,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:892918a0@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Preparing posts for week +2: copy and visuals
@@ -41,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f8ed2fe7@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:Copy: pair PDP\, posts\, ads · Valentine’s
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf300bb@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270108
 SUMMARY:Press release and product story · Basquiat
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:636c91f0@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270108
 SUMMARY:⏱ Valentine emails: copy and design — launch 14.01 and reminder
@@ -73,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5477f63a@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:Evergreen Core press kit: facts\, Rinaro\, quotes\, photos
@@ -83,7 +83,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe5d428@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:Shipping and returns: one main page per topic\, the rest — 301
@@ -92,18 +92,18 @@ DESCRIPTION:Who: Developer\, Simon\nHours: 3\nCalendar: https://nastyaderka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aebb775f@core-calendar
-DTSTAMP:20261216T142831Z
+UID:3a97acd3@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
-SUMMARY:Copy: PDP\, social\, ads\, emails · Basquiat
-DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: social\, ads\, emails · Basquiat
+DESCRIPTION:Who: Simon\nHours: 10.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1fbe9e@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: guideline for creators (dos and don’ts\, photos\, messag
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e5c3a25d@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270227
 SUMMARY:SEO copy to the Netpeak spec (M2)
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827d0480@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Basquiat
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd0fe0e@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
@@ -145,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:260cd49a@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270225
 SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
@@ -156,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92262710@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270224
 SUMMARY:Press release and product story · Summer colour
@@ -165,19 +165,8 @@ DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8aa09119@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270226
-SUMMARY:PDP: layout from the template and content (James — sign-off only)
-  · Basquiat
-DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
- tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0891a593@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEO copy to the Netpeak spec (M3)
@@ -187,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:092095ec@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270306
 SUMMARY:Media email: pitch copy (Nora sends it) · Basquiat
@@ -196,18 +185,42 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:442ad048@core-calendar
-DTSTAMP:20261216T142831Z
+UID:fb612130@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Drop page copy (PDP): description\, specs\, FAQ\, meta tags · Basq
+ uiat
+DESCRIPTION:Who: Simon\nHours: 4.5\n1 days earlier: the page has to go to M
+ edicom before the Japanese holidays.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa09119@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270316
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Basquiat
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\n1 days earlier: the p
+ age has to go to Medicom before the Japanese holidays.\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1776c10@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270325
-SUMMARY:Copy: PDP\, social\, ads\, emails · Summer colour
-DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: social\, ads\, emails · Summer colour
+DESCRIPTION:Who: Simon\nHours: 10.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:00a204d2@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270401
 SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Summer colour
@@ -217,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d38380a0@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270406
 SUMMARY:Blog / editorial article about the drop: the collaboration story (S
@@ -227,8 +240,18 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6e637ca0@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270406
+SUMMARY:Medicom edits on the drop page (if any) · Basquiat
+DESCRIPTION:Who: Developer\, Simon\nHours: 1\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:811a32a9@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270407
 SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
@@ -239,7 +262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dab52deb@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270413
 SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
@@ -249,19 +272,8 @@ DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:364fcc76@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270414
-SUMMARY:PDP: layout from the template and content (James — sign-off only)
-  · Summer colour
-DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
- tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fdbdc7d2@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270422
 SUMMARY:Media email: pitch copy (Nora sends it) · Summer colour
@@ -270,8 +282,32 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:71ce36fc@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Drop page copy (PDP): description\, specs\, FAQ\, meta tags · Summ
+ er colour
+DESCRIPTION:Who: Simon\nHours: 4.5\n7 days earlier: the page has to go to M
+ edicom before the Japanese holidays.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:364fcc76@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270428
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Summer colour
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\n7 days earlier: the p
+ age has to go to Medicom before the Japanese holidays.\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:adda9fb5@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:Blog / editorial article about the drop: the collaboration story (S
@@ -281,18 +317,28 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1aff0735@core-calendar
-DTSTAMP:20261216T142831Z
+UID:b36c1b20@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Medicom edits on the drop page (if any) · Summer colour
+DESCRIPTION:Who: Developer\, Simon\nHours: 1\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b01aeb96@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270529
-SUMMARY:Copy: PDP\, posts\, ads · Qixi
-DESCRIPTION:Who: Simon\nHours: 6\nCalendar: https://nastyaderkach-dev.githu
- b.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: posts\, ads · Qixi
+DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
+ hub.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d98ae61@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270601
 SUMMARY:Event posts: teaser\, launch\, holiday gift\, after — plan and pr
@@ -302,8 +348,18 @@ DESCRIPTION:Who: SMM\, Simon\nHours: 1.5\nCalendar: https://nastyaderkach-d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0d8c6e8e@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:Event page copy (PDP) · Qixi
+DESCRIPTION:Who: Simon\nHours: 3\nCalendar: https://nastyaderkach-dev.githu
+ b.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d19c4f36@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270709
 SUMMARY:Content plan for 24 windows · Advent
@@ -313,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d2da602@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270706
 SUMMARY:⏱ Event email: copy and design (banner from the Medicom package) 
@@ -325,7 +381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a908dacc@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270724
 SUMMARY:Press release and product story · Halloween
@@ -334,18 +390,18 @@ DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:632805f3@core-calendar
-DTSTAMP:20261216T142831Z
+UID:4c41f0f7@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270824
-SUMMARY:Copy: PDP\, social\, ads\, emails · Halloween
-DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: social\, ads\, emails · Halloween
+DESCRIPTION:Who: Simon\nHours: 10.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8337cbf2@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270831
 SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Halloween
@@ -355,7 +411,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d97e564@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270901
 SUMMARY:Press release and product story · Reissue
@@ -365,7 +421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc01661@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
@@ -376,7 +432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e97ad9bf@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270910
 SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
@@ -386,19 +442,8 @@ DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0674d5de@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270909
-SUMMARY:PDP: layout from the template and content (James — sign-off only)
-  · Halloween
-DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
- tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cd693b70@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270921
 SUMMARY:Media email: pitch copy (Nora sends it) · Halloween
@@ -407,18 +452,42 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:be8459f6@core-calendar
-DTSTAMP:20261216T142831Z
+UID:500aec76@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270930
-SUMMARY:Copy: PDP\, social\, ads\, emails · Reissue
-DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: social\, ads\, emails · Reissue
+DESCRIPTION:Who: Simon\nHours: 10.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0674d5de@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Halloween
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\n1 days earlier: the p
+ age has to go to Medicom before the Japanese holidays.\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e46af1bf@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270928
+SUMMARY:Drop page copy (PDP): description\, specs\, FAQ\, meta tags · Hall
+ oween
+DESCRIPTION:Who: Simon\nHours: 4.5\n1 days earlier: the page has to go to M
+ edicom before the Japanese holidays.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fca11b1@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271007
 SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · Reissue
@@ -428,7 +497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6bdce999@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271013
 SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
@@ -439,7 +508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d3aa544@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271019
 SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
@@ -449,19 +518,8 @@ DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ea051fbe@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20271013
-DTEND;VALUE=DATE:20271020
-SUMMARY:PDP: layout from the template and content (James — sign-off only)
-  · Reissue
-DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
- tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b5259278@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:Blog / editorial article about the drop: the collaboration story (S
@@ -472,7 +530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d6344769@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271019
 SUMMARY:Press release and product story · CNY 2028
@@ -481,8 +539,18 @@ DESCRIPTION:Who: Simon\nHours: 9\nCalendar: https://nastyaderkach-dev.githu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1375bacf@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Medicom edits on the drop page (if any) · Halloween
+DESCRIPTION:Who: Developer\, Simon\nHours: 1\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:95d215f9@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271028
 SUMMARY:Media email: pitch copy (Nora sends it) · Reissue
@@ -491,8 +559,32 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4f360a0a@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Drop page copy (PDP): description\, specs\, FAQ\, meta tags · Reis
+ sue
+DESCRIPTION:Who: Simon\nHours: 4.5\n1 days earlier: the page has to go to M
+ edicom before the Japanese holidays.\nCalendar: https://nastyaderkach-dev.
+ github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea051fbe@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271109
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · Reissue
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\n1 days earlier: the p
+ age has to go to Medicom before the Japanese holidays.\nCalendar: https://
+ nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:841389ce@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271110
 SUMMARY:⏱ Advent emails: teaser and «Advent is open» — copy and desig
@@ -503,18 +595,18 @@ DESCRIPTION:Who: Simon\, Netpeak\, Nastya\, Maria\nHours: 1.5\nCalendar: ht
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f8af75d2@core-calendar
-DTSTAMP:20261216T142831Z
+UID:409f7679@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271117
-SUMMARY:Copy: PDP\, social\, ads\, emails · CNY 2028
-DESCRIPTION:Who: Simon\nHours: 15\nCalendar: https://nastyaderkach-dev.gith
- ub.io/bearbrick-core-calendar./?lang=en#me-simon
+SUMMARY:Copy: social\, ads\, emails · CNY 2028
+DESCRIPTION:Who: Simon\nHours: 10.5\nCalendar: https://nastyaderkach-dev.gi
+ thub.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9abd031f@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Drop ad copy: waitlist\, launch\, retargeting · CNY 2028
@@ -524,7 +616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de808bca@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Blog / editorial article about the drop: the collaboration story (S
@@ -534,8 +626,18 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2106ec95@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271126
+SUMMARY:Medicom edits on the drop page (if any) · Reissue
+DESCRIPTION:Who: Developer\, Simon\nHours: 1\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ee3f52e2@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271130
 SUMMARY:Drop SMM plan: warm-up → during the drop → after (posts\, stori
@@ -546,7 +648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:66ddb8ef@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271208
 SUMMARY:Drop post production: warm-up\, launch\, after — with photos and 
@@ -556,19 +658,8 @@ DESCRIPTION:Who: SMM\, Simon\nHours: 4.5\nCalendar: https://nastyaderkach-d
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:38767366@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20271202
-DTEND;VALUE=DATE:20271209
-SUMMARY:PDP: layout from the template and content (James — sign-off only)
-  · CNY 2028
-DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\nCalendar: https://nas
- tyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cd21e192@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271217
 SUMMARY:Media email: pitch copy (Nora sends it) · CNY 2028
@@ -578,7 +669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb93cb29@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Post: brand birthday
@@ -588,8 +679,32 @@ DESCRIPTION:Who: Maria\, Simon\nHours: 1.5\nPackage to Medicom — by 1.12.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fbb6042d@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271204
+SUMMARY:Drop page copy (PDP): description\, specs\, FAQ\, meta tags · CNY 
+ 2028
+DESCRIPTION:Who: Simon\nHours: 4.5\n21 days earlier: the page has to go to 
+ Medicom before the Japanese holidays.\nCalendar: https://nastyaderkach-dev
+ .github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38767366@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271209
+SUMMARY:PDP: layout from the template and content (James — sign-off only)
+  · CNY 2028
+DESCRIPTION:Who: Developer\, Simon\, James\nHours: 3\n21 days earlier: the 
+ page has to go to Medicom before the Japanese holidays.\nCalendar: https:/
+ /nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:551eaaac@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280115
 SUMMARY:Blog / editorial article about the drop: the collaboration story (S
@@ -599,22 +714,31 @@ DESCRIPTION:Who: Simon\nHours: 4.5\nCalendar: https://nastyaderkach-dev.git
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4a8fb941@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280115
+SUMMARY:Medicom edits on the drop page (if any) · CNY 2028
+DESCRIPTION:Who: Developer\, Simon\nHours: 1\nCalendar: https://nastyaderka
+ ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a20eaf78@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20261230
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270113
 SUMMARY:⏱ Page prep — Valentine’s: final copy\, banners\, form\, mobi
  le version\, QA (page 13.01)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7fb59a0@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:⏱ Email prep «Pair launch / LNY (APAC)» — Valentine’s: fina
@@ -627,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39df9e4b@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:⏱ Email prep «Reminder: delivery before the holiday» — Valent
@@ -640,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f3fe82c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:⏱ Email prep «Teaser (email 1)» — Basquiat: final copy\, bann
@@ -653,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b890b350@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:⏱ Email prep «Reveal + sign-up (email 2)» — Basquiat: final c
@@ -666,21 +790,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7cc941@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270408
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270406
 SUMMARY:⏱ Page prep — Basquiat: final copy\, banners\, form\, mobile ve
  rsion\, QA (page 08.04)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8260b06c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:⏱ Email prep «Early access 24 h» — Basquiat: final copy\, ban
@@ -693,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb52aa83@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:⏱ Email prep «Available now (email 3)» — Basquiat: final copy
@@ -706,7 +829,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c722139@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:⏱ Email prep «Last reminder» — Basquiat: final copy\, banner\
@@ -719,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca52e8f@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:⏱ Email prep «Teaser (email 1)» — Summer colour: final copy\,
@@ -732,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04ddd59a@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:⏱ Email prep «Reveal + sign-up (email 2)» — Summer colour: fi
@@ -745,21 +868,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0a1e47@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270525
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270522
 SUMMARY:⏱ Page prep — Summer colour: final copy\, banners\, form\, mobi
  le version\, QA (page 25.05)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd0a6df7@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:⏱ Email prep «Early access 24 h» — Summer colour: final copy\
@@ -772,7 +894,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20e38b8f@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:⏱ Email prep «Available now (email 3)» — Summer colour: final
@@ -785,7 +907,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e8391f@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:⏱ Email prep «Last reminder» — Summer colour: final copy\, ba
@@ -798,21 +920,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e6781b06@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20270705
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270717
 SUMMARY:⏱ Page prep — Qixi: final copy\, banners\, form\, mobile versio
  n\, QA (page 19.07)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc4087ae@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:⏱ Email prep «Launch» — Qixi: final copy\, banner\, links\, U
@@ -825,7 +946,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f0edcba0@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:⏱ Email prep «Reminder: delivery before the holiday» — Qixi: 
@@ -838,7 +959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76162dee@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:⏱ Email prep «Teaser (email 1)» — Halloween: final copy\, ban
@@ -851,7 +972,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:965adc6d@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:⏱ Email prep «Reveal + sign-up (email 2)» — Halloween: final 
@@ -864,21 +985,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e8b54e@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271020
 SUMMARY:⏱ Page prep — Halloween: final copy\, banners\, form\, mobile v
  ersion\, QA (page 22.10)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96d4cd7b@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:⏱ Email prep «Early access 24 h» — Halloween: final copy\, ba
@@ -891,7 +1011,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:93871404@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:⏱ Email prep «Available now (email 3)» — Halloween: final cop
@@ -904,7 +1024,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0692f098@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:⏱ Email prep «Last reminder» — Halloween: final copy\, banner
@@ -917,7 +1037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a01d549c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 SUMMARY:⏱ Email prep «Advent teaser» — Advent: final copy\, banner\, 
@@ -930,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c5ddeca@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:⏱ Email prep «Teaser (email 1)» — Re-release: final copy\, ba
@@ -943,7 +1063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1e7432db@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Email prep «Reveal + sign-up (email 2)» — Re-release: final
@@ -956,35 +1076,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fb6d5ac6@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20271116
-DTEND;VALUE=DATE:20271130
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Page prep — Re-release: final copy\, banners\, form\, mobile 
  version\, QA (page 30.11)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:741b9425@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271201
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Page prep — Advent: final copy\, banners\, form\, mobile vers
  ion\, QA (page 01.12)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b5e666c4@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Email prep «Advent is open» — Advent: final copy\, banner\,
@@ -997,7 +1115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25b2b203@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:⏱ Email prep «Early access 24 h» — Re-release: final copy\, b
@@ -1010,7 +1128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4acb4e3d@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:⏱ Email prep «Available now (email 3)» — Re-release: final co
@@ -1023,7 +1141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3860f5@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:⏱ Email prep «Last reminder» — Re-release: final copy\, banne
@@ -1036,7 +1154,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:07e838c9@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280108
 SUMMARY:⏱ Email prep «Teaser (email 1)» — CNY 2028: final copy\, bann
@@ -1049,7 +1167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02ee8e2d@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280114
 DTEND;VALUE=DATE:20280115
 SUMMARY:⏱ Email prep «Reveal + sign-up (email 2)» — CNY 2028: final c
@@ -1062,21 +1180,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b72fee8@core-calendar
-DTSTAMP:20261216T142831Z
-DTSTART;VALUE=DATE:20280105
-DTEND;VALUE=DATE:20280119
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280115
 SUMMARY:⏱ Page prep — CNY 2028: final copy\, banners\, form\, mobile ve
  rsion\, QA (page 19.01)
-DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\nStarts 2 wee
- ks before the page appears. The PDP build and the waitlist form are separa
- te tasks — this is the final check that everything is ready by the date.
- \nCalendar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?
- lang=en#me-simon
+DESCRIPTION:Who: Developer\, Maria\, Simon\, Nastya\nHours: 1\n16.12.2026: 
+ page preparation takes no more than a month\; the final check ends 3 days 
+ before the page appears\, so we start with a ready page.\nCalendar: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:29336d4c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:⏱ Email prep «Early access 24 h» — CNY 2028: final copy\, ban
@@ -1089,7 +1206,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd4d4ca@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:⏱ Email prep «Available now (email 3)» — CNY 2028: final copy
@@ -1102,7 +1219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1f51b6@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:⏱ Email prep «Last reminder» — CNY 2028: final copy\, banner\
@@ -1115,7 +1232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Copywriting for February: emails + ad copy
@@ -1126,7 +1243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Copywriting for March: emails + ad copy
@@ -1137,7 +1254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Copywriting for April: emails + ad copy
@@ -1148,7 +1265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Copywriting for May: emails + ad copy
@@ -1159,7 +1276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Copywriting for June: emails + ad copy
@@ -1170,7 +1287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Copywriting for July: emails + ad copy
@@ -1181,7 +1298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Copywriting for August: emails + ad copy
@@ -1192,7 +1309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:Copywriting for September: emails + ad copy
@@ -1203,7 +1320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Copywriting for October: emails + ad copy
@@ -1214,7 +1331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Copywriting for November: emails + ad copy
@@ -1225,7 +1342,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Copywriting for December: emails + ad copy
@@ -1236,7 +1353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-c@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Copywriting for January: emails + ad copy
@@ -1247,7 +1364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-simon@core-calendar
-DTSTAMP:20261216T142831Z
+DTSTAMP:20261216T192704Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z

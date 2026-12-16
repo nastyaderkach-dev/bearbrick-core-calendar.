@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:be4cab6a@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Тексти до креативів Core
@@ -19,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a379ede@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Пост: день народження бренду (з уже п
@@ -33,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:892918a0@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Підготовка постів на тиждень +2: текс
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f8ed2fe7@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:Тексти: PDP пари\, пости\, реклама · Вал
@@ -56,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf300bb@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270108
 SUMMARY:Прес-реліз і історія продукту · Basquiat
@@ -66,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:636c91f0@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270108
 SUMMARY:⏱ Листи Валентина: тексти і дизайн —
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5477f63a@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270123
 SUMMARY:Евергрін прес-кіт Core: факти\, Rinaro\, цит
@@ -91,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe5d428@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:Доставка і повернення: одна головна 
@@ -102,19 +102,19 @@ DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 3\nК
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aebb775f@core-calendar
-DTSTAMP:20261216T142830Z
+UID:3a97acd3@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
-SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
- и · Basquiat
-DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
- ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: соцмережі\, реклама\, листи · B
+ asquiat
+DESCRIPTION:Хто: Саймон\nГодини: 10.5\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1fbe9e@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
 SUMMARY:Levanta: гайдлайн для креаторів (що можн
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e5c3a25d@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270227
 SUMMARY:SEO-тексти за ТЗ Netpeak (M2)
@@ -137,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827d0480@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd0fe0e@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -161,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:260cd49a@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270225
 SUMMARY:Виробництво постів дропу: прогрів\, з
@@ -173,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92262710@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270224
 SUMMARY:Прес-реліз і історія продукту · Літн
@@ -183,20 +183,8 @@ DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8aa09119@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270226
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · Basquiat
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0891a593@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEO-тексти за ТЗ Netpeak (M3)
@@ -207,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:092095ec@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270306
 SUMMARY:Лист для медіа: текст пітчу (розсилає
@@ -217,19 +205,45 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:442ad048@core-calendar
-DTSTAMP:20261216T142830Z
+UID:fb612130@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Тексти сторінки дропу (PDP): опис\, хара
+ ктеристики\, FAQ\, мета-теги · Basquiat
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nРаніше на 1 д
+ н.: сторінка має піти в Medicom до японських 
+ свят.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa09119@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270316
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Basquiat
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nРаніше на 1 дн.: сторінка має піти 
+ в Medicom до японських свят.\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1776c10@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270325
-SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
- и · Літній колір
-DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
- ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: соцмережі\, реклама\, листи · 
+ Літній колір
+DESCRIPTION:Хто: Саймон\nГодини: 10.5\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:00a204d2@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270401
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
@@ -240,7 +254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d38380a0@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270406
 SUMMARY:Блог / редакційна стаття про дроп: іс
@@ -251,8 +265,20 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6e637ca0@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270406
+SUMMARY:Правки Medicom на сторінці дропу (якщо є)
+  · Basquiat
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:811a32a9@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270407
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -265,7 +291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dab52deb@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270413
 SUMMARY:Виробництво постів дропу: прогрів\, з
@@ -276,20 +302,8 @@ DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:364fcc76@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270414
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · Літній колір
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fdbdc7d2@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270422
 SUMMARY:Лист для медіа: текст пітчу (розсилає
@@ -299,8 +313,34 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:71ce36fc@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Тексти сторінки дропу (PDP): опис\, хара
+ ктеристики\, FAQ\, мета-теги · Літній колір
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nРаніше на 7 д
+ н.: сторінка має піти в Medicom до японських 
+ свят.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:364fcc76@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270428
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Літній колір
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nРаніше на 7 дн.: сторінка має піти 
+ в Medicom до японських свят.\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:adda9fb5@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270521
 SUMMARY:Блог / редакційна стаття про дроп: іс
@@ -311,18 +351,30 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1aff0735@core-calendar
-DTSTAMP:20261216T142830Z
+UID:b36c1b20@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Правки Medicom на сторінці дропу (якщо є)
+  · Літній колір
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b01aeb96@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270529
-SUMMARY:Тексти: PDP\, пости\, реклама · Qixi
-DESCRIPTION:Хто: Саймон\nГодини: 6\nКалендар: https:
- //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: пости\, реклама · Qixi
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
+ s://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d98ae61@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270601
 SUMMARY:Пости події: тизер\, запуск\, подаруно
@@ -333,8 +385,18 @@ DESCRIPTION:Хто: SMM\, Саймон\nГодини: 1.5\nКалендар
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0d8c6e8e@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:Тексти сторінки події (PDP) · Qixi
+DESCRIPTION:Хто: Саймон\nГодини: 3\nКалендар: https:
+ //nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d19c4f36@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270709
 SUMMARY:План контенту 24 вікон · Адвент
@@ -345,7 +407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d2da602@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270706
 SUMMARY:⏱ Лист під подію: тексти і дизайн (ба
@@ -357,7 +419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a908dacc@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270724
 SUMMARY:Прес-реліз і історія продукту · Halloween
@@ -366,19 +428,19 @@ DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:632805f3@core-calendar
-DTSTAMP:20261216T142830Z
+UID:4c41f0f7@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270824
-SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
- и · Halloween
-DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
- ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: соцмережі\, реклама\, листи · H
+ alloween
+DESCRIPTION:Хто: Саймон\nГодини: 10.5\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8337cbf2@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270831
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
@@ -389,7 +451,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d97e564@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270901
 SUMMARY:Прес-реліз і історія продукту · Пере
@@ -400,7 +462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc01661@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -413,7 +475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e97ad9bf@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270910
 SUMMARY:Виробництво постів дропу: прогрів\, з
@@ -424,20 +486,8 @@ DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0674d5de@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270909
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · Halloween
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cd693b70@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270921
 SUMMARY:Лист для медіа: текст пітчу (розсилає
@@ -447,19 +497,45 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:be8459f6@core-calendar
-DTSTAMP:20261216T142830Z
+UID:500aec76@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270930
-SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
- и · Перевипуск
-DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
- ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: соцмережі\, реклама\, листи · 
+ Перевипуск
+DESCRIPTION:Хто: Саймон\nГодини: 10.5\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0674d5de@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Halloween
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nРаніше на 1 дн.: сторінка має піти 
+ в Medicom до японських свят.\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e46af1bf@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270928
+SUMMARY:Тексти сторінки дропу (PDP): опис\, хара
+ ктеристики\, FAQ\, мета-теги · Halloween
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nРаніше на 1 д
+ н.: сторінка має піти в Medicom до японських 
+ свят.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fca11b1@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271007
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
@@ -470,7 +546,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6bdce999@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271013
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -483,7 +559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d3aa544@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271019
 SUMMARY:Виробництво постів дропу: прогрів\, з
@@ -494,20 +570,8 @@ DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ea051fbe@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20271013
-DTEND;VALUE=DATE:20271020
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · Перевипуск
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b5259278@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:Блог / редакційна стаття про дроп: іс
@@ -519,7 +583,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d6344769@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271019
 SUMMARY:Прес-реліз і історія продукту · CNY 2028
@@ -528,8 +592,20 @@ DESCRIPTION:Хто: Саймон\nГодини: 9\nКалендар: https:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1375bacf@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271018
+SUMMARY:Правки Medicom на сторінці дропу (якщо є)
+  · Halloween
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:95d215f9@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271028
 SUMMARY:Лист для медіа: текст пітчу (розсилає
@@ -539,8 +615,34 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4f360a0a@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271104
+SUMMARY:Тексти сторінки дропу (PDP): опис\, хара
+ ктеристики\, FAQ\, мета-теги · Перевипуск
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nРаніше на 1 д
+ н.: сторінка має піти в Medicom до японських 
+ свят.\nКалендар: https://nastyaderkach-dev.github.io/bearbrick
+ -core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea051fbe@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271109
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · Перевипуск
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nРаніше на 1 дн.: сторінка має піти 
+ в Medicom до японських свят.\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:841389ce@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271110
 SUMMARY:⏱ Листи адвента: тизер і «Адвент від
@@ -552,19 +654,19 @@ DESCRIPTION:Хто: Саймон\, Netpeak\, Настя\, Марія\nГо
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f8af75d2@core-calendar
-DTSTAMP:20261216T142830Z
+UID:409f7679@core-calendar
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271117
-SUMMARY:Тексти: PDP\, соцмережі\, реклама\, лист
- и · CNY 2028
-DESCRIPTION:Хто: Саймон\nГодини: 15\nКалендар: https
- ://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+SUMMARY:Тексти: соцмережі\, реклама\, листи · C
+ NY 2028
+DESCRIPTION:Хто: Саймон\nГодини: 10.5\nКалендар: htt
+ ps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9abd031f@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Тексти реклами дропу: waitlist\, запуск\, 
@@ -575,7 +677,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de808bca@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271126
 SUMMARY:Блог / редакційна стаття про дроп: іс
@@ -586,8 +688,20 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2106ec95@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271126
+SUMMARY:Правки Medicom на сторінці дропу (якщо є)
+  · Перевипуск
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ee3f52e2@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271130
 SUMMARY:План SMM дропу: прогрів → під час дроп
@@ -600,7 +714,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:66ddb8ef@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271208
 SUMMARY:Виробництво постів дропу: прогрів\, з
@@ -611,20 +725,8 @@ DESCRIPTION:Хто: SMM\, Саймон\nГодини: 4.5\nКалендар
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:38767366@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20271202
-DTEND;VALUE=DATE:20271209
-SUMMARY:PDP: макет за шаблоном і наповнення (Дж
- еймс — лише апрув) · CNY 2028
-DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
- дини: 3\nКалендар: https://nastyaderkach-dev.github.io/bearbri
- ck-core-calendar./#me-simon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cd21e192@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271217
 SUMMARY:Лист для медіа: текст пітчу (розсилає
@@ -635,7 +737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb93cb29@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Пост: день народження бренду
@@ -645,8 +747,34 @@ DESCRIPTION:Хто: Марія\, Саймон\nГодини: 1.5\nПаке
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fbb6042d@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271204
+SUMMARY:Тексти сторінки дропу (PDP): опис\, хара
+ ктеристики\, FAQ\, мета-теги · CNY 2028
+DESCRIPTION:Хто: Саймон\nГодини: 4.5\nРаніше на 21 
+ дн.: сторінка має піти в Medicom до японських
+  свят.\nКалендар: https://nastyaderkach-dev.github.io/bearbric
+ k-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38767366@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271209
+SUMMARY:PDP: макет за шаблоном і наповнення (Дж
+ еймс — лише апрув) · CNY 2028
+DESCRIPTION:Хто: Розробник\, Саймон\, Джеймс\nГо
+ дини: 3\nРаніше на 21 дн.: сторінка має піти 
+ в Medicom до японських свят.\nКалендар: https://na
+ styaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:551eaaac@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280112
 DTEND;VALUE=DATE:20280115
 SUMMARY:Блог / редакційна стаття про дроп: іс
@@ -657,24 +785,36 @@ DESCRIPTION:Хто: Саймон\nГодини: 4.5\nКалендар: http
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4a8fb941@core-calendar
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280115
+SUMMARY:Правки Medicom на сторінці дропу (якщо є)
+  · CNY 2028
+DESCRIPTION:Хто: Розробник\, Саймон\nГодини: 1\nК
+ алендар: https://nastyaderkach-dev.github.io/bearbrick-core-calenda
+ r./#me-simon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a20eaf78@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20261230
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270113
 SUMMARY:⏱ Підготовка сторінки — Валентин: ф
  інальні тексти\, банери\, форма\, мобільна
   версія\, QA (сторінка 13.01)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7fb59a0@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:⏱ Підготовка листа «Запуск пари / LNY (
@@ -690,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39df9e4b@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:⏱ Підготовка листа «Нагадування: до
@@ -706,7 +846,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f3fe82c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:⏱ Підготовка листа «Teaser (email 1)» — Basqui
@@ -721,7 +861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b890b350@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:⏱ Підготовка листа «Reveal + реєстрація
@@ -737,23 +877,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7cc941@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270408
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270406
 SUMMARY:⏱ Підготовка сторінки — Basquiat: фінал
  ьні тексти\, банери\, форма\, мобільна вер
  сія\, QA (сторінка 08.04)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8260b06c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:⏱ Підготовка листа «Ранній доступ 24 
@@ -768,7 +908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb52aa83@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:⏱ Підготовка листа «Available now (email 3)» —
@@ -783,7 +923,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c722139@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:⏱ Підготовка листа «Останнє нагадув
@@ -799,7 +939,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca52e8f@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:⏱ Підготовка листа «Teaser (email 1)» — Літ
@@ -814,7 +954,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04ddd59a@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:⏱ Підготовка листа «Reveal + реєстрація
@@ -830,23 +970,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0a1e47@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270511
-DTEND;VALUE=DATE:20270525
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270522
 SUMMARY:⏱ Підготовка сторінки — Літній колі
  р: фінальні тексти\, банери\, форма\, мобіл
  ьна версія\, QA (сторінка 25.05)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd0a6df7@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:⏱ Підготовка листа «Ранній доступ 24 
@@ -862,7 +1002,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20e38b8f@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:⏱ Підготовка листа «Available now (email 3)» —
@@ -878,7 +1018,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e8391f@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:⏱ Підготовка листа «Останнє нагадув
@@ -894,23 +1034,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e6781b06@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20270705
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270717
 SUMMARY:⏱ Підготовка сторінки — Qixi: фінальн
  і тексти\, банери\, форма\, мобільна версі
  я\, QA (сторінка 19.07)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc4087ae@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:⏱ Підготовка листа «Запуск» — Qixi: фі
@@ -925,7 +1065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f0edcba0@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:⏱ Підготовка листа «Нагадування: до
@@ -941,7 +1081,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:76162dee@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:⏱ Підготовка листа «Teaser (email 1)» — Hallow
@@ -956,7 +1096,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:965adc6d@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:⏱ Підготовка листа «Reveal + реєстрація
@@ -972,23 +1112,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e8b54e@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271020
 SUMMARY:⏱ Підготовка сторінки — Halloween: фінал
  ьні тексти\, банери\, форма\, мобільна вер
  сія\, QA (сторінка 22.10)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96d4cd7b@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271026
 SUMMARY:⏱ Підготовка листа «Ранній доступ 24 
@@ -1004,7 +1144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:93871404@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:⏱ Підготовка листа «Available now (email 3)» —
@@ -1019,7 +1159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0692f098@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:⏱ Підготовка листа «Останнє нагадув
@@ -1035,7 +1175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a01d549c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271113
 SUMMARY:⏱ Підготовка листа «Тизер адвента» 
@@ -1050,7 +1190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c5ddeca@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:⏱ Підготовка листа «Teaser (email 1)» — Пер
@@ -1065,7 +1205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1e7432db@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Підготовка листа «Reveal + реєстрація
@@ -1081,39 +1221,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fb6d5ac6@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20271116
-DTEND;VALUE=DATE:20271130
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Підготовка сторінки — Перевипуск:
   фінальні тексти\, банери\, форма\, мобіль
  на версія\, QA (сторінка 30.11)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:741b9425@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271201
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Підготовка сторінки — Адвент: фін
  альні тексти\, банери\, форма\, мобільна в
  ерсія\, QA (сторінка 01.12)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b5e666c4@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:⏱ Підготовка листа «Адвент відкрито
@@ -1128,7 +1268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25b2b203@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:⏱ Підготовка листа «Ранній доступ 24 
@@ -1144,7 +1284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4acb4e3d@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271204
 SUMMARY:⏱ Підготовка листа «Available now (email 3)» —
@@ -1159,7 +1299,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3860f5@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:⏱ Підготовка листа «Останнє нагадув
@@ -1175,7 +1315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:07e838c9@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280108
 SUMMARY:⏱ Підготовка листа «Teaser (email 1)» — CNY 20
@@ -1190,7 +1330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02ee8e2d@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280114
 DTEND;VALUE=DATE:20280115
 SUMMARY:⏱ Підготовка листа «Reveal + реєстрація
@@ -1206,23 +1346,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b72fee8@core-calendar
-DTSTAMP:20261216T142830Z
-DTSTART;VALUE=DATE:20280105
-DTEND;VALUE=DATE:20280119
+DTSTAMP:20261216T192704Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280115
 SUMMARY:⏱ Підготовка сторінки — CNY 2028: фінал
  ьні тексти\, банери\, форма\, мобільна вер
  сія\, QA (сторінка 19.01)
 DESCRIPTION:Хто: Розробник\, Марія\, Саймон\, Нас
- тя\nГодини: 1\nСтарт за 2 тижні до появи сто
- рінки. Збірку PDP і форму waitlist роблять окр
- емі задачі — тут фінальна перевірка\, що 
- все готово до дати.\nКалендар: https://nastyaderkac
- h-dev.github.io/bearbrick-core-calendar./#me-simon
+ тя\nГодини: 1\n16.12.2026: уся підготовка сторі
+ нки — не більше місяця\; фінальна переві
+ рка закінчується за 3 дні до появи сторін
+ ки\, щоб стартувати з готовою.\nКалендар: h
+ ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./#me-simon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:29336d4c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:⏱ Підготовка листа «Ранній доступ 24 
@@ -1237,7 +1377,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd4d4ca@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:⏱ Підготовка листа «Available now (email 3)» —
@@ -1252,7 +1392,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1f51b6@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20280128
 DTEND;VALUE=DATE:20280129
 SUMMARY:⏱ Підготовка листа «Останнє нагадув
@@ -1268,7 +1408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Копірайтинг на лютий: розсилки + текс
@@ -1282,7 +1422,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Копірайтинг на березень: розсилки + т
@@ -1296,7 +1436,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Копірайтинг на квітень: розсилки + те
@@ -1310,7 +1450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Копірайтинг на травень: розсилки + те
@@ -1324,7 +1464,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Копірайтинг на червень: розсилки + те
@@ -1338,7 +1478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Копірайтинг на липень: розсилки + тек
@@ -1352,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Копірайтинг на серпень: розсилки + те
@@ -1366,7 +1506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:Копірайтинг на вересень: розсилки + т
@@ -1380,7 +1520,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Копірайтинг на жовтень: розсилки + те
@@ -1394,7 +1534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:Копірайтинг на листопад: розсилки + т
@@ -1408,7 +1548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Копірайтинг на грудень: розсилки + те
@@ -1422,7 +1562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-c@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Копірайтинг на січень: розсилки + тек
@@ -1436,7 +1576,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-simon@core-calendar
-DTSTAMP:20261216T142830Z
+DTSTAMP:20261216T192704Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
