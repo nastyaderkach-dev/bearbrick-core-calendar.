@@ -1065,6 +1065,43 @@ for t in tasks:
     if t['L'] in _live:
         if SEND_RE.search(t['t']): t['f'].append('send')
         elif DL_RE.search(t['t']): t['f'].append('dl')
+# 16.12.2026: Nastya — prep for every drop email 3 days before it goes out, page prep starts 2 weeks before the page appears;
+# send and page tasks get a «fact» date the team fills in on the site
+_LT = {l['id']: l for l in LAUNCHES}
+_SL = [(r'^\(email 1\)', 'Teaser (email 1)'), (r'^\(email 2\)', 'Reveal + реєстрація (email 2)'), (r'^Ранній доступ 24 год', 'Ранній доступ 24 год'),
+       (r'^\(email 3\)', 'Available now (email 3)'), (r'^Останнє нагадування', 'Останнє нагадування'), (r'^Лист під подію: запуск', 'Запуск'),
+       (r'^Лист: нагадування|^Email: Валентин — нагадування', 'Нагадування: доставка до свята'), (r'^Тизер адвента', 'Тизер адвента'),
+       (r'^Лист «Адвент відкрито»', 'Адвент відкрито'), (r'^Email: Lunar New Year', 'Запуск пари / LNY (APAC)')]
+def _slab(t):
+    return next((lab for rx, lab in _SL if re.search(rx, t)), t)
+_ids = {t.get('id') for t in tasks}
+def _nid(key):
+    k = hashlib.md5(key.encode()).hexdigest()[:8]; j = 1; b = k
+    while k in _ids: k = f'{b}{j}'; j += 1
+    _ids.add(k); return k
+_new = []
+for t in tasks:
+    if t['L'] not in _live: continue
+    L = _LT[t['L']]
+    if 'send' in t['f']:
+        d = prev_work(D(t['d']) - dt.timedelta(3))
+        lab = _slab(t['t'])
+        _new.append(dict(d=ISO(d), e=ISO(d), t=f'Підготовка листа «{lab}» — {L["short"]}: фінальний текст, банер, посилання, UTM, тест-відправка (розсилка {D(t["d"]).strftime("%d.%m")})',
+                         s='email', o=['Netpeak', 'Саймон', 'Марія', 'Настя'], h={'Саймон': 0.5, 'Марія': 0.5, 'Настя': 0.25}, L=t['L'], n='За 3 дні до розсилки: лист зібраний у Netpeak, тест-відправка Насті й Марії, правки до кінця дня.',
+                         f=['dl', 'mailprep'], k='task', off=None))
+    if t['t'].startswith('Сторінка дропу з’являється') or (L['type'] in ('pdp', 'adv') and 'launch' in t['f']):
+        t['f'].append('page')
+        pd = D(t['d']); d = prev_work(pd - dt.timedelta(14)); e = prev_work(pd - dt.timedelta(1))
+        _new.append(dict(d=ISO(d), e=ISO(e), t=f'Підготовка сторінки — {L["short"]}: фінальні тексти, банери, форма, мобільна версія, QA (сторінка {pd.strftime("%d.%m")})',
+                         s='site', o=['Розробник', 'Марія', 'Саймон', 'Настя'], h={'Розробник': 2, 'Марія': 1, 'Саймон': 0.5, 'Настя': 0.5}, L=t['L'], n='Старт за 2 тижні до появи сторінки. Збірку PDP і форму waitlist роблять окремі задачі — тут фінальна перевірка, що все готово до дати.',
+                         f=['dl', 'pageprep'], k='task', off=None))
+for t in _new:
+    t['id'] = _nid(f"{t['t']}|{t['L']}|{t['s']}")
+tasks.extend(_new)
+# Нора sends the press kits
+for t in tasks:
+    if t['L'] in _live and t['t'].startswith('Прес-кіт') and 'Нора' not in t['o']:
+        t['o'] = t['o'] + ['Нора']; t['h'] = dict(t['h'], **{'Нора': 1})
 out = dict(smm_start=SMM_START, cycle=CYCLE, start=ISO(START), end=ISO(END), today='2026-12-13', launches=LAUNCHES, tasks=tasks, closures=closures,
            streams=[
                ['drop', 'Дропи'], ['mt', 'Medicom'], ['crea', 'Креативи'], ['meta', 'Meta'], ['gads', 'Google Ads'],

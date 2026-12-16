@@ -56,6 +56,17 @@ for tid, cms in cm.items():
                        'L': last.get('L') if last.get('L') in launch_ids else '', 'n': str(last.get('n') or '')[:500],
                        'f': ['user'], 'k': 'task'})
     added += 1
+fact = 0
+for t in D['tasks']:
+    tid = t.get('id') or ''
+    if not tid: continue
+    last = None
+    for c in cm.get(tid) or []:
+        m = re.match(r'^#fact (\d{4}-\d\d-\d\d|-)', str((c or {}).get('text') or ''))
+        if m: last = None if m.group(1) == '-' else m.group(1)
+    if last:
+        t['t'] = t['t'] + f" · факт {last[8:10]}.{last[5:7]}"; fact += 1
+print(f'actual dates: {fact}')
 done = 0
 for t in D['tasks']:
     tid = t.get('id') or ''
