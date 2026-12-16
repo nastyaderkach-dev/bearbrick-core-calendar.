@@ -326,9 +326,13 @@ function roadmap(){
 
 // ---------- 16.12.2026: work by action — what we prepare in advance for every e-mail, page, ad start and launch ----------
 // 16.12.2026 (v3): the planning board — four columns by action; a card is one piece of work that falls into the sprint
+// the design task of exactly this e-mail (one task per e-mail since 16.12.2026)
+const mailDesign=e=>{const x=e.t;
+  return /^\(email 1\)/.test(x)?/^Лист 1 «/:/^\(email 2\)/.test(x)?/^Лист 2 «/:/^\(email 3\)/.test(x)?/^Лист 3 «/:/^Ранній доступ/.test(x)?/^Лист «Ранній доступ/:/^Останнє нагадування/.test(x)?/^Лист «Останнє нагадування/:
+    /^Email: Lunar/.test(x)?/^Лист «Запуск стереопари/:/нагадування/i.test(x)?/^Лист «Нагадування/:/^Лист під подію: запуск/.test(x)?/^Лист «Запуск»/:/^Тизер адвента/.test(x)?/^Лист «Тизер адвента/:/^Лист «Адвент відкрито»/.test(x)?/^Лист «Адвент відкрито»: тексти/:/^Лист .*тексти і дизайн/};
 const LANES=[
  {name:'✉ Листи',ev:t=>t.f.includes('send'),what:'лист',final:'Відправка',
-  steps:[['Тексти і дизайн',t=>/тексти і дизайн/i.test(t.t)&&/[Лл]ист/.test(t.t)],['Schedule & test',t=>/^Schedule & test/.test(t.t)],['Фінальна підготовка',(t,e)=>t.f.includes('mailprep')&&t.t.includes('(розсилка '+fmt(P(e.e))+')')]]},
+  steps:[['Тексти і дизайн',(t,e)=>mailDesign(e).test(t.t)],['Schedule & test',t=>/^Schedule & test/.test(t.t)],['Фінальна підготовка',(t,e)=>t.f.includes('mailprep')&&t.t.includes('(розсилка '+fmt(P(e.e))+')')]]},
  {name:'▭ Сторінки',ev:t=>t.f.includes('page'),what:'сторінка',final:'Сторінка на сайті',
   steps:[['Бриф і тексти',t=>/^(Бриф PDP|Тексти: PDP|Тексти сторінки|Концепція адвента: ідея)/.test(t.t)],['Макет',t=>/^(PDP: макет|Дизайн адвента: сторінка)/.test(t.t)],['Збірка',t=>/^(Збірка PDP|Форма waitlist|Програмування сторінки|Правки Medicom на сторінці)/.test(t.t)],['Фінальна підготовка',(t,e)=>t.f.includes('pageprep')&&t.t.includes('(сторінка '+fmt(P(e.e))+')')]]},
  {name:'◼ Реклама',ev:t=>t.f.includes('budget')&&/Бюджет ↑/.test(t.t),what:'реклама',final:'Старт реклами',
@@ -418,7 +422,8 @@ function renderMe(cur){
 // 1) what we launch and whether its preparation is finished in advance, 2) who does what by week, 3) what to start now for later launches
 const plz=n=>n%10===1&&n%100!==11?'задача':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'задачі':'задач';
 const TYPE=t=>t.f.includes('launch')?'запуск':t.f.includes('decision')?'рішення':({'Листи':'лист','Сторінки і сайт':'сайт','Реклама':'реклама','Креативи і контент':'контент','Medicom і продукт':'Medicom','PR і медіа':'PR','Звіти':'звіт'})[actOf(t)]||'';
-function prepOf(L0,e){const L=dropOf(e);const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id&&t.k!=='hol');
+function prepOf(L0,e){const L=dropOf(e);
+  if(L0.what==='реклама'&&/тизерна/.test(e.t)){const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id);return [['ТЗ на тизерну рекламу',/^ТЗ на тизерну рекламу/],['QA реклами',/^QA реклами/]].map(([n,re])=>[n,pool.filter(x=>re.test(x.t)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}const pool=D.tasks.filter(t=>dropOf(t)===L&&P(t.e)<=P(e.e)&&t.id!==e.id&&t.k!=='hol');
   // the Medicom answer that matters: the page for a page, the main package (posts, banners) for e-mails; ads do not go to Medicom
   const extra=L0.what==='сторінка'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/сторінк|PDP/.test(t.t)]]:L0.what==='лист'?[['Medicom погодив',t=>/^Medicom погодив/.test(t.t)&&/банер/.test(t.t)]]:[];
   return [...L0.steps,...extra].map(([n,f])=>[n,pool.filter(x=>f(x,e)).sort((x,y)=>P(y.e)-P(x.e))[0]]).filter(x=>x[1])}
