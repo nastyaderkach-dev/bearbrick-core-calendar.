@@ -21,9 +21,9 @@ header a{color:#fff}
 main{padding:18px max(4vw,16px) 60px;max-width:1280px;margin:0 auto}
 .note{color:var(--mut);font-size:13.5px;margin:4px 0 10px}
 .strip{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x proximity}
-.sp{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--bg);padding:7px 10px;min-width:108px;text-align:left;cursor:pointer}
+.sp{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--bg);padding:7px 10px;width:150px;text-align:left;cursor:pointer}
 .sp b{display:block;font-stretch:112%;font-weight:800}
-.sp span{display:block;font-size:12px;color:var(--mut)}
+.sp span{display:block;font-size:12px;color:var(--mut);line-height:1.25;min-height:2.5em}
 .sp i{font-style:normal;font-size:12px;display:block}
 .sp[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .sp[aria-pressed=true] span{color:inherit;opacity:.8}
@@ -98,7 +98,7 @@ function applySync(){
       if(!last||!last.t||!/^\d{4}-\d\d-\d\d$/.test(last.d||'')||!D.people.includes(last.o))continue;
       const e=/^\d{4}-\d\d-\d\d$/.test(last.e||'')&&last.e>=last.d?last.e:last.d;
       D.tasks.push({id,user:1,d:last.d,e,t:String(last.t).slice(0,200),s:COL[last.s]?last.s:'drop',o:[last.o],h:{[last.o]:+last.h||0},L:D.launches.some(l=>l.id===last.L)?last.L:'',n:String(last.n||''),f:['user'],k:'task'});continue}
-    const t=byId.get(id);if(!t)continue;for(const c of cms||[]){const m=String(c.text||'').match(/^#fact (\d{4}-\d\d-\d\d|-)/);if(m)t.fact=m[1]==='-'?undefined:m[1]}}
+    const t=byId.get(id);if(!t)continue;for(const c of cms||[]){const s=String(c.text||'');const m=s.match(/^#fact (\d{4}-\d\d-\d\d|-)/);if(m)t.fact=m[1]==='-'?undefined:m[1];const hm=s.match(/^#h (.+?)=([\d.]+)/);if(hm&&t.o.includes(hm[1]))t.h=Object.assign({},t.h,{[hm[1]]:+hm[2]})}}
 }
 const live=()=>D.launches.filter(l=>!l.grey&&l.t0);
 function dropOf(t){if(t.L)return t.L;if(t.k==='hol')return '';for(const l of live()){const re=DROP_ALIAS[l.id]||new RegExp(l.short.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));if(re.test(t.t))return l.id}return ''}
@@ -133,59 +133,115 @@ function card(t){
 }
 const list=(ts,empty)=>ts.length?ts.map(card).join(''):`<div class="empty">${empty}</div>`;
 
+// ---------- gates: the points of the drop template that give a sprint its goal ----------
+const GATE_ORDER=['launch','page','teaser','pkg','ready','brief','after','decision'];
+const GATE_NAME={brief:'Project Brief у Medicom',pkg:'Пакет у Medicom',ready:'Сторінка і листи готові',teaser:'Тизер',page:'Reveal: сторінка на сайті',launch:'Лонч',after:'Після лонча',decision:'Рішення'};
+const DOD={
+ pkg:['PDP, план і пости, креативи, банери листів зібрані','внутрішнє погодження (Марія, Джеймс)','пакет надіслано Міною в Medicom'],
+ ready:['тексти і дизайн листів готові','листи заплановані й протестовані (посилання, UTM, сегменти)','PDP і форма waitlist зібрані, QA пройдено'],
+ teaser:['тизер-лист відправлено','тизер-пост опубліковано','тизерна реклама запущена'],
+ page:['сторінка з реєстрацією працює','reveal-лист відправлено, факт внесено','реклама на реєстрацію запущена'],
+ launch:['сторінка товару працює, чекаут перевірено','лист «Available now» відправлено, факт внесено','реклама дропу активна','пост і сторіз опубліковані'],
+ after:['нагадування відправлено','звіт по дропу: продажі, джерела, ціна продажу'],
+ brief:['Project Brief: колір або дизайн, тираж, ціна, ринки','надіслано Міною в Medicom'],
+ decision:['рішення прийняте і записане в календарі']};
+function gateOf(t){
+  const f=t.f;if(t.k==='hol')return '';const LL=D.launches.find(l=>l.id===t.L);const L=LL&&!LL.grey&&LL.t0?t.L:'';
+  if(f.includes('decision')&&t.o.includes('Павло'))return 'decision';
+  if(!L)return '';
+  if(/^У Medicom: Project Brief/.test(t.t))return 'brief';
+  if(L&&f.includes('launch'))return 'launch';
+  if(L&&f.includes('page'))return 'page';
+  if(L&&f.includes('send')&&/^\(email 1\)|^Тизер адвента/.test(t.t))return 'teaser';
+  if(L&&f.includes('mt')&&/^У Medicom: (PDP|Project Brief)/.test(t.t))return 'pkg';
+  if(L&&/^Schedule & test/.test(t.t)&&P(t.e)<P(LL.t0)&&!D.tasks.some(x=>x.L===L&&/^Schedule & test/.test(x.t)&&P(x.e)<P(t.e)))return 'ready';
+  if(L&&(f.includes('send')||kind(t)==='send')&&P(t.d)>P(((D.launches.find(l=>l.id===L)||{}).t0)||'2100-01-01'))return 'after';
+  return '';
+}
+const HOL=[P('2026-12-21'),P('2027-01-03')];
+const spLabel=i=>{const gs=gatesIn(i).filter(g=>g.g!=='decision');if(gs.length){const g=gs[0];return GATE_NAME[g.g]+(g.t.L?' · '+LN(g.t.L):'')}
+  const a=spA(i),b=spB(i);if(a<=HOL[1]&&b>=HOL[0])return 'Святковий спринт';
+  const nx=nextGate(i);return nx?'Підготовка: '+GATE_NAME[nx.g]+(nx.t.L?' · '+LN(nx.t.L):''):'Підтримка'};
+let GATES=[];
+const gatesIn=i=>GATES.filter(g=>spOf(P(g.t.e))===i&&(!S.L||g.t.L===S.L)).sort((x,y)=>GATE_ORDER.indexOf(x.g)-GATE_ORDER.indexOf(y.g)||P(x.t.e)-P(y.t.e));
+const nextGate=i=>GATES.filter(g=>spOf(P(g.t.e))>i&&(!S.L||g.t.L===S.L)&&g.g!=='decision').sort((x,y)=>P(x.t.e)-P(y.t.e))[0];
+// hours of a task inside a period: spread over its working days
+function hrsIn(t,a,b,p){const d0=P(t.d),d1=P(t.e);let n=0,k=0;for(let d=d0;d<=d1;d+=DAY)if(wd(d)){n++;if(d>=a&&d<=b)k++}if(!n)return 0;
+  const tot=p?(t.h[p]||0):Object.values(t.h).reduce((x,y)=>x+y,0);return tot*k/n}
+const tue=i=>{let d=spA(i);while(new Date(d).getUTCDay()!==2)d+=DAY;return d};
+const thu2=i=>{let d=spA(i)+7*DAY;while(new Date(d).getUTCDay()!==4)d+=DAY;return d};
+
 function render(){
+  GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
   const T=D.tasks.filter(inScope);
-  // strip
-  let h=`<p class="note">Ті самі задачі, що в календарі CORE, розкладені по двотижневих спринтах (пн–нд, перший — з 14.12.2026). Задача належить спринту, у якому її дедлайн. Якщо підготовку треба почати раніше, вона з’являється в блоці «Почати в цьому спринті» того спринту, де стартує. Галочки «виконано» і фактичні дати ставимо в <a href="../#launches">календарі</a> — тут вони підтягуються автоматично.</p><div class="strip" role="tablist">`;
-  for(let i=0;i<NS;i++){const a=spA(i),b=spB(i);const ts=T.filter(t=>spOf(P(t.e))===i);
-    const nl=ts.filter(t=>['launch','page'].includes(kind(t))).length,ns=ts.filter(t=>kind(t)==='send').length;
-    const od=ts.filter(t=>!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;
-    h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}"><b>Спринт ${i+1}</b><span>${fmt(a)}–${fmt(b)}</span><i>${nl?'★ '+nl+' ':''}${ns?'✉ '+ns:''}${!nl&&!ns?'&nbsp;':''}${od?` <span class="od">! ${od}</span>`:''}</i></button>`}
+  let h=`<p class="note">Спринт — 2 тижні (пн–нд). Його ціль — «ворота» дропу, які на нього припадають: пакет у Medicom → сторінка і листи готові → тизер → reveal → лонч → після лонча, а також великі рішення з Павлом. Планування — у вівторок на креативній зустрічі, рев’ю — у четвер другого тижня на загальній зустрічі. Галочки і фактичні дати ставимо в <a href="../#launches">календарі</a>.</p><div class="strip" role="tablist">`;
+  for(let i=0;i<NS;i++){const a=spA(i),b=spB(i);const gs=gatesIn(i);const drops=new Set(gs.filter(g=>g.t.L&&g.g!=='after').map(g=>g.t.L));
+    const od=T.filter(t=>spOf(P(t.e))===i&&!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;
+    h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}" title="${esc(spLabel(i))}"><b>${fmt(a)}–${fmt(b)}</b><span>${esc(spLabel(i))}</span><i>${gs.filter(g=>g.g==='launch').length?'★ ':''}${drops.size>1?'<span class="od">⚠ '+drops.size+' дропи</span> ':''}${od?`<span class="od">! ${od}</span>`:''}&nbsp;</i></button>`}
   h+='</div>';
-  // filters
   const ppl=D.people.filter(p=>p!=='Medicom');
   h+=`<div class="flt"><select id="fp" aria-label="Людина"><option value="">Уся команда</option>${ppl.map(p=>`<option ${p===S.p?'selected':''}>${esc(p)}</option>`).join('')}</select>
    <select id="fL" aria-label="Дроп"><option value="">Усі дропи</option>${live().map(l=>`<option value="${l.id}" ${l.id===S.L?'selected':''}>${esc(l.short)} · ${fmt(P(l.t0))}</option>`).join('')}</select>
-   <label><input type="checkbox" id="fa" ${S.all?'checked':''}> показати всі задачі (зокрема щотижневі й Core)</label>
+   <label><input type="checkbox" id="fa" ${S.all?'checked':''}> показати підтримку (щотижневі задачі і Core)</label>
    <button class="btn" id="fnow" type="button">Поточний спринт</button></div>`;
-  // sprint
   const i=S.sp,a=spA(i),b=spB(i);
+  const gs=gatesIn(i);
   const inSp=T.filter(t=>spOf(P(t.e))===i).sort((x,y)=>P(x.e)-P(y.e)||P(x.d)-P(y.d));
-  const lan=inSp.filter(t=>['send','page','launch'].includes(kind(t)));
-  const dls=inSp.filter(t=>['dl','prep','mt'].includes(kind(t)));
+  const gateIds=new Set(gs.map(g=>g.t.id));
+  const gDrops=new Set(gs.map(g=>g.t.L).filter(Boolean));
+  const toGate=inSp.filter(t=>!gateIds.has(t.id)&&(dropOf(t)&&(gDrops.has(dropOf(t))||!gDrops.size)||['mt','dl','prep','send','page','launch'].includes(kind(t))));
+  const support=inSp.filter(t=>!gateIds.has(t.id)&&!toGate.includes(t));
   const early=T.filter(t=>spOf(P(t.d))===i&&spOf(P(t.e))>i).sort((x,y)=>P(x.e)-P(y.e));
-  const next=T.filter(t=>spOf(P(t.e))===i+1&&['send','page','launch'].includes(kind(t))).sort((x,y)=>P(x.e)-P(y.e));
-  const rest=inSp.filter(t=>kind(t)==='task');
-  const dn=inSp.filter(done).length,od=inSp.filter(t=>!done(t)&&P(t.e)<TODAY).length;
-  const gl=lan.map(t=>{const k=kind(t);const L=dropOf(t);return (k==='send'?'✉ ':k==='page'?'сторінка ':'★ ')+(L?LN(L)+' ':'')+fmt(P(t.d))}).join(' · ');
-  h+=`<div class="head"><h2>Спринт ${i+1} · ${fmt(a)}–${fmtY(b)}</h2><span class="bar"><i style="width:${inSp.length?Math.round(dn/inSp.length*100):0}%"></i></span><span class="note" style="margin:0">виконано ${dn} з ${inSp.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
-   <p class="goal"><b>Ціль спринту:</b> ${gl?esc(gl):'лончів і розсилок немає — підготовка до наступних дат'}</p>`;
-  const nlate=early.filter(t=>!done(t)).length;
-  if(next.length)h+=`<div class="warn"><b>Наступний спринт:</b> ${next.map(t=>esc((kind(t)==='send'?'✉ ':'★ ')+(LN(dropOf(t))?LN(dropOf(t))+' — ':'')+t.t.slice(0,60))+' '+fmt(P(t.d))).join(' · ')}. Підготовка до них — у блоці «Почати в цьому спринті».</div>`;
+  const carried=i===cur?T.filter(t=>spOf(P(t.e))<i&&!done(t)&&kind(t)!=='task'&&!t.f.includes('weekly')).sort((x,y)=>P(x.e)-P(y.e)):[];
+  const all=inSp;const dn=all.filter(done).length,od=all.filter(t=>!done(t)&&P(t.e)<TODAY).length;
+  const nx=nextGate(i);
+  h+=`<div class="head"><h2>${esc(spLabel(i))}</h2><span class="bar"><i style="width:${all.length?Math.round(dn/all.length*100):0}%"></i></span><span class="note" style="margin:0">${fmt(a)}–${fmtY(b)} · спринт ${i+1} · виконано ${dn} з ${all.length}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}${i===cur?' · <b>поточний</b>':''}</span></div>
+   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(tue(i))} (креативна зустріч) · рев’ю: чт ${fmt(thu2(i))} (загальна зустріч з Павлом)</p>`;
+  if(gDrops.size>1)h+=`<div class="warn"><b>У спринті ворота ${gDrops.size} дропів</b> (${[...gDrops].map(LN).join(', ')}). На плануванні перевірте навантаження нижче і вирішіть, що можна зробити раніше.</div>`;
+  if(a<=HOL[1]&&b>=HOL[0])h+=`<div class="warn"><b>Святковий спринт:</b> 21.12–03.01 без змін на сайті і нових креативів, працюють переможці. Плануємо лише те, що не можна посунути.</div>`;
+  // goal with DoD
+  h+=`<h3 style="margin:16px 0 6px;font-size:18px">Ціль спринту — ворота</h3>`;
+  if(gs.length){h+='<div class="grid" style="margin-top:4px">'+gs.map(g=>{const t=g.t;const dn=done(t);const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
+      const lead=t.L?D.tasks.filter(x=>dropOf(x)===t.L&&P(x.e)<=P(t.e)&&P(x.e)>prev&&x.id!==t.id&&x.k!=='hol'):[];const ld=lead.filter(done).length;
+      return `<div class="col" style="border:1px solid var(--line);padding:10px 12px"><h3 style="border:0;padding:0;margin:0 0 4px">${esc(GATE_NAME[g.g])}${t.L?' · '+esc(LN(t.L)):''} — ${fmt(P(t.e))}${dn?' <span class="tag ok">✓</span>':''}${t.fact?` <span class="tag s">факт ${fmt(P(t.fact))}</span>`:''}</h3>
+        <div class="m" style="color:var(--mut);font-size:13px">${esc(t.t)}</div>
+        <p style="margin:8px 0 2px;font-size:13px"><b>Готово, коли:</b></p><ul style="margin:0;padding-left:18px;font-size:13.5px">${(DOD[g.g]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+        ${lead.length?`<p style="margin:8px 0 0;font-size:13px">Задачі до цих воріт: <b>${ld} з ${lead.length}</b> виконано${lead.some(x=>!done(x)&&P(x.e)<TODAY)?` · <b style="color:var(--red)">є прострочені</b>`:''}</p>`:''}</div>`}).join('')+'</div>'}
+  else h+=`<p class="goal">${nx?`Воріт у цьому спринті немає. Найближчі — <b>${esc(GATE_NAME[nx.g])}${nx.t.L?' · '+esc(LN(nx.t.L)):''} ${fmtY(P(nx.t.e))}</b>: у цьому спринті готуємось до них (блок «Почати в цьому спринті»).`:'Воріт немає — лише підтримка.'}</p>`;
   h+=`<div class="grid">
-   <div class="col"><h3>Лончі, сторінки і розсилки <span class="cnt">${lan.length}</span></h3>${list(lan,'У цьому спринті немає.')}</div>
-   <div class="col"><h3>Дедлайни підготовки <span class="cnt">${dls.length}</span></h3>${list(dls,'Немає дедлайнів.')}</div>
-   <div class="col"><h3>Почати в цьому спринті <span class="cnt">${early.length}</span></h3><p class="note" style="margin:6px 0 0">Стартують зараз, а дедлайн — в одному з наступних спринтів.</p>${list(early,'Нічого не треба починати заздалегідь.')}</div>
+   <div class="col"><h3>Робота до воріт <span class="cnt">${toGate.length}</span></h3>${list(toGate,'Немає.')}</div>
+   <div class="col"><h3>Почати в цьому спринті <span class="cnt">${early.length}</span></h3><p class="note" style="margin:6px 0 0">Стартують зараз, а дедлайн — у наступних спринтах.</p>${list(early,'Нічого не треба починати заздалегідь.')}</div>
+   ${carried.length?`<div class="col"><h3 style="color:var(--red)">Перенесено з минулих спринтів <span class="cnt">${carried.length}</span></h3><p class="note" style="margin:6px 0 0">Дедлайн минув, галочки немає. Закрити або перепланувати на плануванні.</p>${list(carried,'')}</div>`:''}
   </div>`;
-  // people
+  if(support.length)h+=`<details class="ppl"><summary>Підтримка: рутина і Core (${support.length})</summary>${list(support,'')}</details>`;
+  // capacity
+  const cap={};for(const t of D.tasks){if(t.k==='hol')continue;if(S.L&&dropOf(t)!==S.L)continue;for(const p of t.o){if(p==='Medicom')continue;cap[p]=(cap[p]||0)+hrsIn(t,a,b,p)}}
+  const ps=Object.entries(cap).filter(([,v])=>v>=0.5).sort((x,y)=>y[1]-x[1]);
+  h+=`<details class="ppl" ${ps.some(([,v])=>v>72)?'open':''}><summary>Навантаження на спринт (год)</summary><p class="note">Години всіх задач людини, що припадають на ці 2 тижні (зокрема щотижневі). Норма — до ~66 год на 2 тижні; понад 72 — червоне, треба переносити.</p>
+   <table class="rm"><tbody>${ps.map(([p,v])=>`<tr><td style="width:9em"><b>${esc(p)}</b></td><td><span style="display:inline-block;height:10px;width:${Math.min(100,v/80*100)}%;max-width:420px;background:${v>72?'var(--red)':v>66?'#e0a800':'var(--ink)'}"></span> ${Math.round(v)}</td></tr>`).join('')}</tbody></table></details>`;
   const byP={};for(const t of inSp)for(const o of t.o){if(o==='Medicom')continue;(byP[o]=byP[o]||[]).push(t)}
   h+=`<details class="ppl"><summary>Усі задачі спринту по людях (${inSp.length})</summary><div class="pp">${Object.keys(byP).sort().map(p=>`<div><h4>${esc(p)} · ${byP[p].length}</h4>${byP[p].map(card).join('')}</div>`).join('')||'<div class="empty">Немає задач.</div>'}</div></details>`;
-  // reminders preview for the sprint
   const R=[];for(const t of D.tasks.filter(inScope))for(const r of remindersFor(t))if(r.ms>=a&&r.ms<=b&&r.ms>=TODAY-DAY)R.push(r);
   R.sort((x,y)=>x.ms-y.ms);
   h+=`<details class="ppl" id="rem"><summary>Нагадування на пошту в цьому спринті (${R.length})</summary><p class="note">Щодня о 9:00 (Київ, пн–пт) кожен отримує один лист зі своїми пунктами — якщо вони є. Виконані задачі нагадувань не отримують.</p>
    <table class="rm"><thead><tr><th>Коли</th><th>Кому</th><th>Що</th><th>Задача</th></tr></thead><tbody>${R.slice(0,300).map(r=>`<tr><td>${fmt(r.ms)}</td><td>${esc(r.who.join(', '))}</td><td>${esc(r.what)}</td><td>${esc(r.t.t.slice(0,110))}${dropOf(r.t)?' · '+esc(LN(dropOf(r.t))):''}</td></tr>`).join('')}</tbody></table></details>`;
-  h+=`<section id="rules" style="margin-top:30px;border-top:3px solid var(--ink);padding-top:12px"><h2 style="font-size:22px">Як працюють нагадування</h2>
+  h+=`<section id="rules" style="margin-top:30px;border-top:3px solid var(--ink);padding-top:12px"><h2 style="font-size:22px">Правила спринтів</h2>
    <ul>
-    <li><b>Почати через 3 робочі дні</b> — для кожної підготовки: підготовка сторінки (старт за 2 тижні до її появи), підготовка листа (за 3 дні до розсилки), пакети в Medicom і всі багатоденні задачі з дедлайном.</li>
-    <li><b>Старт сьогодні</b> — у день, коли підготовку треба почати.</li>
-    <li><b>Дедлайн завтра</b> — за 1 робочий день до дедлайну, якщо задача не відмічена.</li>
-    <li><b>Завтра: розсилка / сторінка / лонч</b> — за 1 робочий день до дати.</li>
-    <li><b>Прострочено</b> — наступного робочого дня після дедлайну, якщо немає галочки «виконано»; Насті й Марії — зведення прострочених по команді.</li>
+    <li><b>Ціль — ворота.</b> Спринт називається воротами, які на нього припадають. Якщо воріт немає, спринт готує найближчі.</li>
+    <li><b>Робота до воріт</b> — задачі, що ведуть до воріт спринту, і всі дедлайни, листи, сторінки й погодження Medicom цього спринту. Рутина — окремо, у «Підтримці».</li>
+    <li><b>Готово, коли</b> — під кожними воротами є критерії. Ворота закриті, коли критерії виконані і стоїть галочка.</li>
+    <li><b>Планування</b> (вт, 1-й тиждень): перевіряємо ціль, навантаження і «Почати в цьому спринті». <b>Рев’ю</b> (чт, 2-й тиждень, з Павлом): що закрито, що переносимо. Дату воріт без Павла не рухаємо.</li>
+    <li><b>Перенесене</b> — незакриті задачі з минулих спринтів показуються в поточному червоним, поки їх не закриють або не перепланують.</li>
    </ul>
-   <p class="note">Лист приходить від «CORE календар» на робочу пошту людини зі списку в таблиці статусів (вкладка «Пошта»). Хто не хоче листів — видаляє себе з цієї вкладки.</p></section>`;
+   <h2 style="font-size:22px;margin-top:18px">Як працюють нагадування</h2>
+   <ul>
+    <li><b>Почати через 3 робочі дні</b> — для кожної підготовки: сторінки (старт за 2 тижні до її появи), листа (за 3 дні до розсилки), пакетів у Medicom і всіх багатоденних задач.</li>
+    <li><b>Старт сьогодні</b>, <b>Дедлайн завтра</b>, <b>Завтра: розсилка / сторінка / лонч</b>.</li>
+    <li><b>Прострочено</b> — наступного робочого дня після дедлайну без галочки; Насті й Марії — зведення по команді.</li>
+   </ul>
+   <p class="note">Лист приходить від «CORE календар» на робочу пошту зі списку в таблиці статусів (вкладка «Пошта»).</p></section>`;
   document.getElementById('main').innerHTML=h;
   const M=document.getElementById('main');
   M.querySelectorAll('.sp').forEach(btn=>btn.onclick=()=>{S.sp=+btn.dataset.sp;history.replaceState(null,'','#s'+(S.sp+1));render()});
