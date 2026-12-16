@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:eb581e94@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261218
 SUMMARY:Adaptation for ads to the brief: 6–8 Core creatives (4:5 + 9:16)\
@@ -20,7 +20,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57770bae@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20270108
 SUMMARY:Drop design: concept (James and Oleh) — Summer colour
@@ -30,11 +30,12 @@ DESCRIPTION:Who: James\, Oleh\nHours: 18\nAfter the colour decision 22.12\;
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6917d1a0@core-calendar
-DTSTAMP:20261216T192908Z
+UID:436eb201@core-calendar
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
-SUMMARY:Valentine’s creatives: static + 9:16 (Core\, no Medicom)
+SUMMARY:Valentine's Day creatives: static + 9:16 (stereo pair\, no Medicom)
+  · Valentine’s Day
 DESCRIPTION:Who: Oleh\nHours: 15\nAfter Simon’s copy 22–23.12\; sign-of
  f — at the creative meeting 05.01. Valentine’s ads start 13.01.\nCalen
  dar: https://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en
@@ -43,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c632e346@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Drop design: final file (James and Oleh) — Summer colour
@@ -52,21 +53,21 @@ DESCRIPTION:Who: James\, Oleh\, Mina\nHours: 9\nCalendar: https://nastyader
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:227cdda6@core-calendar
-DTSTAMP:20261216T192908Z
+UID:27cf8968@core-calendar
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:⏱ Apply Medicom fixes to the PDP and creatives (if any) — befor
- e launch 13.01 · Valentine’s
+SUMMARY:⏱ Apply Medicom edits on the stereo pair page (if any) — before
+  launch 13.01 · Valentine’s Day
 DESCRIPTION:Who: Oleh\, Developer\nHours: 3\nCalendar: https://nastyaderkac
  h-dev.github.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7cc0a9c@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270224
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270203
 SUMMARY:Drop ad creatives: static and video for all stages (separate from C
  ore) · Basquiat
 DESCRIPTION:Who: Oleh\nHours: 36\nCalendar: https://nastyaderkach-dev.githu
@@ -74,19 +75,19 @@ DESCRIPTION:Who: Oleh\nHours: 36\nCalendar: https://nastyaderkach-dev.githu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bcbf3107@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270222
-SUMMARY:Drop translation into 繁體中文: banners\, HK/TW ad copy · Basq
- uiat
-DESCRIPTION:Who: Translator\, Oleh\nHours: 3\nCalendar: https://nastyaderka
- ch-dev.github.io/bearbrick-core-calendar./?lang=en#me-oleh
+UID:0603bf0c@core-calendar
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Final files of drop ad creatives (after internal approval) · Basqu
+ iat
+DESCRIPTION:Who: Oleh\nHours: 4.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c2422da5@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:Banners and images with text: 繁中 versions (Chinese font)
@@ -95,18 +96,8 @@ DESCRIPTION:Who: Oleh\nHours: 9\nCalendar: https://nastyaderkach-dev.github
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e205d5d2@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270318
-SUMMARY:Medicom fixes to drop ad creatives + final files · Basquiat
-DESCRIPTION:Who: Oleh\nHours: 6\nCalendar: https://nastyaderkach-dev.github
- .io/bearbrick-core-calendar./?lang=en#me-oleh
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2d427400@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270412
 SUMMARY:Drop ad creatives: static and video for all stages (separate from C
@@ -117,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:47023f79@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270414
 SUMMARY:Drop translation into 繁體中文: banners\, HK/TW ad copy · Summ
@@ -127,18 +118,19 @@ DESCRIPTION:Who: Translator\, Oleh\nHours: 3\nCalendar: https://nastyaderka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c61ff7b7@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270501
-SUMMARY:Medicom fixes to drop ad creatives + final files · Summer colour
-DESCRIPTION:Who: Oleh\nHours: 6\nCalendar: https://nastyaderkach-dev.github
- .io/bearbrick-core-calendar./?lang=en#me-oleh
+UID:322a4f7d@core-calendar
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Final files of drop ad creatives (after internal approval) · Summe
+ r colour
+DESCRIPTION:Who: Oleh\nHours: 4.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25703823@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270518
 SUMMARY:Drop design: concept (James and Oleh) — Halloween
@@ -148,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:483c112e@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270525
 SUMMARY:Drop design: final file (James and Oleh) — Halloween
@@ -158,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:68f59888@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270603
 SUMMARY:Event creatives (separate from Core) · Qixi
@@ -168,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9582cdf7@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:Event translation into 繁體中文: banner\, ad copy · Qixi
@@ -178,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6757d4d3@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270626
 SUMMARY:Drop design: concept (James and Oleh) — Reissue
@@ -188,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2de9e130@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:Drop design: final file (James and Oleh) — Reissue
@@ -198,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d1594c0@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270817
 SUMMARY:Content production for 24 windows: ideas and references — Nastya\
@@ -210,7 +202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40936596@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270810
 SUMMARY:Advent design: calendar page\, 24 windows\, states (closed / open)\
@@ -221,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdf93ad@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270812
 SUMMARY:Drop design: concept (James and Oleh) — CNY 2028
@@ -233,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4c99d188@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270813
 SUMMARY:Advent design: sign-off at the creative meeting (Nastya\, Maria\, J
@@ -244,7 +236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e2bcaf@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270820
 SUMMARY:Drop design: final file (James and Oleh) — CNY 2028
@@ -254,7 +246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b0af2f9a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270826
 SUMMARY:Advent ad creatives (traffic): static + 9:16 from the window design
@@ -265,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e00b70@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270909
 SUMMARY:Drop ad creatives: static and video for all stages (separate from C
@@ -276,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:575df3ed@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270909
 SUMMARY:Drop translation into 繁體中文: banners\, HK/TW ad copy · Hall
@@ -286,18 +278,19 @@ DESCRIPTION:Who: Translator\, Oleh\nHours: 3\nCalendar: https://nastyaderka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9a352a8a@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270927
-DTEND;VALUE=DATE:20270929
-SUMMARY:Medicom fixes to drop ad creatives + final files · Halloween
-DESCRIPTION:Who: Oleh\nHours: 6\nCalendar: https://nastyaderkach-dev.github
- .io/bearbrick-core-calendar./?lang=en#me-oleh
+UID:3c605aad@core-calendar
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270919
+SUMMARY:Final files of drop ad creatives (after internal approval) · Hallo
+ ween
+DESCRIPTION:Who: Oleh\nHours: 4.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:397573c2@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271018
 SUMMARY:Drop ad creatives: static and video for all stages (separate from C
@@ -308,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae7d25c4@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:Drop translation into 繁體中文: banners\, HK/TW ad copy · Reis
@@ -318,18 +311,19 @@ DESCRIPTION:Who: Translator\, Oleh\nHours: 3\nCalendar: https://nastyaderka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6940e723@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20271104
-DTEND;VALUE=DATE:20271106
-SUMMARY:Medicom fixes to drop ad creatives + final files · Reissue
-DESCRIPTION:Who: Oleh\nHours: 6\nCalendar: https://nastyaderkach-dev.github
- .io/bearbrick-core-calendar./?lang=en#me-oleh
+UID:c79f3094@core-calendar
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271030
+SUMMARY:Final files of drop ad creatives (after internal approval) · Reiss
+ ue
+DESCRIPTION:Who: Oleh\nHours: 4.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60fcc780@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271205
 SUMMARY:Drop ad creatives: static and video for all stages (separate from C
@@ -340,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cfe1036@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271207
 SUMMARY:Drop translation into 繁體中文: banners\, HK/TW ad copy · CNY 
@@ -350,18 +344,19 @@ DESCRIPTION:Who: Translator\, Oleh\nHours: 3\nCalendar: https://nastyaderka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4fad9351@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20271224
-DTEND;VALUE=DATE:20271228
-SUMMARY:Medicom fixes to drop ad creatives + final files · CNY 2028
-DESCRIPTION:Who: Oleh\nHours: 6\nCalendar: https://nastyaderkach-dev.github
- .io/bearbrick-core-calendar./?lang=en#me-oleh
+UID:f4f6d7dd@core-calendar
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271221
+SUMMARY:Final files of drop ad creatives (after internal approval) · CNY 2
+ 028
+DESCRIPTION:Who: Oleh\nHours: 4.5\nCalendar: https://nastyaderkach-dev.gith
+ ub.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-02-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 SUMMARY:Oleh: content adaptation for ads — batch for February
@@ -373,21 +368,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-03-a@core-calendar
-DTSTAMP:20261216T192908Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270213
+DTSTAMP:20261216T194108Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
 SUMMARY:Oleh: content adaptation for ads — batch for March
-DESCRIPTION:Who: Oleh\nHours: 30\nFlags: booked day\nStarted 7 days earlier
- : less overlap with “Drop ad creatives: static and video”. 30 h: 4 day
- s of focused work\, day 5 is buffer and ops. 4:5 + 9:16\, Core Black\, no 
- discounts and no “toy”. Core ad creatives — no Medicom.\nCalendar: h
- ttps://nastyaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-ol
- eh
+DESCRIPTION:Who: Oleh\nHours: 30\nFlags: booked day\n30 h: 4 days of focuse
+ d work\, day 5 is buffer and ops. 4:5 + 9:16\, Core Black\, no discounts a
+ nd no “toy”. Core ad creatives — no Medicom.\nCalendar: https://nast
+ yaderkach-dev.github.io/bearbrick-core-calendar./?lang=en#me-oleh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-04-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270325
 SUMMARY:Oleh: content adaptation for ads — batch for April
@@ -399,7 +392,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-05-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270423
 SUMMARY:Oleh: content adaptation for ads — batch for May
@@ -411,7 +404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-06-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270521
 SUMMARY:Oleh: content adaptation for ads — batch for June
@@ -425,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-07-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270624
 SUMMARY:Oleh: content adaptation for ads — batch for July
@@ -437,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-08-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270723
 SUMMARY:Oleh: content adaptation for ads — batch for August
@@ -449,7 +442,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-09-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270819
 SUMMARY:Oleh: content adaptation for ads — batch for September
@@ -463,7 +456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-10-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270924
 SUMMARY:Oleh: content adaptation for ads — batch for October
@@ -475,7 +468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-11-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271023
 SUMMARY:Oleh: content adaptation for ads — batch for November
@@ -487,7 +480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2027-12-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271124
 SUMMARY:Oleh: content adaptation for ads — batch for December
@@ -499,7 +492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cyc-2028-01-a@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271224
 SUMMARY:Oleh: content adaptation for ads — batch for January
@@ -511,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:friday-checkin-oleh@core-calendar
-DTSTAMP:20261216T192908Z
+DTSTAMP:20261216T194108Z
 DTSTART;TZID=Europe/Kyiv:20261218T160000
 DTEND;TZID=Europe/Kyiv:20261218T161000
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20280131T000000Z
