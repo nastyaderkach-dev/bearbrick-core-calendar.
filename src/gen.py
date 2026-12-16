@@ -355,7 +355,7 @@ add(at(-132), 'Виробництво контенту 24 вікон: ідеї �
     n='Закінчуємо до тижня зйомки Halloween (−73).')
 add(at(-128), 'Дизайн адвента: сторінка-календар, 24 вікна, стани (закрито / відкрито), банери і лист (Джеймс і Олег)', 'site', ['Джеймс', 'Олег'], {'Джеймс': 10, 'Олег': 16}, e=at(-114), L=A)
 add(at(-113), 'Дизайн адвента: апрув на креативній зустрічі (Настя, Марія, Джеймс) + правки Олега', 'crea', ['Настя', 'Марія', 'Джеймс', 'Олег'], {'Настя': 1, 'Марія': 1, 'Джеймс': 1, 'Олег': 3}, e=at(-111), L=A)
-add(at(-100), 'Рекламні креативи адвента (трафік): статика + 9:16 з дизайну і контенту вікон', 'crea', ['Олег'], {'Олег': 8}, e=at(-98), L=A)
+add(at(-21), 'Рекламні креативи адвента (трафік): статика + 9:16 з дизайну і контенту вікон', 'crea', ['Олег'], {'Олег': 8}, e=at(-98), L=A)
 mt_send(at(-95), 'дизайн сторінки і усі 24 вікна адвента', L=A, h=2)
 add(at(-40), 'Медіаплан адвента: окремий бюджет на трафік (вкладка «Бюджет»), ринки, аудиторії, KPI — ціна кліку і переходи на сторінку', 'meta', ['Влад', 'Настя'], {'Влад': 2, 'Настя': 1}, L=A)
 add(at(-19), 'Завантажити оголошення адвента (чернетки): UTM, посилання на сторінку', 'meta', ['Влад'], {'Влад': 3}, e=at(-18), L=A)
@@ -1098,28 +1098,8 @@ def _bas(prefix, d, e=None, note=''):
         if t['L'] == 'bas' and t['t'].startswith(prefix):
             t['d'] = d; t['e'] = e or d
             if note: t['n'] = (note + ' ' + (t.get('n') or '')).strip()
-_WHY = 'Порядок: спершу затвердження дропу з Павлом (14.01) і погодження кольору Medicom (19.01), потім шот-лист і зйомка.'
 _bas('Затвердити з Павлом дроп Basquiat', '2027-01-14', note='До брифів і зйомки: дата (анонс і передзамовлення 25.03), ринки, ціна, бюджет.')
-_bas('Шот-лист і сторіборд зйомки', '2027-01-25', '2027-01-26', _WHY)
-_bas('Зйомка: студія, лайфстайл, відео', '2027-02-01', '2027-02-03', _WHY + ' Після онбордингу SMM-агенції (04.01) і зйомки шоуріла Core (18–19.01).')
 _bas('Ціни, SKU/EAN, слот на фабриці', '2027-01-11', '2027-01-13', note='До затвердження з Павлом 14.01: ціна — частина рішення.')
-_bas('Пост-продакшн фото і відео', '2027-02-04', '2027-02-10')
-_bas('Рекламні креативи дропу', '2027-02-11', '2027-02-17', note='З фото і відео пост-продакшну.')
-_bas('Внутрішній апрув рекламних креативів', '2027-02-18')
-_bas('Фінальні файли рекламних креативів', '2027-02-19', '2027-02-22')
-_bas('План SMM дропу', '2027-02-08', '2027-02-09')
-_bas('Виробництво постів дропу', '2027-02-11', '2027-02-16')
-_bas('Листи дропу: тексти і дизайн', '2027-02-11', '2027-02-16', note='Банери листів — у пакет Medicom 17.02.')
-_bas('Медіа-лист і BuzzStream', '2027-01-25', '2027-01-27', note='За 8 тижнів до анонсу: для гайдів і друкованих медіа.')
-_bas('Лист для медіа: текст пітчу', '2027-01-28', '2027-01-29')
-_pk_ok, _ = mt_due(D('2027-02-17'))
-for t in tasks:
-    if t['L'] == 'bas' and t['t'].startswith('У Medicom: план і пости SMM'):
-        t['d'] = t['e'] = '2027-02-17'; t['n'] = f'Погодження до {_pk_ok.strftime("%d.%m")}. Після пост-продакшну: у пакеті прес-фото і пости з зйомки 01–03.02.'
-    if t['L'] == 'bas' and t['t'].startswith('Medicom погодив: план і пости SMM'):
-        t['d'] = t['e'] = ISO(_pk_ok)
-_bas('Запланувати пости і сторіз дропу', ISO(next_work(_pk_ok)))
-_bas('Schedule & test emails', ISO(next_work(_pk_ok)), note='Після погодження банерів Medicom.')
 for t in tasks:
     if t['L'] == 'bas' and t['t'].startswith('ЗАПУСК: сайт, лист, пост, реклама'):
         t['t'] = 'АНОНС І ПЕРЕДЗАМОВЛЕННЯ: сайт, лист, пост, реклама'; t['n'] = _BAS['why']
@@ -1131,6 +1111,75 @@ add('2027-04-13', 'Basquiat: старт відправки передзамов�
     n='Товар на складі HK ≈09.04 → 2 робочі дні на приймання. Якщо Міна підтвердить раніше — відправляємо раніше.')
 _BAS['note'] = _BAS['why'] + ' ' + _BAS['note']
 _BAS['risk'] = _BAS['why'] + ' Уточнити з Міною реальну дату відвантаження: якщо товар прийде пізніше 09.04, перенести дату відправки на сторінці й у листах.'
+
+# 16.12.2026 rules for every drop: (1) the shoot is after the marketing samples (3 working days to receive them) and everything
+# made from the shoot follows it; (2) media work starts a month before the launch; (3) ad creatives are made 2–3 weeks before
+# the first ads that show the product (waitlist T−7 for drops, the launch for product-page events).
+def _wd_add(d, n):
+    while n > 0:
+        d += dt.timedelta(1)
+        if d.weekday() < 5: n -= 1
+    return d
+def _one(L, prefix):
+    return next((t for t in tasks if t['L'] == L and t['t'].startswith(prefix)), None)
+def _put(t, d, wd):
+    if not t: return
+    d = next_work(d - dt.timedelta(1)) if d.weekday() > 4 else d
+    t['d'] = ISO(d); t['e'] = ISO(_wd_add(d, max(0, wd - 1)))
+for _l in LAUNCHES:
+    _L = _l['id']
+    if _l.get('type') != 'full' or _l.get('grey') or not _l.get('t0'): continue
+    t0 = D(_l['t0'])
+    smp, shoot = _one(_L, 'Маркетингові зразки для зйомки'), _one(_L, 'Зйомка: студія')
+    if smp and shoot:
+        s0 = max(D(shoot['d']), _wd_add(D(smp['e']), 3))
+        _put(_one(_L, 'Шот-лист і сторіборд'), _wd_add(s0, -0) - dt.timedelta(7), 2)
+        _put(shoot, s0, 3)
+        shoot['n'] = 'Після маркетингових зразків (' + D(smp['e']).strftime('%d.%m') + ' + 3 робочі дні на приймання): знімаємо на зразках, які підуть у продаж.'
+        shoot['f'] = [x for x in shoot['f'] if x != 'risk']
+        post = _one(_L, 'Пост-продакшн фото і відео'); _put(post, _wd_add(D(shoot['e']), 1), 6)
+        pe = D(post['e'])
+        _put(_one(_L, 'План SMM дропу'), _wd_add(pe, -2), 2)
+        posts = _one(_L, 'Виробництво постів дропу'); _put(posts, _wd_add(pe, 1), 4)
+        mails = _one(_L, 'Листи дропу: тексти і дизайн'); _put(mails, _wd_add(pe, 1), 4)
+        _put(_one(_L, 'Прес-кіт'), _wd_add(pe, 1), 3)
+        send, ok = _one(_L, 'У Medicom: план і пости SMM'), _one(_L, 'Medicom погодив: план і пости SMM')
+        need = _wd_add(max(D(posts['e']), D(mails['e'])), 1)
+        if send and ok and D(send['d']) < need:
+            send['d'] = send['e'] = ISO(need)
+            due, _x = mt_due(need); ok['d'] = ok['e'] = ISO(due)
+            send['n'] = f'Погодження до {due.strftime("%d.%m")}. Після пост-продакшну: у пакеті прес-фото, пости і банери листів із зйомки.'
+            for pre in ('Schedule & test emails', 'Запланувати пости і сторіз дропу'):
+                t = _one(_L, pre)
+                if t and D(t['d']) <= due: _put(t, _wd_add(due, 1), 1)
+            rv = _one(_L, '(email 2) Reveal')
+            if rv and D(ok['d']) >= D(rv['d']):
+                _l['risk'] = ((_l.get('risk') or '') + f' 🔴 Зйомка після маркетингових зразків ({D(smp["e"]).strftime("%d.%m")}) → пакет у Medicom {need.strftime("%d.%m")}, відповідь {due.strftime("%d.%m")} — пізніше за reveal {D(rv["d"]).strftime("%d.%m")}. Потрібне рішення: зразки раніше, погодження за тиждень або анонс на рендерах.').strip()
+    # (2) media a month before the launch
+    _put(_one(_L, 'Медіа-лист і BuzzStream'), t0 - dt.timedelta(31), 3)
+    _put(_one(_L, 'Лист для медіа: текст пітчу'), t0 - dt.timedelta(30), 2)
+    # (3) ad creatives 2–3 weeks before the waitlist ads (T−7)
+    ads0 = t0 - dt.timedelta(7)
+    _put(_one(_L, 'Медіаплан дропу'), ads0 - dt.timedelta(35), 2)
+    _put(_one(_L, 'Бриф на рекламні креативи дропу'), ads0 - dt.timedelta(28), 1)
+    _put(_one(_L, 'Тексти реклами дропу'), ads0 - dt.timedelta(27), 3)
+    cr = _one(_L, 'Рекламні креативи дропу'); _put(cr, ads0 - dt.timedelta(21), 5)
+    if cr:
+        cr['n'] = ('За 2–3 тижні до реклами з продуктом (збір реєстрацій ' + ads0.strftime('%d.%m') + '). Тизерна реклама — просування тизер-посту, окремих креативів не потребує. ' + (cr.get('n') or '')).strip()
+        ap = _one(_L, 'Внутрішній апрув рекламних креативів'); _put(ap, _wd_add(D(cr['e']), 1), 1)
+        ff = _one(_L, 'Фінальні файли рекламних креативів'); _put(ff, _wd_add(D(ap['e']), 1), 2)
+        up = _one(_L, 'Завантажити оголошення дропу'); _put(up, _wd_add(D(ff['e']), 1), 2)
+        qa = _one(_L, 'QA реклами дропу'); _put(qa, _wd_add(D(up['e']), 1), 1)
+# product-page events (Qixi): creatives 3 weeks before the launch ads
+for _l in LAUNCHES:
+    if _l.get('type') != 'pdp' or _l['id'] == 'val' or not _l.get('t0'): continue
+    _L = _l['id']; t0 = D(_l['t0'])
+    _put(_one(_L, 'Медіаплан події'), t0 - dt.timedelta(28), 1)
+    cr = _one(_L, 'Креативи під подію'); _put(cr, t0 - dt.timedelta(21), 4)
+    if cr:
+        ap = _one(_L, 'Внутрішній апрув креативів події'); _put(ap, _wd_add(D(cr['e']), 1), 1)
+        cm = _one(_L, 'Кампанії під подію'); _put(cm, _wd_add(D(ap['e']), 1), 3)
+        up = _one(_L, 'Завантажити оголошення події'); _put(up, _wd_add(D(cm['e']), 1), 1)
 for _L in _live:
     if _L == 'bas': continue
     _pv = next((t for t in tasks if t['L'] == _L and t['t'].startswith('Затвердити з Павлом дроп')), None)
