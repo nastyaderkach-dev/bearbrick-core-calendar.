@@ -59,11 +59,30 @@ details.ppl>summary{cursor:pointer;font-weight:800;font-stretch:112%;padding:10p
 .rm th{font-size:12px;color:var(--mut);font-weight:600}
 .warn{border-left:3px solid var(--red);background:color-mix(in srgb,var(--red) 7%,var(--bg));padding:8px 12px;margin:10px 0;font-size:14px}
 .empty{color:var(--mut);font-size:13.5px;padding:8px 0}
-@media(max-width:640px){.c{grid-template-columns:4em 1fr}}
+/* 16.12.2026: simple personal view («Мої задачі») is the default; the planning board is a second tab */
+.tabs{display:flex;gap:0;border-bottom:3px solid var(--ink);margin:0 0 14px}
+.tabs button{border:0;background:none;padding:10px 16px;font-weight:800;font-stretch:112%;font-size:16px;cursor:pointer;color:var(--mut)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.who button{border:1px solid var(--line);background:var(--bg);padding:6px 12px;cursor:pointer;font-size:14px}
+.who button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.who small{color:var(--mut);margin-left:4px}.who button[aria-pressed=true] small{color:inherit;opacity:.75}
+.spnav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.spnav button{border:1px solid var(--ink);background:var(--bg);width:36px;height:36px;font-size:18px;cursor:pointer}
+.spnav h2{font-size:clamp(20px,2.6vw,26px)}
+.sum{font-size:15px;margin:4px 0 14px}
+.wk{margin:18px 0 0}.wk>h3{font-size:16px;border-bottom:1px solid var(--ink);padding-bottom:6px}
+.r{display:grid;grid-template-columns:5.2em 1fr auto;gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:14.5px}
+.r .d{font-weight:700;font-variant-numeric:tabular-nums}.r .h{color:var(--mut);font-size:13px;white-space:nowrap}
+.r .x{grid-column:2/4;color:var(--mut);font-size:12.5px}
+.r.done .t{text-decoration:line-through;color:var(--mut)}.r.late .d{color:var(--red)}
+.r.late .t::after{content:' · прострочено';color:var(--red);font-weight:700;font-size:12.5px}
+.link{font-size:13px;color:var(--mut);margin-top:22px}
+@media(max-width:640px){.c{grid-template-columns:4em 1fr}.r{grid-template-columns:4.4em 1fr}.r .h{grid-column:2}}
 </style>
 </head>
 <body>
-<header><h1>CORE — спринти</h1><span><a href="../">← Календар</a> · <a href="#rules">Як працюють нагадування</a></span></header>
+<header><h1>CORE — спринти</h1><span><a href="../">← Календар</a> · <a href="#rules" id="hr">Правила</a></span></header>
 <main id="main"><p class="note">Завантажую задачі…</p></main>
 <script>
 const SYNC_URL='https://script.google.com/macros/s/AKfycbwwkNSIqZWH4mPA7G-65gyl53VZNQsRBq6R3cZTxPiIHwP_w2COQqJ6WS7v6VGHzjMMIA/exec';
@@ -75,9 +94,9 @@ const COL={drop:'#e4002b',mt:'#b00020',crea:'#7a4dd8',meta:'#1d6fe0',gads:'#0f9d
 const SPRINT0=P('2026-12-14'),LEN=14;            // two-week sprints, Monday to Sunday, from 14.12.2026
 const LEAD=3;                                      // reminder «start in 3 working days»
 const DROP_ALIAS={val:/Валентин/,jun:/Літн(ій|ього|ім) кол[іо]р/,cny:/CNY 2028/,optB:/Перевипуск/,adv:/[Аа]двент/};
-let D,ST={},CM={},S={sp:null,p:'',L:'',all:false},TODAY;
-try{const f=JSON.parse(localStorage.getItem('corecal-sprint')||'{}');Object.assign(S,{p:f.p||'',L:f.L||'',all:!!f.all})}catch(e){}
-const save=()=>{try{localStorage.setItem('corecal-sprint',JSON.stringify({p:S.p,L:S.L,all:S.all}))}catch(e){}};
+let D,ST={},CM={},S={sp:null,p:'',pp:'',L:'',all:false,m:'me'},TODAY;
+try{const f=JSON.parse(localStorage.getItem('corecal-sprint')||'{}');Object.assign(S,{p:f.p||'',pp:f.pp||'',L:f.L||'',all:!!f.all,m:f.m==='plan'?'plan':'me'})}catch(e){}
+const save=()=>{try{localStorage.setItem('corecal-sprint',JSON.stringify({p:S.p,pp:S.pp,L:S.L,all:S.all,m:S.m}))}catch(e){}};
 
 // ---------- task kinds (the same rules as the e-mail reminders in apps-script/Reminders.gs) ----------
 const kind=t=>t.f.includes('send')?'send':t.f.includes('page')?'page':t.f.includes('launch')?'launch':(t.f.includes('mt')||t.f.includes('mtok'))?'mt':(t.f.includes('mailprep')||t.f.includes('pageprep'))?'prep':(t.f.includes('dl')||t.f.includes('decision')||t.f.includes('cutoff')||t.k==='ms')?'dl':'task';
@@ -105,7 +124,7 @@ function dropOf(t){if(t.L)return t.L;if(t.k==='hol')return '';for(const l of liv
 const LN=id=>(D.launches.find(l=>l.id===id)||{}).short||'';
 function inScope(t){
   if(t.k==='hol')return false;
-  if(S.p&&!t.o.includes(S.p))return false;
+  if(S.pp&&!t.o.includes(S.pp))return false;   // planning tab has its own person filter
   const L=dropOf(t);if(S.L&&L!==S.L)return false;
   if(S.all)return true;
   return !!L||['send','page','launch','mt','dl','prep'].includes(kind(t));
@@ -227,7 +246,7 @@ function leadRisks(){
 }
 function lookAhead(i){
   const spans=[i+1,i+2,i+3].filter(k=>k<spOf(P(D.end))+1);
-  let h=`<details class="ppl" open><summary>Погляд наперед: наступні 6 тижнів</summary><p class="note">Що буде в наступних трьох спринтах і що треба почати вже зараз, щоб устигнути. «Почати до» — найраніший старт задачі, яка веде до цієї контрольної точки і ще не виконана.</p><table class="rm"><thead><tr><th>Спринт</th><th>Контрольна точка</th><th>Готовність</th><th>Почати до</th></tr></thead><tbody>`;
+  let h=`<details class="ppl"><summary>Погляд наперед: наступні 6 тижнів</summary><p class="note">Що буде в наступних трьох спринтах і що треба почати вже зараз, щоб устигнути. «Почати до» — найраніший старт задачі, яка веде до цієї контрольної точки і ще не виконана.</p><table class="rm"><thead><tr><th>Спринт</th><th>Контрольна точка</th><th>Готовність</th><th>Почати до</th></tr></thead><tbody>`;
   let n=0;
   for(const k of spans){const gs=gatesIn(k).filter(g=>g.g!=='decision');for(const g of gs){const t=g.t;n++;
     const prev=GATES.filter(x=>x.t.L===t.L&&x.t.L&&P(x.t.e)<P(t.e)).reduce((m,x)=>Math.max(m,P(x.t.e)),0);
@@ -249,22 +268,72 @@ function roadmap(){
   return h+'</tbody></table></div></details>';
 }
 
+
+// ---------- «Мої задачі»: one person, one sprint, by week — the default view for the team ----------
+function renderMe(cur){
+  const ppl=D.people.filter(p=>p!=='Medicom');
+  const i=S.sp,a=spA(i),b=spB(i);
+  const pl=n=>n%10===1&&n%100!==11?'задача':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'задачі':'задач';
+  const mine=p=>D.tasks.filter(t=>t.k!=='hol'&&t.o.includes(p));
+  const openIn=p=>mine(p).filter(t=>!done(t)&&(spOf(P(t.e))===i||(spOf(P(t.d))<=i&&spOf(P(t.e))>i)||(i===cur&&P(t.e)<a))).length;
+  let h=`<p class="note" style="margin-top:0">Оберіть себе — побачите лише свої задачі на 2 тижні спринту. Галочки ставимо в <a href="../#me">календарі → Мій план</a>.</p>
+   <div class="who" role="group" aria-label="Людина">${ppl.map(p=>`<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.p}">${esc(p)}<small>${openIn(p)||''}</small></button>`).join('')}</div>
+   <div class="spnav"><button type="button" id="prev" aria-label="Попередній спринт" ${i<=0?'disabled':''}>‹</button><h2>Спринт ${i+1} · ${fmt(a)}–${fmt(b)}</h2><button type="button" id="next" aria-label="Наступний спринт">›</button>${i!==cur?'<button type="button" class="btn" id="fnow" style="width:auto;height:auto;font-size:14px">До поточного</button>':'<span class="note" style="margin:0"><b>поточний</b></span>'}</div>
+   <p class="note" style="margin:0">${esc(spLabel(i))}</p>`;
+  if(!S.p)return h+'<p class="goal" style="margin-top:18px">👆 Натисніть своє ім’я.</p>';
+  const p=S.p,T=mine(p);
+  const inSp=T.filter(t=>spOf(P(t.e))===i);
+  const early=T.filter(t=>spOf(P(t.d))<=i&&spOf(P(t.e))>i&&!done(t));
+  const late=i===cur?T.filter(t=>P(t.e)<a&&!done(t)&&!t.f.includes('weekly')):[];
+  const hrs=[...inSp,...early].reduce((x,t)=>x+hrsIn(t,a,b,p),0);
+  const od=[...inSp.filter(t=>!done(t)&&P(t.e)<TODAY),...late].length;
+  h+=`<p class="sum"><b>${p}:</b> ${inSp.length} ${pl(inSp.length)} у спринті${early.length?` + ${early.length} почати зараз`:''} · ≈${Math.round(hrs)} год${inSp.length?` · виконано ${inSp.filter(done).length} з ${inSp.length}`:''}${od?` · <b style="color:var(--red)">прострочено ${od}</b>`:''}</p>`;
+  // one row per task; weekly repeats with the same title in one week fold into one row
+  const row=(ts)=>{const t=ts[0],k=kind(t),dn=ts.every(done),lt=!dn&&ts.some(x=>!done(x)&&P(x.e)<TODAY);
+    const tg=TAG[k][0]?`<span class="tag ${TAG[k][1]}">${TAG[k][0]}</span>`:'';const L=dropOf(t);
+    const hh=ts.reduce((x,y)=>x+(y.h[p]||0),0);
+    const date=ts.length>1?ts.map(x=>fmt(P(x.e)).slice(0,2)).join(', ')+'.'+fmt(P(t.e)).slice(3):(t.e!==t.d?'до ':'')+fmt(P(t.e));
+    const other=t.o.filter(o=>o!==p&&o!=='Medicom');
+    return `<div class="r${dn?' done':''}${lt?' late':''}"><div class="d">${date}</div><div class="t">${tg}${esc(t.t)}${ts.length>1?` <b>×${ts.length}</b>`:''}</div><div class="h">${hh?(Math.round(hh*10)/10)+' год':''}</div>${L||other.length||t.e!==t.d?`<div class="x">${[L?LN(L):'',other.length?'разом з: '+other.join(', '):'',t.e!==t.d&&ts.length===1?'старт '+fmt(P(t.d)):''].filter(Boolean).map(esc).join(' · ')}</div>`:''}</div>`};
+  const fold=ts=>{const g=new Map();for(const t of ts){const key=t.f.includes('weekly')?'w:'+t.t:t.id;if(!g.has(key))g.set(key,[]);g.get(key).push(t)}return [...g.values()]};
+  const sec=(title,ts,note)=>ts.length?`<div class="wk"><h3>${title} <span class="cnt" style="font-weight:400;color:var(--mut);font-size:13px">${ts.length}</span></h3>${note?`<p class="note" style="margin:6px 0 0">${note}</p>`:''}${fold(ts.sort((x,y)=>P(x.e)-P(y.e)||P(x.d)-P(y.d))).map(row).join('')}</div>`:'';
+  h+=sec('<span style="color:var(--red)">Не закрито з минулих спринтів</span>',late,'Дедлайн минув, галочки немає: закрийте в календарі або скажіть Насті чи Марії нову дату.');
+  const w2=a+7*DAY;
+  h+=sec(`Тиждень 1 · ${fmt(a)}–${fmt(w2-DAY)}`,inSp.filter(t=>P(t.e)<w2));
+  h+=sec(`Тиждень 2 · ${fmt(w2)}–${fmt(b)}`,inSp.filter(t=>P(t.e)>=w2));
+  h+=sec('Почати зараз — дедлайн пізніше',early,'Ці задачі треба почати в цьому спринті, щоб встигнути.');
+  if(!inSp.length&&!early.length&&!late.length)h+='<p class="empty" style="margin-top:14px">У цьому спринті задач немає.</p>';
+  const url=location.origin+location.pathname+'?who='+encodeURIComponent(p);
+  h+=`<p class="link">Посилання, яке відкриває одразу ваші задачі: <a href="${esc(url)}">${esc(url)}</a></p>`;
+  return h;
+}
 function render(){
   GATES=D.tasks.map(t=>({t,g:gateOf(t)})).filter(x=>x.g);
   const NS=spOf(P(D.end))+1,cur=Math.max(0,spOf(TODAY));
   if(S.sp==null)S.sp=cur;
+  const tabs=`<div class="tabs" role="tablist"><button type="button" role="tab" data-m="me" aria-selected="${S.m!=='plan'}">Мої задачі</button><button type="button" role="tab" data-m="plan" aria-selected="${S.m==='plan'}">Планування (Настя, Марія)</button></div>`;
+  const M=document.getElementById('main');
+  const bindTabs=()=>M.querySelectorAll('.tabs button').forEach(x=>x.onclick=()=>{S.m=x.dataset.m;save();render()});
+  if(S.m!=='plan'){
+    M.innerHTML=tabs+renderMe(cur);bindTabs();
+    M.querySelectorAll('.who button').forEach(x=>x.onclick=()=>{S.p=S.p===x.dataset.p?'':x.dataset.p;save();render()});
+    const go=n=>{S.sp=Math.max(0,Math.min(NS-1,n));history.replaceState(null,'','#s'+(S.sp+1));render()};
+    M.querySelector('#prev').onclick=()=>go(S.sp-1);M.querySelector('#next').onclick=()=>go(S.sp+1);
+    const fn=M.querySelector('#fnow');if(fn)fn.onclick=()=>go(cur);
+    return;
+  }
   const T=D.tasks.filter(inScope);
-  let h=`<p class="note">Спринт — 2 тижні (пн–нд). Назва спринту: дроп і що з ним робимо, а нижче — робота по Core. Ціль спринту — контрольні точки дропу, які на нього припадають: пакет у Medicom → сторінка і листи готові → тизер → reveal → лонч → після лонча, а також великі рішення з Павлом. Планування — у вівторок на креативній зустрічі, рев’ю — у четвер другого тижня на загальній зустрічі. Галочки і фактичні дати ставимо в <a href="../#launches">календарі</a>.</p><div class="strip" role="tablist">`;
+  let h=tabs+`<p class="note" style="margin-top:0">Огляд спринтів для планування (вт) і рев’ю (чт). Деталі — у блоках, що розгортаються. Як усе влаштовано — <a href="#rules">правила внизу</a>.</p><div class="strip" role="tablist">`;
   for(let i=0;i<NS;i++){const a=spA(i),b=spB(i);const gs=gatesIn(i);const drops=new Set(gs.filter(g=>g.t.L&&g.g!=='after').map(g=>g.t.L));
     const od=T.filter(t=>spOf(P(t.e))===i&&!done(t)&&P(t.e)<TODAY&&kind(t)!=='task').length;
     h+=`<button class="sp${i===cur?' now':''}" data-sp="${i}" aria-pressed="${i===S.sp}" title="${esc(spLabel(i))}"><b style="font-size:14px;line-height:1.2">${i+1} · ${esc(spName(i).main)}${spName(i).more.length?' + '+spName(i).more.map(x=>x.split(/:| у продажу/)[0]).join(', '):''}</b><span style="min-height:0;margin-top:2px">${fmt(a)}–${fmt(b)}</span><span style="min-height:0;font-size:11.5px;margin-top:3px">${esc(spName(i).core)}</span><i>${gs.filter(g=>g.g==='launch').length?'★ ':''}${drops.size>1?'<span class="od">⚠ '+drops.size+' дропи</span> ':''}${od?`<span class="od">! ${od}</span> `:''}${Object.values(capOf(i)).some(v=>v>72)?'<span class="od">перевантаження</span>':''}&nbsp;</i></button>`}
   h+='</div>';
   const ppl=D.people.filter(p=>p!=='Medicom');
-  h+=`<div class="flt"><select id="fp" aria-label="Людина"><option value="">Уся команда</option>${ppl.map(p=>`<option ${p===S.p?'selected':''}>${esc(p)}</option>`).join('')}</select>
+  h+=`<div class="flt"><select id="fp" aria-label="Людина"><option value="">Уся команда</option>${ppl.map(p=>`<option ${p===S.pp?'selected':''}>${esc(p)}</option>`).join('')}</select>
    <select id="fL" aria-label="Дроп"><option value="">Усі дропи</option>${live().map(l=>`<option value="${l.id}" ${l.id===S.L?'selected':''}>${esc(l.short)} · ${fmt(P(l.t0))}</option>`).join('')}</select>
    <label><input type="checkbox" id="fa" ${S.all?'checked':''}> показати підтримку (щотижневі задачі і Core)</label>
    <button class="btn" id="fnow" type="button">Поточний спринт</button></div>`;
-  {const rk=leadRisks().filter(r=>!S.L||r.L===S.L);if(rk.length)h+=`<details class="ppl" open style="border-top:3px solid var(--red)"><summary style="color:var(--red)">Ризики завчасного планування (${rk.length})</summary><p class="note">Перевірка запасу часу для кожного дропу: Medicom → сторінка ≥ 5 роб. днів, зразки → зйомка ≥ 3 роб. дні, склад → лонч ≥ 7 днів, медіа ≥ 8 тижнів до лонча, сидинг ≥ 6 тижнів. Червоне — зірве дату, жовте — втратимо охоплення.</p><table class="rm"><thead><tr><th>Коли</th><th>Ризик</th><th>Що зробити</th></tr></thead><tbody>${rk.map(r=>`<tr><td>${fmt(r.at)}</td><td style="${r.lvl==='r'?'color:var(--red)':''}">${esc(r.txt)}</td><td>${esc(r.fix)}</td></tr>`).join('')}</tbody></table></details>`}
+  {const rk=leadRisks().filter(r=>!S.L||r.L===S.L);if(rk.length)h+=`<details class="ppl"><summary>Ризики завчасного планування <span style="color:var(--red)">(${rk.length})</span></summary><p class="note">Перевірка запасу часу для кожного дропу: Medicom → сторінка ≥ 5 роб. днів, зразки → зйомка ≥ 3 роб. дні, склад → лонч ≥ 7 днів, медіа ≥ 8 тижнів до лонча, сидинг ≥ 6 тижнів. Червоне — зірве дату, жовте — втратимо охоплення.</p><table class="rm"><thead><tr><th>Коли</th><th>Ризик</th><th>Що зробити</th></tr></thead><tbody>${rk.map(r=>`<tr><td>${fmt(r.at)}</td><td style="${r.lvl==='r'?'color:var(--red)':''}">${esc(r.txt)}</td><td>${esc(r.fix)}</td></tr>`).join('')}</tbody></table></details>`}
   h+=roadmap();
   const i=S.sp,a=spA(i),b=spB(i);
   const gs=gatesIn(i);
@@ -313,7 +382,7 @@ h+=`   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(t
   R.sort((x,y)=>x.ms-y.ms);
   h+=`<details class="ppl" id="rem"><summary>Нагадування на пошту в цьому спринті (${R.length})</summary><p class="note">Щодня о 9:00 (Київ, пн–пт) кожен отримує один лист зі своїми пунктами — якщо вони є. Виконані задачі нагадувань не отримують.</p>
    <table class="rm"><thead><tr><th>Коли</th><th>Кому</th><th>Що</th><th>Задача</th></tr></thead><tbody>${R.slice(0,300).map(r=>`<tr><td>${fmt(r.ms)}</td><td>${esc(r.who.join(', '))}</td><td>${esc(r.what)}</td><td>${esc(r.t.t.slice(0,110))}${dropOf(r.t)?' · '+esc(LN(dropOf(r.t))):''}</td></tr>`).join('')}</tbody></table></details>`;
-  h+=`<section id="rules" style="margin-top:30px;border-top:3px solid var(--ink);padding-top:12px"><h2 style="font-size:22px">Правила спринтів</h2>
+  h+=`<details class="ppl" id="rules"><summary>Правила спринтів і нагадувань</summary><h2 style="font-size:20px">Правила спринтів</h2>
    <ul>
     <li><b>Ціль — контрольні точки.</b> Контрольна точка — дата, до якої дроп має пройти етап: пакет у Medicom, сторінка і листи готові, тизер, reveal, лонч, після лонча, а також великі рішення з Павлом. Спринт називається контрольною точкою, яка на нього припадає. Якщо її немає, спринт готує найближчу.</li>
     <li><b>Робота до контрольних точок</b> — задачі, що ведуть до контрольних точок спринту, і всі дедлайни, листи, сторінки й погодження Medicom цього спринту. Рутина — окремо, у «Підтримці».</li>
@@ -328,11 +397,10 @@ h+=`   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(t
     <li><b>Старт сьогодні</b>, <b>Дедлайн завтра</b>, <b>Завтра: розсилка / сторінка / лонч</b>.</li>
     <li><b>Прострочено</b> — наступного робочого дня після дедлайну без галочки; Насті й Марії — зведення по команді.</li>
    </ul>
-   <p class="note">Лист приходить від «CORE календар» на робочу пошту зі списку в таблиці статусів (вкладка «Пошта»).</p></section>`;
-  document.getElementById('main').innerHTML=h;
-  const M=document.getElementById('main');
+   <p class="note">Лист приходить від «CORE календар» на робочу пошту зі списку в таблиці статусів (вкладка «Пошта»).</p></details>`;
+  M.innerHTML=h;bindTabs();
   M.querySelectorAll('.sp').forEach(btn=>btn.onclick=()=>{S.sp=+btn.dataset.sp;history.replaceState(null,'','#s'+(S.sp+1));render()});
-  M.querySelector('#fp').onchange=e=>{S.p=e.target.value;save();render()};
+  M.querySelector('#fp').onchange=e=>{S.pp=e.target.value;save();render()};
   M.querySelector('#fL').onchange=e=>{S.L=e.target.value;save();render()};
   M.querySelector('#fa').onchange=e=>{S.all=e.target.checked;save();render()};
   M.querySelector('#fnow').onclick=()=>{S.sp=cur;render()};
@@ -343,6 +411,8 @@ h+=`   <p class="note" style="margin:6px 0 0">Планування: вт ${fmt(t
   try{D=await fetch('../ics_src/full_data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json())}catch(e){document.getElementById('main').innerHTML='<p class="warn">Не вдалося завантажити задачі. Оновіть сторінку.</p>';return}
   const now=new Date();TODAY=Math.max(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),P(D.start));
   const h=location.hash.match(/^#s(\d+)$/);if(h)S.sp=+h[1]-1;
+  {const w=new URLSearchParams(location.search).get('who');if(w&&D.people.includes(w)){S.p=w;S.m='me';save()}}
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href="#rules"]');if(!a)return;e.preventDefault();S.m='plan';save();render();const r=document.getElementById('rules');if(r){r.open=true;r.scrollIntoView({block:'start'})}});
   window.addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/);if(m){S.sp=+m[1]-1;render()}});
   render();
   try{const j=await fetch(SYNC_URL+'?t='+Date.now()).then(r=>r.json());ST=j.statuses||{};CM=j.comments||{};applySync();render()}catch(e){}
