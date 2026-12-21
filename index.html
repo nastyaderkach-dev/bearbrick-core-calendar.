@@ -158,6 +158,24 @@ a.btn{color:var(--ink)}
 .btn.k,a.btn.k{background:var(--ink);color:var(--bg)}
 .note{color:var(--mut);font-size:13px;margin:4px 0 0}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink)}
+.hwn{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.hwn .btn small{font-weight:400;color:var(--mut)}
+.hw{margin-top:26px;scroll-margin-top:140px}
+.hw>h3{font-size:19px;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:2px}
+.hw>.note{margin:4px 0 6px}
+.hd{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px;border-bottom:1px solid var(--line);padding:10px 8px}
+.hd.we{background:var(--soft)}
+.hd.td{box-shadow:inset 4px 0 0 var(--red)}
+.hd.td .hdl b{color:var(--red)}
+.hdl{font-size:15px;font-variant-numeric:tabular-nums}
+.hdl b{font-size:17px;text-transform:capitalize;margin-right:4px}
+.hdl .hol{margin:5px 0 0}
+.hdc{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 22px;align-content:start}
+.hdc .t{align-content:start}
+.hdc0{color:var(--mut);font-size:13.5px;align-self:center}
+.hd.q{padding:6px 8px}.hd.q .hdl{color:var(--mut);font-size:14px}
+.tdl{font-size:11px;color:var(--red);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+@media(max-width:700px){.hd{grid-template-columns:minmax(0,1fr)}.hdc{grid-template-columns:minmax(0,1fr)}}
 .day{border-right:1px solid var(--line);padding:8px 8px 14px;min-height:120px}
 .day:last-child{border-right:0}
 .day h3{font-size:15px;font-stretch:100%;font-weight:700;display:flex;justify-content:space-between;gap:6px;margin-bottom:6px}
@@ -607,16 +625,23 @@ function vHol(){
   <div class="btns"><a class="btn k" href="${esc(H.sheet)}" target="_blank" rel="noopener">Таблиця з усіма деталями ↗</a></div></div>
   <div class="span" style="margin-top:0"><h3>Хто відсутній і свята</h3>${H.away.map(x=>`<p class="hol">${esc(x.t)}</p>`).join('')}${H.off.map(x=>`<p class="hol q">${rng(x.d,x.e)} · ${esc(x.t)}</p>`).join('')}</div>`;
   if(dec.length)h+=`<div class="span"><h3>Вирішити до 23.12</h3>${dec.map(t=>card(t)).join('')}</div>`;
-  for(let w0=a-((new Date(a).getUTCDay()+6)%7)*DAY;w0<=b;w0+=7*DAY){
-    h+=`<div class="span"><h3>Тиждень ${fmt(w0)} – ${fmt(w0+6*DAY)}</h3></div><div class="days">`;
-    for(let i=0;i<7;i++){const ms=w0+i*DAY;const out=ms<a||ms>b;const ds=out?[]:inW.filter(t=>P(t.e)===ms).sort((x,y)=>(x.f.includes('weekly')-y.f.includes('weekly'))||P(x.d)-P(y.d));
-      const aw=out?[]:awayOn(ms),of=out?[]:offOn(ms);
-      h+=`<div class="day${i>4?' we':''}${ms===today?' td':''}${!ds.length?' empty':''}"><h3>${DN[i]} <small>${fmt(ms)}</small></h3>
-      ${out?'<p class="hol q">поза планом</p>':''}${of.map(x=>`<p class="hol">${esc(x)}</p>`).join('')}${aw.length?`<p class="hol q">Немає: ${esc(aw.join(', '))}</p>`:''}
-      ${ds.map(t=>card(t)).join('')}</div>`}
-    h+='</div>'}
+  const wks=[];for(let w0=a-((new Date(a).getUTCDay()+6)%7)*DAY;w0<=b;w0+=7*DAY)wks.push(w0);
+  const inWk=w0=>inW.filter(t=>P(t.e)>=w0&&P(t.e)<w0+7*DAY);
+  const wsum=w0=>{const m={};inWk(w0).forEach(t=>Object.entries(t.h||{}).forEach(([p,v])=>{if(v>0&&p!=='Netpeak'&&p!=='Medicom')m[p]=(m[p]||0)+v}));return Object.entries(m).sort((x,y)=>y[1]-x[1]).map(([p,v])=>`<span>${esc(p)}</span> ${+v.toFixed(1)} <span>год</span>`).join(' · ')};
+  h+=`<div class="hwn">${wks.map((w0,j)=>`<button class="btn" data-hw="${j}">${fmt(Math.max(w0,a))} – ${fmt(Math.min(w0+6*DAY,b))} <small>· ${inWk(w0).length} <span>задач</span></small></button>`).join('')}</div>`;
+  wks.forEach((w0,j)=>{const ws=Math.max(w0,a),we=Math.min(w0+6*DAY,b);
+    h+=`<div class="hw" id="hw${j}"><h3>Тиждень ${fmt(ws)} – ${fmt(we)}</h3><p class="note"><span>Години за тиждень (задачі з дедлайном у ці дні)</span>: ${wsum(w0)||'—'}</p>`;
+    let gap=[];const flush=()=>{if(gap.length){h+=`<div class="hd q"><div class="hdl">${gap.length>1?gap[0]+' – '+gap[gap.length-1]:gap[0]}</div><div class="hdc0">задач немає</div></div>`;gap=[]}};
+    for(let i=0;i<7;i++){const ms=w0+i*DAY;if(ms<a||ms>b)continue;
+      const ds=inW.filter(t=>P(t.e)===ms).sort((x,y)=>(x.f.includes('weekly')-y.f.includes('weekly'))||P(x.d)-P(y.d));
+      const aw=awayOn(ms),of=offOn(ms);
+      if(!ds.length&&!of.length){gap.push(`<span>${DN[i]}</span> ${fmt(ms)}`);continue}
+      flush();
+      h+=`<div class="hd${i>4?' we':''}${ms===today?' td':''}"><div class="hdl"><b>${DN[i]}</b> ${fmt(ms)}${ms===today?' <span class="tdl">сьогодні</span>':''}${of.map(x=>`<p class="hol">${esc(x)}</p>`).join('')}${aw.length?`<p class="hol q">Немає: ${esc(aw.join(', '))}</p>`:''}</div>${ds.length?`<div class="hdc">${ds.map(t=>card(t)).join('')}</div>`:'<div class="hdc0">задач немає</div>'}</div>`}
+    flush();h+='</div>'});
   if(later.length)h+=`<div class="span"><h3>Почалося в ці дні, дедлайн пізніше</h3>${later.map(t=>card(t)).join('')}</div>`;
   $('#main').innerHTML=h;
+  $('#main').querySelectorAll('[data-hw]').forEach(x=>x.onclick=()=>document.getElementById('hw'+x.dataset.hw).scrollIntoView({behavior:'smooth',block:'start'}));
 }
 
 function vYear(){

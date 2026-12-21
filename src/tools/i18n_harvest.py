@@ -18,7 +18,7 @@ async def main():
             await pg.goto('http://localhost:8765/zz_i18n.html?lang=en'); await pg.wait_for_timeout(2500)
             async def go(h, wait=500):
                 await pg.evaluate(f"location.hash='{h}'"); await pg.wait_for_timeout(wait)
-            for h in ['ov', 'me', 'week', 'year', 'load', 'launches', 'streams', 'budget', 'rules', 'open'] + ['me-' + s for s in SLUGS]:
+            for h in ['ov', 'me', 'week', 'year', 'load', 'launches', 'streams', 'budget', 'rules', 'open', 'hol'] + ['me-' + s for s in SLUGS]:
                 await go(h)
             await go('launches')
             n = await pg.locator('#main .lc').count()
