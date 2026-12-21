@@ -134,7 +134,7 @@ const I18N=(()=>{
 <nav class="bar" aria-label="Вигляди і фільтри">
   
   <div class="tabs" id="tabs">
-    <a href="#ov">Огляд</a><a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#launches">Запуски</a><a href="sprints/">Спринти ↗</a><button type="button" id="tmore" aria-expanded="false" aria-controls="tsec">Ще ▾</button><span id="tsec" hidden><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a><a href="#log">Історія дій</a></span>
+    <a href="#ov">Огляд</a><a href="#me">Мій план</a><a href="#week">Тиждень</a><a href="#hol">Свята 21.12–05.01</a><a href="#launches">Запуски</a><a href="sprints/">Спринти ↗</a><button type="button" id="tmore" aria-expanded="false" aria-controls="tsec">Ще ▾</button><span id="tsec" hidden><a href="#year">Рік (сітка)</a><a href="#load">Навантаження</a><a href="#streams">Напрями</a><a href="#budget">Бюджет</a><a href="#rules">Ритм і правила</a><a href="#open">Потребує уточнення</a><a href="#log">Історія дій</a></span>
   </div>
   <div class="flt">
     <select id="fp" aria-label="Людина"><option value="">Усі люди</option></select>
@@ -316,6 +316,12 @@ const MNOM=['січень','лютий','березень','квітень','т�
 const ISOd=ms=>new Date(ms).toISOString().slice(0,10);
 const wkday=ms=>{for(let i=0;i<5;i++){const d=new Date(ms),g=(d.getUTCDay()+6)%7,md=(d.getUTCMonth()+1)*100+d.getUTCDate();if(g>4||md===101||md===1225){ms-=DAY;continue}break}return ms}; // weekend or 25.12 / 1.01 -> working day before
 function mtDue(send){let extra=0,due=send+14*DAY;for(let k=0;k<4;k++){let x=0;for(const c of D.closures){const lo=Math.max(P(c.d),send),hi=Math.min(P(c.e),due);if(lo<=hi)x+=(hi-lo)/DAY+1}if(x===extra)break;extra=x;due=send+(14+extra)*DAY}return [due,extra]}
+// 21.12.2026: monthly-cycle tasks that fall on someone's absence (D.hplan.away) go without that person
+function awayFix(){const H=D.hplan;if(!H)return;
+  D.tasks.forEach(t=>{if(!t.cyc)return;const ms=P(t.d);
+    H.away.forEach(x=>{if(t.o.includes(x.p)&&P(x.d)<=ms&&ms<=P(x.e)){t.o=t.o.filter(n=>n!==x.p);if(t.h)delete t.h[x.p];
+      const back=new Date(P(x.e)+DAY);let r=back.getTime();while(new Date(r).getUTCDay()!==2)r+=DAY;
+      t.n=(t.n?t.n+' ':'')+x.p+' відсутній — його частина на креативній зустрічі '+fmt(r)+'.'}})})}
 function buildCycle(){
   D.tasks=D.tasks.filter(t=>!t.cyc);
   const em=String(CYC.emails).split(/[ ,;]+/).map(Number).filter(n=>n>=0&&n<29);
@@ -585,6 +591,32 @@ function vWeek(){
   $('#tw').onclick=()=>{state.w=Math.max(0,wi(P(D.today)));render()};
   $('#cp').onclick=e=>{const txt=digest(w0,w1,state.p);
     navigator.clipboard.writeText(txt).then(()=>{e.target.textContent='Скопійовано'},()=>{e.target.textContent='Не вдалося'})};
+}
+
+// 21.12.2026: holiday plan 21.12.2026–05.01.2027 — one tab, day by day, by deadline; team sheet linked
+function vHol(){
+  const H=D.hplan;if(!H){$('#main').innerHTML='<p class="note">Немає плану на свята.</p>';return}
+  const a=P(H.start),b=P(H.end),today=P(D.today),dl=P('2026-12-23');
+  const T=D.tasks.filter(visible).filter(t=>t.k!=='hol'&&P(t.e)>=a&&P(t.d)<=b);
+  const inW=T.filter(t=>P(t.e)<=b),later=T.filter(t=>P(t.e)>b).sort((x,y)=>P(x.e)-P(y.e));
+  const dec=inW.filter(t=>t.f.includes('decision')&&P(t.e)<=dl).sort((x,y)=>P(x.e)-P(y.e));
+  const rng=(d,e)=>d===e?fmt(P(d)):fmt(P(d))+'–'+fmt(P(e));
+  const awayOn=ms=>H.away.filter(x=>P(x.d)<=ms&&ms<=P(x.e)).map(x=>x.p);
+  const offOn=ms=>H.off.filter(x=>P(x.d)<=ms&&ms<=P(x.e)&&x.d===x.e).map(x=>x.t);
+  let h=`<div class="vh"><div><h2>План на свята: ${fmt(a)} – ${fmt(b,1)}</h2><p class="note">${inW.length} задач з дедлайном у ці дні · задача стоїть у день дедлайну · фільтр «Людина» працює і тут</p></div>
+  <div class="btns"><a class="btn k" href="${esc(H.sheet)}" target="_blank" rel="noopener">Таблиця з усіма деталями ↗</a></div></div>
+  <div class="span" style="margin-top:0"><h3>Хто відсутній і свята</h3>${H.away.map(x=>`<p class="hol">${esc(x.t)}</p>`).join('')}${H.off.map(x=>`<p class="hol q">${rng(x.d,x.e)} · ${esc(x.t)}</p>`).join('')}</div>`;
+  if(dec.length)h+=`<div class="span"><h3>Вирішити до 23.12</h3>${dec.map(t=>card(t)).join('')}</div>`;
+  for(let w0=a-((new Date(a).getUTCDay()+6)%7)*DAY;w0<=b;w0+=7*DAY){
+    h+=`<div class="span"><h3>Тиждень ${fmt(w0)} – ${fmt(w0+6*DAY)}</h3></div><div class="days">`;
+    for(let i=0;i<7;i++){const ms=w0+i*DAY;const out=ms<a||ms>b;const ds=out?[]:inW.filter(t=>P(t.e)===ms).sort((x,y)=>(x.f.includes('weekly')-y.f.includes('weekly'))||P(x.d)-P(y.d));
+      const aw=out?[]:awayOn(ms),of=out?[]:offOn(ms);
+      h+=`<div class="day${i>4?' we':''}${ms===today?' td':''}${!ds.length?' empty':''}"><h3>${DN[i]} <small>${fmt(ms)}</small></h3>
+      ${out?'<p class="hol q">поза планом</p>':''}${of.map(x=>`<p class="hol">${esc(x)}</p>`).join('')}${aw.length?`<p class="hol q">Немає: ${esc(aw.join(', '))}</p>`:''}
+      ${ds.map(t=>card(t)).join('')}</div>`}
+    h+='</div>'}
+  if(later.length)h+=`<div class="span"><h3>Почалося в ці дні, дедлайн пізніше</h3>${later.map(t=>card(t)).join('')}</div>`;
+  $('#main').innerHTML=h;
 }
 
 function vYear(){
@@ -1182,7 +1214,7 @@ function vLog(){
   $('#main').innerHTML=h;
   $('#lgw').onchange=e=>{state.lw=e.target.value;vLog()};$('#lgp').onchange=e=>{state.lp=e.target.value;vLog()};
 }
-const VIEWS={log:vLog,ov:vOvTab,me:vMe,week:vWeek,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
+const VIEWS={log:vLog,ov:vOvTab,me:vMe,week:vWeek,hol:vHol,year:vYear,load:vLoad,launches:vLaunches,streams:vStreams,budget:vBudget,rules:vRules,open:vOpen};
 function filtBanner(){
   if(!['week','launches','streams','year','load'].includes(state.view)||(state.q&&state.q.trim().length>=2))return;
   const on=[];if(state.p)on.push('людина: '+state.p);if(state.s)on.push('напрям: '+((D.streams.find(x=>x[0]===state.s)||[])[1]||state.s));if(state.nw)on.push('без щотижневих');
@@ -1202,7 +1234,7 @@ function render(){
 
 {const tm=$('#tmore');if(tm)tm.onclick=()=>{const ts=$('#tsec');ts.hidden=!ts.hidden;tm.dataset.u=ts.hidden?'':'1';tm.setAttribute('aria-expanded',String(!ts.hidden));tm.textContent=ts.hidden?'Ще ▾':'Ще ▴'}}
 fetch('data.json?v=9',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-  D=d;S0=P(D.start);NW=wi(P(D.end))+1;buildCycle();buildSMM();buildBudget();
+  D=d;S0=P(D.start);NW=wi(P(D.end))+1;buildCycle();buildSMM();buildBudget();awayFix();
   const now=new Date();const tl=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
   D.today=new Date(Math.max(tl,P(D.today))).toISOString().slice(0,10);
   state.w=Math.min(NW-1,Math.max(0,wi(P(D.today))));
